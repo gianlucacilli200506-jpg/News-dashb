@@ -1,0 +1,37 @@
+name: Aggiorna Daily Brief
+
+on:
+  schedule:
+    - cron: '30 6,12,18 * * *'
+  workflow_dispatch: # Ti permette di lanciarlo a mano quando vuoi dalla tab Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installa dipendenze
+        run: pip install -r requirements.txt
+
+      - name: Scarica e cura le notizie
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python update_news.py
+
+      - name: Salva news_data.json
+        run: |
+          git config user.name "Daily Brief Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add news_data.json
+          git diff --staged --quiet || git commit -m "Aggiornamento notizie automatico"
+          git push
