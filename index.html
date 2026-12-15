@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAILY BRIEF — Rassegna Personale</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131823;
+      --surface-2: #1a2130;
+      --border: #252f44;
+      --text: #e6edf7;
+      --muted: #8b9bb4;
+      --accent: #38bdf8;
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.12);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 60px;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* HEADER */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 14, 20, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .brand h1 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #fff;
+    }
+
+    .brand h1 span { color: var(--accent); }
+
+    .updated-at {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover { border-color: var(--accent); color: #fff; }
+    .btn.active { background: var(--accent); color: #061018; border-color: var(--accent); }
+
+    /* NAV FILTRI */
+    .filter-bar {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 10px 20px 12px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .filter-bar::-webkit-scrollbar { display: none; }
+
+    .pill {
+      white-space: nowrap;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill:hover { color: #fff; border-color: #3b4b6b; }
+    .pill.active { background: var(--text); color: #0b0e14; border-color: var(--text); }
+
+    /* MAIN */
+    main {
+      max-width: 1280px;
+      margin: 24px auto 0;
+      padding: 0 20px;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* LIVELLO 1: BREAKING */
+    #breaking-container { margin-bottom: 32px; display: none; }
+
+    .breaking-card {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      background: linear-gradient(135deg, #1b1116 0%, #131823 100%);
+      border: 1px solid rgba(239, 68, 68, 0.55);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .breaking-card:hover { transform: translateY(-2px); border-color: var(--danger); }
+
+    .breaking-img-wrap {
+      position: relative;
+      min-height: 280px;
+      background: #1a1f2e;
+      overflow: hidden;
+    }
+
+    .breaking-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .breaking-body {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .breaking-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      background: var(--danger-bg);
+      color: #ff6b6b;
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--danger);
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+      70% { box-shadow: 0 0 0 8px rgba(239, 68, 68, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+    }
+
+    .breaking-title {
+      font-size: 1.65rem;
+      line-height: 1.25;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .breaking-summary { color: #cbd5e1; font-size: 0.96rem; }
+
+    /* LIVELLO 2: TOP STORIES */
+    .top-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .top-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.18s, border-color 0.18s;
+    }
+
+    .top-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+
+    .top-img-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: var(--surface-2);
+      overflow: hidden;
+    }
+
+    .top-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .top-card:hover .top-img-wrap img { transform: scale(1.04); }
+
+    .cat-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(11, 14, 20, 0.82);
+      backdrop-filter: blur(6px);
+      color: var(--accent);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .top-content {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+
+    .top-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #fff;
+    }
+
+    .top-summary {
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .meta-row {
+      margin-top: auto;
+      padding-top: 8px;
+      font-size: 0.74rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* LIVELLO 3: SEZIONI */
+    .sections-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .section-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header h2 {
+      font-size: 1rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .news-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 8px;
+      margin: -8px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .news-item:hover { background: var(--surface-2); }
+    .news-item.hidden-extra { display: none; }
+
+    .thumb {
+      width: 84px;
+      height: 60px;
+      border-radius: 8px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--surface-2);
+    }
+
+    body.compact .thumb { width: 48px; height: 48px; }
+    body.compact .item-summary { display: none; }
+    body.compact .top-summary { display: none; }
+
+    .item-body { flex: 1; min-width: 0; }
+
+    .item-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #f1f5f9;
+      margin-bottom: 4px;
+    }
+
+    .micro-tag {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-right: 6px;
+      vertical-align: middle;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+
+    .item-summary {
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 4px;
+    }
+
+    .item-source { font-size: 0.72rem; color: #64748b; }
+
+    .show-more-btn {
+      margin-top: 4px;
+      width: 100%;
+      background: transparent;
+      border: 1px dashed var(--border);
+      color: var(--muted);
+      padding: 8px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .show-more-btn:hover { color: #fff; border-color: var(--accent); }
+
+    /* MODALE BRIEFING AI */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 7, 12, 0.8);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      max-width: 640px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+    }
+
+    .modal-img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+      background: var(--surface-2);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(11, 14, 20, 0.85);
+      color: #fff;
+      border: 1px solid var(--border);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .modal-body { padding: 22px; }
+    .modal-meta { font-size: 0.78rem; color: var(--accent); font-weight: 700; margin-bottom: 8px; text-transform: uppercase; }
+    .modal-title { font-size: 1.35rem; font-weight: 800; line-height: 1.3; margin-bottom: 12px; }
+    .modal-summary { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 18px; }
+
+    .bullets-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+    }
+
+    .bullets-box h4 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .bullets-box ul { padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; color: #e2e8f0; }
+
+    .modal-link {
+      display: inline-block;
+      background: var(--accent);
+      color: #061018;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 10px 18px;
+      border-radius: 8px;
+    }
+
+    .status-box {
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    @media (max-width: 1024px) {
+      .top-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      .breaking-card { grid-template-columns: 1fr; }
+      .breaking-img-wrap { min-height: 200px; }
+      .top-grid { grid-template-columns: 1fr; }
+      .sections-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <h1>DAILY <span>BRIEF</span></h1>
+        <span class="updated-at" id="updated-at">Caricamento...</span>
+      </div>
+      <div class="controls">
+        <button class="btn active" id="btn-expanded" onclick="setDensity(false)">Espanso</button>
+        <button class="btn" id="btn-compact" onclick="setDensity(true)">Compatto</button>
+      </div>
+    </div>
+    <nav class="filter-bar" id="filter-bar">
+      <button class="pill active" onclick="filterCategory('all', this)">Tutte</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <div class="status-box" id="status-box">Caricamento notizie in corso...</div>
+
+    <section id="breaking-container"></section>
+
+    <section id="top-container" style="display:none;">
+      <div class="section-label">In Prima Pagina</div>
+      <div class="top-grid" id="top-grid"></div>
+    </section>
+
+    <section id="sections-container" style="display:none;">
+      <div class="section-label">Sezioni Tematiche</div>
+      <div class="sections-grid" id="sections-grid"></div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="modal-backdrop" onclick="closeModal(event)">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <img id="modal-img" class="modal-img" src="" alt="" />
+      <div class="modal-body">
+        <div class="modal-meta" id="modal-meta"></div>
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-summary" id="modal-summary"></p>
+        <div class="bullets-box" id="modal-bullets-box">
+          <h4>Punti chiave</h4>
+          <ul id="modal-bullets"></ul>
+        </div>
+        <a id="modal-link" class="modal-link" href="#" target="_blank" rel="noopener noreferrer">
+          Leggi l'articolo originale &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CATEGORIES = {
+      mondo:       { label: "Mondo & Cronaca", icon: "🌍", color: "#38bdf8" },
+      tech:        { label: "Tech & Scienza",  icon: "⚡", color: "#a855f7" },
+      finanza:     { label: "Finanza & Mercati", icon: "📈", color: "#22c55e" },
+      sport:       { label: "Sport",           icon: "🏀", color: "#f97316" },
+      fantacalcio: { label: "Fantacalcio",     icon: "⚽", color: "#eab308" },
+      stampa3d:    { label: "Stampa 3D & Maker", icon: "🧊", color: "#06b6d4" },
+      videogiochi: { label: "Videogiochi",     icon: "🎮", color: "#ec4899" }
+    };
+
+    function getFallbackImage(cat) {
+      const cfg = CATEGORIES[cat] || { label: "News", color: "#38bdf8" };
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#131823"/>
+          <stop offset="100%" stop-color="${cfg.color}" stop-opacity="0.35"/>
+        </linearGradient></defs>
+        <rect width="100%" height="100%" fill="url(#g)"/>
+        <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle"
+              fill="#e6edf7" font-family="sans-serif" font-size="34" font-weight="700" opacity="0.85">
+          ${cfg.label.toUpperCase()}
+        </text>
+      </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    function safeImg(item) {
+      return item.image || getFallbackImage(item.category);
+    }
+
+    function setDensity(isCompact) {
+      document.body.classList.toggle("compact", isCompact);
+      document.getElementById("btn-compact").classList.toggle("active", isCompact);
+      document.getElementById("btn-expanded").classList.toggle("active", !isCompact);
+    }
+
+    function filterCategory(cat, btn) {
+      document.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+
+      const topSection = document.getElementById("top-container");
+      const breakingSection = document.getElementById("breaking-container");
+
+      if (cat === "all") {
+        topSection.style.display = "block";
+        if (breakingSection.innerHTML.trim()) breakingSection.style.display = "block";
+        document.querySelectorAll(".section-box").forEach(box => box.style.display = "flex");
+      } else {
+        topSection.style.display = "none";
+        breakingSection.style.display = "none";
+        document.querySelectorAll(".section-box").forEach(box => {
+          box.style.display = box.dataset.cat === cat ? "flex" : "none";
+        });
+      }
+    }
+
+    function openModal(item) {
+      const catInfo = CATEGORIES[item.category] || { label: item.category };
+      const imgEl = document.getElementById("modal-img");
+      imgEl.src = safeImg(item);
+      imgEl.onerror = () => { imgEl.src = getFallbackImage(item.category); };
+
+      document.getElementById("modal-meta").textContent =
+        `${catInfo.label}${item.tag ? " • " + item.tag : ""} • ${item.source}`;
+      document.getElementById("modal-title").textContent = item.title;
+      document.getElementById("modal-summary").textContent = item.summary || "";
+
+      const ul = document.getElementById("modal-bullets");
+      ul.innerHTML = "";
+      if (item.bullets && item.bullets.length) {
+        document.getElementById("modal-bullets-box").style.display = "block";
+        item.bullets.forEach(b => {
+          const li = document.createElement("li");
+          li.textContent = b;
+          ul.appendChild(li);
+        });
+      } else {
+        document.getElementById("modal-bullets-box").style.display = "none";
+      }
+
+      document.getElementById("modal-link").href = item.url;
+      document.getElementById("modal-backdrop").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("modal-backdrop").classList.remove("open");
+    }
+
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+    function formatDate(iso) {
+      if (!iso) return "";
+      const d = new Date(iso);
+      return "Aggiornato: " + d.toLocaleString("it-IT", {
+        day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit"
+      });
+    }
+
+    function render(data) {
+      document.getElementById("status-box").style.display = "none";
+      document.getElementById("updated-at").textContent = formatDate(data.updated_at);
+
+      // Pillole filtro
+      const filterBar = document.getElementById("filter-bar");
+      Object.entries(CATEGORIES).forEach(([key, cfg]) => {
+        const btn = document.createElement("button");
+        btn.className = "pill";
+        btn.textContent = `${cfg.icon} ${cfg.label}`;
+        btn.onclick = () => filterCategory(key, btn);
+        filterBar.appendChild(btn);
+      });
+
+      // Livello 1: Breaking
+      if (data.breaking) {
+        const b = data.breaking;
+        const container = document.getElementById("breaking-container");
+        container.style.display = "block";
+        container.innerHTML = `
+          <div class="breaking-card">
+            <div class="breaking-img-wrap">
+              <img src="${safeImg(b)}" alt="" onerror="this.src='${getFallbackImage(b.category)}'" />
+            </div>
+            <div class="breaking-body">
+              <div class="breaking-badge"><span class="pulse-dot"></span> Evento Straordinario</div>
+              <h2 class="breaking-title">${b.title}</h2>
+              <p class="breaking-summary">${b.summary || ""}</p>
+              <div class="meta-row"><span>${b.source}</span><span>Apri Briefing AI &rarr;</span></div>
+            </div>
+          </div>`;
+        container.querySelector(".breaking-card").onclick = () => openModal(b);
+      }
+
+      // Livello 2: Top Stories
+      const topGrid = document.getElementById("top-grid");
+      if (data.top_stories && data.top_stories.length) {
+        document.getElementById("top-container").style.display = "block";
+        data.top_stories.forEach(item => {
+          const catInfo = CATEGORIES[item.category] || { label: item.category };
+          const card = document.createElement("article");
+          card.className = "top-card";
+          card.innerHTML = `
+            <div class="top-img-wrap">
+              <img src="${safeImg(item)}" alt="" loading="lazy" onerror="this.src='${getFallbackImage(item.category)}'" />
+              <span class="cat-badge">${catInfo.label}</span>
+            </div>
+            <div class="top-content">
+              <h3 class="top-title">${item.title}</h3>
+              <p class="top-summary">${item.summary || ""}</p>
+              <div class="meta-row"><span>${item.source}</span><span>Briefing &rarr;</span></div>
+            </div>`;
+          card.onclick = () => openModal(item);
+          topGrid.appendChild(card);
+        });
+      }
+
+      // Livello 3: Sezioni
+      const sectionsGrid = document.getElementById("sections-grid");
+      document.getElementById("sections-container").style.display = "block";
+
+      Object.entries(CATEGORIES).forEach(([key, cfg]) => {
+        const items = (data.sections && data.sections[key]) || [];
+        if (!items.length) return;
+
+        const box = document.createElement("div");
+        box.className = "section-box";
+        box.dataset.cat = key;
+
+        const header = document.createElement("div");
+        header.className = "section-header";
+        header.innerHTML = `<h2><span>${cfg.icon}</span> ${cfg.label}</h2><span class="item-source">${items.length} notizie</span>`;
+        box.appendChild(header);
+
+        const list = document.createElement("div");
+        list.className = "news-list";
+
+        items.forEach((item, idx) => {
+          const row = document.createElement("div");
+          row.className = "news-item" + (idx >= 3 ? " hidden-extra" : "");
+          const tagHtml = item.tag ? `<span class="micro-tag">${item.tag}</span>` : "";
+          row.innerHTML = `
+            <img class="thumb" src="${safeImg(item)}" alt="" loading="lazy" onerror="this.src='${getFallbackImage(key)}'" />
+            <div class="item-body">
+              <div class="item-title">${tagHtml}${item.title}</div>
+              <div class="item-summary">${item.summary || ""}</div>
+              <div class="item-source">${item.source}</div>
+            </div>`;
+          row.onclick = () => openModal(item);
+          list.appendChild(row);
+        });
+
+        box.appendChild(list);
+
+        if (items.length > 3) {
+          const moreBtn = document.createElement("button");
+          moreBtn.className = "show-more-btn";
+          moreBtn.textContent = `Mostra altre notizie (+${items.length - 3})`;
+          moreBtn.onclick = () => {
+            const hidden = list.querySelectorAll(".hidden-extra");
+            const expanding = hidden.length > 0;
+            if (expanding) {
+              hidden.forEach(el => el.classList.remove("hidden-extra"));
+              moreBtn.textContent = "Mostra meno";
+            } else {
+              Array.from(list.children).forEach((el, i) => {
+                if (i >= 3) el.classList.add("hidden-extra");
+              });
+              moreBtn.textContent = `Mostra altre notizie (+${items.length - 3})`;
+            }
+          };
+          box.appendChild(moreBtn);
+        }
+
+        sectionsGrid.appendChild(box);
+      });
+    }
+
+    async function init() {
+      try {
+        const resp = await fetch(`./news_data.json?t=${Date.now()}`);
+        if (!resp.ok) throw new Error("news_data.json non ancora generato");
+        const data = await resp.json();
+        render(data);
+      } catch (err) {
+        document.getElementById("updated-at").textContent = "In attesa di dati";
+        document.getElementById("status-box").innerHTML =
+          `<strong>news_data.json non ancora trovato.</strong><br><br>
+           Vai su GitHub nella tab <strong>Actions</strong> e lancia <em>Aggiorna Daily Brief</em> per generare la prima edizione.`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
