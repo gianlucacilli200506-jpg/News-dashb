@@ -1,0 +1,276 @@
+import json
+import os
+import re
+from datetime import datetime, timezone
+from html import unescape
+
+import feedparser
+import requests
+from bs4 import BeautifulSoup
+from google import genai
+from google.genai import types
+
+# --- CONFIGURAZIONE FONTI RSS ---
+# Puoi aggiungere o togliere link liberamente qui
+FEEDS = {
+    "mondo": [
+        ("Il Post", "https://www.ilpost.it/feed/"),
+        ("ANSA", "https://www.ansa.it/sito/ansait_rss.xml"),
+        ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ],
+    "tech": [
+        ("The Verge", "https://www.theverge.com/rss/index.xml"),
+        ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/index"),
+        ("DDay.it", "https://www.dday.it/rss"),
+    ],
+    "finanza": [
+        ("Il Sole 24 Ore", "https://www.ilsole24ore.com/rss/finanza.xml"),
+        ("CNBC Finance", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"),
+    ],
+    "sport": [
+        ("Sky Sport", "https://sport.sky.it/rss/sport_home.xml"),
+        ("Gazzetta Calcio", "https://www.gazzetta.it/dynamic-feed/rss/section/Calcio.xml"),
+        ("ESPN NBA", "https://www.espn.com/espn/rss/nba/news"),
+    ],
+    "fantacalcio": [
+        ("SOS Fanta", "https://www.sosfanta.com/feed/"),
+        ("FantaMaster", "https://www.fantamaster.it/feed/"),
+    ],
+    "stampa3d": [
+        ("All3DP", "https://all3dp.com/feed/"),
+        ("Hackaday", "https://hackaday.com/blog/feed/"),
+    ],
+    "videogiochi": [
+        ("Multiplayer.it", "https://multiplayer.it/feed/rss/notizie/"),
+        ("IGN Italia", "https://it.ign.com/feed.xml"),
+    ],
+}
+
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+}
+
+
+def clean_html(raw_html: str) -> str:
+    if not raw_html:
+        return ""
+    text = BeautifulSoup(raw_html, "html.parser").get_text(" ", strip=True)
+    text = unescape(text)
+    return re.sub(r"\s+", " ", text)[:300]
+
+
+def extract_rss_image(entry) -> str | None:
+    """Prova a estrarre un'immagine direttamente dai tag del feed RSS."""
+    if "media_content" in entry and entry.media_content:
+        for media in entry.media_content:
+            url = media.get("url")
+            if url and url.startswith("http"):
+                return url
+
+    if "media_thumbnail" in entry and entry.media_thumbnail:
+        url = entry.media_thumbnail[0].get("url")
+        if url and url.startswith("http"):
+            return url
+
+    if "enclosures" in entry and entry.enclosures:
+        for enc in entry.enclosures:
+            if enc.get("type", "").startswith("image") and enc.get("href"):
+                return enc["href"]
+
+    # Ultimo tentativo: cerca un tag <img> nella descrizione HTML
+    summary_html = entry.get("summary", "") or ""
+    if "<img" in summary_html:
+        soup = BeautifulSoup(summary_html, "html.parser")
+        img = soup.find("img")
+        if img and img.get("src", "").startswith("http"):
+            return img["src"]
+
+    return None
+
+
+def fetch_og_image(url: str) -> str | None:
+    """Scarica il meta tag og:image dalla pagina dell'articolo (solo per gli articoli selezionati)."""
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=6)
+        if resp.status_code != 200:
+            return None
+        soup = BeautifulSoup(resp.text, "html.parser")
+        for attr in ({"property": "og:image"}, {"name": "twitter:image"}):
+            tag = soup.find("meta", attrs=attr)
+            if tag and tag.get("content", "").startswith("http"):
+                return tag["content"]
+    except Exception:
+        pass
+    return None
+
+
+def collect_articles(max_per_feed: int = 8) -> dict[int, dict]:
+    """Raccoglie gli articoli recenti da tutti i feed RSS."""
+    articles = {}
+    current_id = 1
+
+    for category, sources in FEEDS.items():
+        for source_name, feed_url in sources:
+            try:
+                resp = requests.get(feed_url, headers=HEADERS, timeout=10)
+                parsed = feedparser.parse(resp.content)
+                for entry in parsed.entries[:max_per_feed]:
+                    title = clean_html(entry.get("title", ""))
+                    link = entry.get("link", "").strip()
+                    if not title or not link:
+                        continue
+
+                    articles[current_id] = {
+                        "id": current_id,
+                        "category_hint": category,
+                        "source": source_name,
+                        "title": title,
+                        "snippet": clean_html(entry.get("summary", "") or entry.get("description", "")),
+                        "url": link,
+                        "published": entry.get("published", "")[:25],
+                        "image": extract_rss_image(entry),
+                    }
+                    current_id += 1
+            except Exception as e:
+                print(f"[WARN] Errore feed {source_name} ({feed_url}): {e}")
+
+    print(f"Raccolti {len(articles)} articoli totali.")
+    return articles
+
+
+def curate_with_gemini(articles: dict[int, dict]) -> dict:
+    """Passa gli articoli a Gemini per selezione, gerarchia, traduzione e riassunto."""
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        raise RuntimeError("Variabile d'ambiente GEMINI_API_KEY mancante.")
+
+    client = genai.Client(api_key=api_key)
+
+    # Riduciamo il payload inviato all'AI (niente URL o immagini, solo testo e ID)
+    compact_list = [
+        {
+            "id": a["id"],
+            "cat": a["category_hint"],
+            "src": a["source"],
+            "title": a["title"],
+            "snippet": a["snippet"],
+        }
+        for a in articles.values()
+    ]
+
+    prompt = f"""
+Sei il caporedattore di un quotidiano tech/generale personalizzato in ITALIANO.
+Ti passo una lista di articoli raccolti oggi da vari feed RSS (alcuni in inglese, alcuni in italiano).
+
+IL TUO COMPITO:
+1. TRADUCI in italiano naturale tutti i titoli e i riassunti degli articoli in inglese.
+2. EVITA DOPPIONI: se più fonti parlano dello stesso evento, scegli solo l'articolo migliore (più completo e affidabile).
+3. VALUTA IL LIVELLO 1 ("breaking"):
+   - Inserisci una notizia in "breaking" SOLO se è avvenuto un evento di portata storica, mondiale o straordinaria (es. morte di un leader mondiale o del Papa, scoppio di una guerra/crisi maggiore, crollo storico dei mercati, disastro gravissimo, scoperta scientifica epocale).
+   - Nella stragrande maggioranza dei giorni normali, "breaking" DEVE essere null. Non gonfiare notizie normali.
+4. SELEZIONA IL LIVELLO 2 ("top_stories"):
+   - Scegli esattamente 4 notizie principali della giornata (le più rilevanti tra mondo, economia, tech o sport di rilievo), diverse da "breaking".
+5. SELEZIONA IL LIVELLO 3 ("sections"):
+   - Per ciascuna delle 7 categorie esatte: "mondo", "tech", "finanza", "sport", "fantacalcio", "stampa3d", "videogiochi", scegli fino a 5 notizie (idealmente 5 se disponibili), senza ripetere quelle già usate in "breaking" o "top_stories".
+   - Per "sport", assegna obbligatoriamente un campo "tag" tra: "CALCIO", "BASKET", "ALTRO" (dai priorità a calcio e basket).
+   - Per "fantacalcio", assegna un "tag" tra: "INFORTUNI", "PROBABILI", "SQUALIFICATI", "CONSIGLI", "MERCATO".
+   - Per tutte le altre categorie, imposta "tag": null.
+
+Per OGNI notizia selezionata devi restituire:
+- "id": l'ID numerico esatto preso dalla lista fornita (NON inventare ID)
+- "title": titolo pulito in italiano (zero clickbait)
+- "summary": riassunto fattuale di 2 righe in italiano
+- "bullets": lista di esattamente 3 punti chiave brevi e chiari in italiano
+- "category": una tra ["mondo", "tech", "finanza", "sport", "fantacalcio", "stampa3d", "videogiochi"]
+- "tag": stringa (solo per sport/fantacalcio) oppure null
+
+Restituisci ESCLUSIVAMENTE un JSON valido con questa struttura esatta:
+{{
+  "breaking": null oppure {{ "id": 1, "title": "...", "summary": "...", "bullets": ["...", "...", "..."], "category": "mondo", "tag": null }},
+  "top_stories": [ ...4 oggetti... ],
+  "sections": {{
+    "mondo": [ ... ],
+    "tech": [ ... ],
+    "finanza": [ ... ],
+    "sport": [ ... ],
+    "fantacalcio": [ ... ],
+    "stampa3d": [ ... ],
+    "videogiochi": [ ... ]
+  }}
+}}
+
+LISTA ARTICOLI:
+{json.dumps(compact_list, ensure_ascii=False)}
+"""
+
+    response = client.models.generate_content(
+        model="gemini-2.5-flash",
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            temperature=0.2,
+        ),
+    )
+
+    return json.loads(response.text)
+
+
+def enrich_item(ai_item: dict | None, articles: dict[int, dict]) -> dict | None:
+    """Collega i dati generati dall'AI all'URL reale, fonte e immagine dell'articolo originale."""
+    if not ai_item:
+        return None
+
+    orig = articles.get(ai_item.get("id"))
+    if not orig:
+        return None
+
+    image_url = orig["image"]
+    if not image_url:
+        image_url = fetch_og_image(orig["url"])
+
+    return {
+        "id": orig["id"],
+        "title": ai_item.get("title", orig["title"]),
+        "summary": ai_item.get("summary", orig["snippet"]),
+        "bullets": ai_item.get("bullets", []),
+        "category": ai_item.get("category", orig["category_hint"]),
+        "tag": ai_item.get("tag"),
+        "source": orig["source"],
+        "url": orig["url"],
+        "published": orig["published"],
+        "image": image_url,
+    }
+
+
+def main():
+    articles = collect_articles(max_per_feed=8)
+    if not articles:
+        raise RuntimeError("Nessun articolo raccolto dai feed RSS.")
+
+    curated = curate_with_gemini(articles)
+
+    final_data = {
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "breaking": enrich_item(curated.get("breaking"), articles),
+        "top_stories": [
+            item for item in (enrich_item(x, articles) for x in curated.get("top_stories", []))
+            if item
+        ],
+        "sections": {},
+    }
+
+    for cat in FEEDS.keys():
+        raw_list = curated.get("sections", {}).get(cat, [])
+        final_data["sections"][cat] = [
+            item for item in (enrich_item(x, articles) for x in raw_list)
+            if item
+        ]
+
+    with open("news_data.json", "w", encoding="utf-8") as f:
+        json.dump(final_data, f, ensure_ascii=False, indent=2)
+
+    print("news_data.json generato con successo!")
+
+
+if __name__ == "__main__":
+    main()
