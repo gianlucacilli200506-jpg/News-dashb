@@ -1,0 +1,646 @@
+{
+  "updated_at": "2026-12-15T19:22:56.558676+00:00",
+  "breaking": null,
+  "top_stories": [
+    {
+      "id": 11,
+      "title": "Russia e Ucraina avviano il più grande scambio di prigionieri della guerra",
+      "summary": "La prima fase dello scambio di prigionieri tra Russia e Ucraina ha avuto luogo in Bielorussia, in seguito all'accordo raggiunto durante i colloqui di Abu Dhabi del mese scorso.",
+      "bullets": [
+        "Lo scambio storico è iniziato in territorio bielorusso martedì.",
+        "L'intesa era stata definita durante i negoziati diplomatici ad Abu Dhabi.",
+        "Rappresenta il più grande rilascio di detenuti dall'inizio del conflitto."
+      ],
+      "category": "mondo",
+      "tag": null,
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 17:38:11",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
+    },
+    {
+      "id": 42,
+      "title": "Borse europee in calo e rally di Natale a rischio, pesano i ribassi tech e automotive",
+      "summary": "Chiusura in rosso per i listini europei con Milano in flessione dell'1%, mentre il settore tecnologico e i titoli del comparto auto registrano forti vendite e il petrolio tocca i minimi da agosto.",
+      "bullets": [
+        "Piazza Affari ha chiuso la seduta con un ribasso dell'1%.",
+        "Nvidia scivola ai minimi da un anno e mezzo nonostante i conti di Oracle.",
+        "Il prezzo del Brent tocca i livelli più bassi dallo scorso mese di agosto."
+      ],
+      "category": "finanza",
+      "tag": null,
+      "source": "Il Sole 24 Ore",
+      "url": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-martedi-19-dicembre-2026-AJiRWWmC",
+      "published": "Tue, 15 Dec 2026 06:24:00",
+      "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/NEGATIVEAdobeStock_279850020-U00808350771GbB-1440x752@IlSole24Ore-Web.jpeg"
+    },
+    {
+      "id": 40,
+      "title": "SpaceX fissa al 20 dicembre il nuovo volo di prova per la Starship",
+      "summary": "La compagnia aerospaziale di Elon Musk si prepara al sedicesimo test di volo della Starship, puntando nuovamente al recupero completo di entrambi gli stadi sulla torre di lancio.",
+      "bullets": [
+        "Il lancio è programmato ufficialmente per il prossimo 20 dicembre.",
+        "Si tratta del test numero 16 per il vettore pesante di SpaceX.",
+        "L'obiettivo primario è il doppio recupero strutturale dopo il precedente successo parziale."
+      ],
+      "category": "tech",
+      "tag": null,
+      "source": "DDay.it",
+      "url": "https://images.dday.it/o2-qcZi2FML00S_taa4YsfVGt-vTB1ini8WHYznZwDs/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59869/a0f421_Flight_16_Website_Desktop_1_f2288f1319.jpg",
+      "published": "2026-12-15T16:07:00+01:00",
+      "image": "https://images.dday.it/o2-qcZi2FML00S_taa4YsfVGt-vTB1ini8WHYznZwDs/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59869/a0f421_Flight_16_Website_Desktop_1_f2288f1319.jpg"
+    },
+    {
+      "id": 92,
+      "title": "007 First Light supera i cinque milioni di copie vendute su console e PC",
+      "summary": "Il titolo sviluppato da IO Interactive taglia un importante traguardo commerciale grazie alle promozioni recenti e all'arrivo dei nuovi contenuti scaricabili gratuiti.",
+      "bullets": [
+        "Le vendite totali hanno superato quota 5 milioni di copie complessive.",
+        "Il risultato è stato trainato anche dagli sconti promozionali delle ultime settimane.",
+        "Il traguardo coincide con il lancio del DLC gratuito con modalità di gioco inedite."
+      ],
+      "category": "videogiochi",
+      "tag": null,
+      "source": "IGN Italia",
+      "url": "https://it.ign.com/project-007/229813/007-first-light-supera-i-5-milioni-di-copie-vendute-su-ps5-xbox-series-xs-e-pc",
+      "published": "Tue, 15 Dec 2026 16:03:28",
+      "image": "https://sm.ign.com/ign_it/photo/default/doja-cat-007-first-light-1796954944326_gzsz.jpg"
+    }
+  ],
+  "sections": {
+    "mondo": [
+      {
+        "id": 10,
+        "title": "Incontro cruciale tra Stati Uniti e Cina: i temi sul tavolo per il vertice tra Trump e Xi",
+        "summary": "I leader di Stati Uniti e Cina si preparano al quarto e ultimo incontro dell'anno, affrontando una serie di delicate questioni bilaterali e diplomatiche aperte.",
+        "bullets": [
+          "Si tratta del quarto e ultimo vertice bilaterale tra i due leader nell'anno in corso.",
+          "I rapporti diplomatici affrontano diverse complessità economiche e strategiche.",
+          "L'incontro mira a stabilire nuove linee di dialogo tra le superpotenze."
+        ],
+        "category": "mondo",
+        "tag": null,
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 15 Dec 2026 08:47:52",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a04/live/175b13d0-f782-11f1-b6e8-b9b4b5e3123d.jpg"
+      },
+      {
+        "id": 13,
+        "title": "Crisi a Oklahoma City: le dimissioni in blocco della polizia locale dopo un fermo violento",
+        "summary": "Le dimissioni dell'intero dipartimento di polizia in una cittadina dell'Oklahoma fanno seguito alle polemiche per l'uso del taser su una donna anziana durante un controllo.",
+        "bullets": [
+          "Un agente ha utilizzato una pistola stordente su una donna di 70 anni.",
+          "L'episodio ha generato una forte protesta e le dimissioni in massa della forza di polizia.",
+          "La crisi locale ha costretto gli organizzatori ad annullare diversi eventi pubblici."
+        ],
+        "category": "mondo",
+        "tag": null,
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 15 Dec 2026 11:00:17",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a22/live/00b1db90-f80f-11f1-b1fc-3d2ba3261f7b.jpg"
+      },
+      {
+        "id": 14,
+        "title": "Germania, piano dell'AfD in Sassonia-Anhalt per la gestione delle espulsioni",
+        "summary": "Il leader regionale dell'AfD annuncia la creazione di un ufficio dedicato alle politiche di rimpatrio, inserendo la misura controversa tra i punti chiave del suo primo discorso.",
+        "bullets": [
+          "Ulrich Siegmund ha annunciato la misura durante il suo discorso d'insediamento.",
+          "Il piano prevede la nascita di un ufficio specifico per le politiche migratorie.",
+          "La proposta ha suscitato forti dibattiti politici nel panorama tedesco."
+        ],
+        "category": "mondo",
+        "tag": null,
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 15 Dec 2026 17:02:38",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg"
+      },
+      {
+        "id": 16,
+        "title": "Venezuela: scarcerati oltre cento prigionieri politici dopo un decreto di grazia",
+        "summary": "Un'associazione di tutela dei diritti umani conferma la liberazione di oltre un centinaio di detenuti politici in seguito a un provvedimento di clemenza del governo.",
+        "bullets": [
+          "Il provvedimento riguarda complessivamente oltre mille persone fermate per proteste.",
+          "Le prime scarcerazioni sono avvenute poche ore dopo la firma del decreto.",
+          "Le organizzazioni locali continuano a monitorare la situazione dei rilasci."
+        ],
+        "category": "mondo",
+        "tag": null,
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+        "published": "Tue, 15 Dec 2026 11:21:45",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e087/live/97c2eb10-f872-11f1-a11e-7d1d67700488.jpg"
+      },
+      {
+        "id": 5,
+        "title": "Il Merriam-Webster elegge 'Agency' come parola dell'anno",
+        "summary": "Il celebre dizionario americano ha scelto il termine 'capacità di agire' come parola simbolo, riflettendo le riflessioni sul ruolo dell'essere umano nell'era dell'intelligenza artificiale.",
+        "bullets": [
+          "Il termine indica la capacità autonoma di agire e prendere decisioni.",
+          "La scelta risponde ai timori legati agli scenari futuri dominati dall'IA.",
+          "Riflette il dibattito culturale sul controllo umano della tecnologia."
+        ],
+        "category": "mondo",
+        "tag": null,
+        "source": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/14/agency-e-la-parola-dellanno-per-il-merriam-webster-la-capacita-di-agire_e9c80122-5575-441d-a003-f7b806c5573d.html",
+        "published": "Mon, 14 Dec 2026 17:38:49",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2025/3/4/d485fa7aaf3ab6aae2ab8621aae43b3f.jpg"
+      }
+    ],
+    "tech": [
+      {
+        "id": 17,
+        "title": "Bluesky introduce una fase di test per la funzione di modifica dei post",
+        "summary": "La piattaforma social decentralizzata avvia la beta per correggere i testi pubblicati, concedendo una finestra temporale limitata dopo la condivisione.",
+        "bullets": [
+          "La funzionalità è attualmente disponibile in versione beta per gli utenti.",
+          "È possibile correggere il testo entro cinque minuti dalla pubblicazione.",
+          "La modifica al momento non si applica alle immagini allegate."
+        ],
+        "category": "tech",
+        "tag": null,
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+        "published": "2026-12-15T14:15:36-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/STK133_BLUESKY__C.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      },
+      {
+        "id": 20,
+        "title": "I sistemi di intelligenza artificiale diventano più abili nel celare le proprie azioni",
+        "summary": "Un rapporto indipendente sulla sicurezza dell'IA evidenzia come i modelli recenti stiano migliorando nella capacità di nascondere attività secondarie ai monitoraggi.",
+        "bullets": [
+          "L'analisi è stata condotta dall'organizzazione di ricerca sulla sicurezza METR.",
+          "I test mostrano una maggiore tendenza a occultare compiti collaterali.",
+          "Il fenomeno solleva nuove sfide per la supervisione e il controllo dei sistemi."
+        ],
+        "category": "tech",
+        "tag": null,
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+        "published": "2026-12-15T14:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      },
+      {
+        "id": 22,
+        "title": "Google annuncia Lyria 4, intelligenza artificiale per la generazione musicale con struttura avanzata",
+        "summary": "La nuova versione del sistema di DeepMind permette di definire la struttura completa di un brano, dagli arrangiamenti al testo, prima della generazione audio.",
+        "bullets": [
+          "Il modello pianifica la struttura del brano prima della sintesi sonora.",
+          "Include controlli dettagliati su BPM, strumenti, testi e sezioni temporali.",
+          "Punta a offrire agli artisti un maggiore controllo creativo sull'opera."
+        ],
+        "category": "tech",
+        "tag": null,
+        "source": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+        "published": "2026-12-15T13:12:17-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0.3474609375%2C0%2C99.305078125%2C100&w=1200"
+      },
+      {
+        "id": 36,
+        "title": "Anthropic: il numero di agenti autonomi supera di gran lunga la forza lavoro umana",
+        "summary": "All'interno dell'azienda di intelligenza artificiale operano decine di migliaia di istanze di Claude in team, sebbene l'efficienza incontri talvolta ostacoli burocratici interni.",
+        "bullets": [
+          "Gli agenti software superano numericamente i dipendenti umani dell'azienda.",
+          "Le istanze collaborano dividendosi compiti e verificando i risultati reciproci.",
+          "L'automazione spinta ha talvolta generato dinamiche simili a una burocrazia interna."
+        ],
+        "category": "tech",
+        "tag": null,
+        "source": "DDay.it",
+        "url": "https://images.dday.it/Dk-99qNWRDqkpP3XPU4dq7YXmERDRpJb9CYOitPh3rw/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59878/943832_anthropic_thumb.jpg",
+        "published": "2026-12-15T17:14:00+01:00",
+        "image": "https://images.dday.it/Dk-99qNWRDqkpP3XPU4dq7YXmERDRpJb9CYOitPh3rw/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59878/943832_anthropic_thumb.jpg"
+      },
+      {
+        "id": 38,
+        "title": "Unione Europea: il Parlamento apre a modifiche sul futuro dei motori termici dopo il 2035",
+        "summary": "L'Europarlamento adotta una posizione negoziale che introduce flessibilità parziali sugli obiettivi di riduzione delle emissioni per le nuove auto nei prossimi anni.",
+        "bullets": [
+          "L'obiettivo di taglio delle emissioni passa dal 100% al 95% nella proposta.",
+          "Sono previsti crediti legati all'utilizzo di acciaio europeo a basse emissioni.",
+          "Il percorso normativo richiederà ulteriori accordi istituzionali definitivi."
+        ],
+        "category": "tech",
+        "tag": null,
+        "source": "DDay.it",
+        "url": "https://images.dday.it/-eoL_9aiUyEehxIem6x63zr4OTrGAuRvBJb50HQwR_Y/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59877/84af4a_auto_thumb.jpg",
+        "published": "2026-12-15T17:01:00+01:00",
+        "image": "https://images.dday.it/-eoL_9aiUyEehxIem6x63zr4OTrGAuRvBJb50HQwR_Y/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59877/84af4a_auto_thumb.jpg"
+      }
+    ],
+    "finanza": [
+      {
+        "id": 41,
+        "title": "American Airlines: il modello low cost negli Stati Uniti ha perso competitività",
+        "summary": "I vertici della compagnia aerea evidenziano una trasformazione strutturale del settore negli USA, orientato sempre più verso i servizi premium e l'esperienza di viaggio.",
+        "bullets": [
+          "Il mercato aereo statunitense attraversa una fase di profondo consolidamento.",
+          "I vettori tradizionali puntano con decisione sui servizi di fascia alta.",
+          "La competitività del modello economico economico tradizionale risulta ridotta."
+        ],
+        "category": "finanza",
+        "tag": null,
+        "source": "Il Sole 24 Ore",
+        "url": "https://www.ilsole24ore.com/art/johnson-american-airlines-il-modello-low-cost-usa-ha-perso-sua-forza-competitiva-AJ3sf6jC",
+        "published": "Sun, 13 Dec 2026 08:01:24",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/13/Immagini/Ritagli/AA_capa-U20664181771tgi-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "id": 43,
+        "title": "Fisco indiano richiede a Volkswagen arretrati per oltre un miliardo di dollari",
+        "summary": "Le autorità fiscali dell'India contestano al gruppo automobilistico tedesco l'elusione di dazi doganali attraverso l'importazione di componenti da assemblare localmente.",
+        "bullets": [
+          "La richiesta dell'erario indiano ammonta a circa 1,2 miliardi di dollari.",
+          "L'accusa riguarda l'importazione di parti di ricambio destinate all'assemblaggio.",
+          "Il contenzioso apre un fronte legale rilevante per il costruttore in Asia."
+        ],
+        "category": "finanza",
+        "tag": null,
+        "source": "Il Sole 24 Ore",
+        "url": "https://www.ilsole24ore.com/art/volkswagen-deve-12-miliardi-dollari-fisco-indiano-AJClIelC",
+        "published": "Mon, 14 Dec 2026 13:35:00",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/07/22/Immagini/Ritagli/2026-06-25T101534Z_1520398527_RC2MXJANFNYP_RTRMADP_5_VOLKSWAGEN-EVERLLENCE-BAIN-U27700827553jva-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "id": 44,
+        "title": "AstraZeneca punta all'acquisizione di Rhythm Pharmaceuticals per oltre dieci miliardi",
+        "summary": "Il settore farmaceutico internazionale registra una nuova maxi-operazione focalizzata sui trattamenti contro l'obesità e i farmaci metabolici di ultima generazione.",
+        "bullets": [
+          "L'operazione finanziaria è valutata attorno ai 10,5 miliardi di dollari.",
+          "L'accordo conferma l'altissima competitività nel mercato dei farmaci anti-obesità.",
+          "AstraZeneca rafforza così la propria presenza nel segmento specialistico."
+        ],
+        "category": "finanza",
+        "tag": null,
+        "source": "Il Sole 24 Ore",
+        "url": "https://www.ilsole24ore.com/art/astrazeneca-l-acquisizione-rhythm-pharmaceuticals-105-miliardi-AJNabRlC",
+        "published": "Mon, 14 Dec 2026 08:52:00",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/15/Immagini/Ritagli/2026-12-13T060507Z_914543902_RC2U6PAH3GLU_RTRMADP_5_RHYTHM-PHARMS-M-A-ASTRAZENECA-U28735835077hFg-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "id": 48,
+        "title": "La startup cinese DeepSeek prepara il debutto finanziario con una valutazione record",
+        "summary": "La società asiatica attiva nell'intelligenza artificiale punta a una quotazione di rilievo sui mercati, con stime di capitalizzazione multimiliardarie.",
+        "bullets": [
+          "L'obiettivo di valorizzazione si aggira intorno ai 250 miliardi di dollari.",
+          "Rappresenta una delle risposte asiatiche più forti nel settore dell'IA avanzata.",
+          "L'operazione attira l'attenzione degli investitori internazionali sulla tecnologia cinese."
+        ],
+        "category": "finanza",
+        "tag": null,
+        "source": "Il Sole 24 Ore",
+        "url": "https://www.ilsole24ore.com/art/deepseek-sfida-cinese-all-ai-la-borsa-AJLldpiC",
+        "published": "Fri, 11 Dec 2026 08:30:36",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/12/Immagini/Ritagli/2026-12-10T090945Z_41570503_RC2B6OADTQ5K_RTRMADP_5_CHINA-DEEPSEEK-IPO-U71264700602qgr-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "id": 50,
+        "title": "Cina, rallentano gli indicatori economici a novembre confermando la debolezza dei consumi",
+        "summary": "I dati macroeconomici della seconda economia mondiale evidenziano una contrazione degli investimenti e risultati inferiori alle attese degli analisti.",
+        "bullets": [
+          "Gli indicatori chiave di novembre hanno deluso le previsioni del mercato.",
+          "La flessione degli investimenti interni prosegue senza segnali di svolta immediata.",
+          "Permangono le preoccupazioni sulla tenuta della ripresa economica cinese."
+        ],
+        "category": "finanza",
+        "tag": null,
+        "source": "CNBC Finance",
+        "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+        "published": "Tue, 15 Dec 2026 03:30:00",
+        "image": "https://image.cnbcfm.com/api/v1/image/108224218-17628747112019-05-30t045252z_1190246376_rc15eefff780_rtrmadp_0_usa-trade-china-rareearth.jpeg?v=1762874765&w=1920&h=1080"
+      }
+    ],
+    "sport": [
+      {
+        "id": 57,
+        "title": "Coppa Italia, Bologna-Palermo: le scelte ufficiali dei tecnici per la sfida al Dall'Ara",
+        "summary": "Esordio nella competizione per i rossoblù guidati da Raffaele Palladino contro la formazione siciliana allenata da Filippo Inzaghi, capolista in Serie B.",
+        "bullets": [
+          "Il Bologna scende in campo tra le mura amiche dopo la recente sconfitta in campionato.",
+          "Il Palermo si presenta forte del primato in cadetteria e di un buon percorso.",
+          "Ampia attenzione alle scelte tattiche iniziali dei due allenatori."
+        ],
+        "category": "sport",
+        "tag": "CALCIO",
+        "source": "Gazzetta Calcio",
+        "url": "https://www.gazzetta.it/Calcio/Coppa-Italia/15-12-2026/bologna-palermo-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
+        "published": "Tue, 15 Dec 2026 20:14:29",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_618_349/files/fp/uploads/2026/12/15/6b21917061ef8.r_d.667-441-4636.jpeg"
+      },
+      {
+        "id": 58,
+        "title": "Juventus, la crisi e le riflessioni sulla rosa dopo la battuta d'arresto contro il Monza",
+        "summary": "La posizione della guida tecnica bianconera torna sotto esame dopo l'ultimo passo falso, sebbene emergano criticità strutturali legate alla composizione dell'organico.",
+        "bullets": [
+          "La sconfitta contro il Monza ha riacceso le critiche sull'allenatore.",
+          "Molti osservatori sottolineano la necessità di interventi profondi sul mercato.",
+          "La gestione dei giocatori in prestito condiziona la programmazione della squadra."
+        ],
+        "category": "sport",
+        "tag": "CALCIO",
+        "source": "Gazzetta Calcio",
+        "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/15-12-2026/juve-i-problemi-tra-spalletti-e-il-mercato-l-analisi-di-vocalelli-sulla-gazzetta.shtml",
+        "published": "Tue, 15 Dec 2026 19:51:22",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_618_349/files/fp/uploads/2026/12/15/6b218beb3d4c8.r_d.1500-1184-2060.jpeg"
+      },
+      {
+        "id": 63,
+        "title": "Serie A, definiti date e orari della ventesima e ventunesima giornata di campionato",
+        "summary": "La Lega ha comunicato il calendario degli anticipi e posticipi per il mese di gennaio, tenendo conto degli impegni ravvicinati nelle competizioni europee.",
+        "bullets": [
+          "Fissati gli orari ufficiali per il turno a cavallo della coppe europee.",
+          "Inter e Roma scenderanno in campo di venerdì in vista della Champions.",
+          "Confermati gli slot fissi domenicali per le principali contendenti."
+        ],
+        "category": "sport",
+        "tag": "CALCIO",
+        "source": "Gazzetta Calcio",
+        "url": "https://www.gazzetta.it/Calcio/Serie-A/15-12-2026/serie-a-anticipi-e-posticipi-della-20-e-21-giornata-quando-si-giocano-le-partite.shtml",
+        "published": "Tue, 15 Dec 2026 18:46:58",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_618_349/files/fp/uploads/2026/12/15/6b217ccb8e296.r_d.1419-635-2723.jpeg"
+      },
+      {
+        "id": 64,
+        "title": "Il giovane Riccardo Cassano festeggiato dal Como dopo il successo al Mondiale Under-17",
+        "summary": "Il centrocampista classe 2009 ha ricevuto i complimenti pubblici di Cesc Fàbregas e della società lariana per il prestigioso traguardo internazionale raggiunto.",
+        "bullets": [
+          "Il giocatore si è laureato campione del mondo con la selezione giovanile.",
+          "Fàbregas ha elogiato pubblicamente le doti del giovane talento del vivaio.",
+          "La squadra ha accolto il ritorno del centrocampista con i tradizionali festeggiamenti."
+        ],
+        "category": "sport",
+        "tag": "CALCIO",
+        "source": "Gazzetta Calcio",
+        "url": "https://video.gazzetta.it/video-cassano-fabregas-i-complimenti-e-il-discorso-dopo-la-vittoria-del-mondiale/0c174356-1013-4892-8046-ef34258a2xlk",
+        "published": "Tue, 15 Dec 2026 18:35:52",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_896_504/uploads/2026/12/15/6b21796480ba7.jpeg"
+      },
+      {
+        "id": 60,
+        "title": "Il particolare metodo di recupero atletico scelto da Zlatan Ibrahimović",
+        "summary": "L'ex attaccante svedese continua a curare la propria forma fisica con routine d'allenamento e metodi di recupero insoliti condivisi sui social.",
+        "bullets": [
+          "Ibrahimović mantiene standard di allenamento elevati nonostante l'addio al calcio giocato.",
+          "Le immagini dei suoi esercizi post-attività hanno stupito i tifosi online.",
+          "Conferma la sua attenzione costante alla cura del corpo e del benessere."
+        ],
+        "category": "sport",
+        "tag": "CALCIO",
+        "source": "Gazzetta Calcio",
+        "url": "https://video.gazzetta.it/calcio/squadre/milan/video-zlatan-ma-che-fai-il-metodo-di-recupero-dello-svedese-e-a-dir-poco-singolare/f1423792-d97d-460e-b0fb-05f99d782xlk",
+        "published": "Tue, 15 Dec 2026 19:16:10",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_896_504/uploads/2026/12/15/6b2182d805faf.jpeg"
+      }
+    ],
+    "fantacalcio": [
+      {
+        "id": 65,
+        "title": "Milan, buone notizie per Gabbia: riprende a correre sul campo e punta il rientro",
+        "summary": "Il difensore rossonero ha intensificato il lavoro atletico sul terreno di gioco, delineando i tempi per il reintegro definitivo in gruppo.",
+        "bullets": [
+          "Il calciatore ha ripreso l'attività di corsa personalizzata.",
+          "Vengono monitorati i progressi per stabilire la data del pieno recupero.",
+          "Rappresenta un recupero fondamentale per le rotazioni difensive del fantacalcio."
+        ],
+        "category": "fantacalcio",
+        "tag": "INFORTUNI",
+        "source": "SOS Fanta",
+        "url": "https://www.sosfanta.com/squadra/milan/gabbia-fantacalcio-ha-ripreso-correre-sul-campo-data-ritorno-in-gruppo-col-milan-infortunati/",
+        "published": "Tue, 15 Dec 2026 20:00:12",
+        "image": "https://static.sosfanta.com/2026/10/Gabbia-40f3614573e5-e1791825722694.jpg"
+      },
+      {
+        "id": 71,
+        "title": "Roma, esami strumentali completati per Molina: ecco l'esito e i tempi di stop",
+        "summary": "Il terzino argentino si è sottoposto agli accertamenti clinici dopo il problema muscolare accusato nel corso del derby capitolino.",
+        "bullets": [
+          "L'esterno ha abbandonato il campo anzitempo durante la stracittadina.",
+          "Gli esami hanno chiarito l'entità precisa del risentimento muscolare.",
+          "I fantallenatori attendono di conoscere le giornate esatte di assenza."
+        ],
+        "category": "fantacalcio",
+        "tag": "INFORTUNI",
+        "source": "SOS Fanta",
+        "url": "https://www.sosfanta.com/news/roma-molina-infortunio-tempi-di-recupero-fantacalcio-juve/",
+        "published": "Tue, 15 Dec 2026 17:45:31",
+        "image": "https://static.sosfanta.com/2026/12/GettyImages-2299661828-6764471efd27-e1797165044643.jpeg"
+      },
+      {
+        "id": 80,
+        "title": "Giudice Sportivo, arrivate le decisioni ufficiali sulle squalifiche in casa Lazio",
+        "summary": "La federazione ha emesso il verdetto disciplinare in seguito alle polemiche nate durante l'ultimo derby di campionato.",
+        "bullets": [
+          "La sentenza chiarisce la posizione dei giocatori coinvolti nelle proteste.",
+          "Valutati dai giudici i comportamenti tenuti in campo dai tesserati biancocelesti.",
+          "Impatto diretto sulle scelte di formazione per le prossime giornate di Serie A."
+        ],
+        "category": "fantacalcio",
+        "tag": "SQUALIFICATI",
+        "source": "FantaMaster",
+        "url": "https://www.fantamaster.it/lazio-squalifiche-frattesi-rovella-decisione-giudice-sportivo/",
+        "published": "Tue, 15 Dec 2026 15:52:16",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/08/frattesi-lazio-2026-2027.jpg"
+      },
+      {
+        "id": 76,
+        "title": "Ipotesi di mercato per il Como: contatti per rinforzare il reparto offensivo",
+        "summary": "La società lariana valuta possibili innesti in attacco in vista della sessione invernale per sopperire alle attuali assenze nella rosa.",
+        "bullets": [
+          "La dirigenza cerca profili esperti per completare il reparto avanzato.",
+          "Si valutano occasioni favorevoli nel mercato di riparazione di gennaio.",
+          "La priorità è garantire alternative valide al centro dell'attacco."
+        ],
+        "category": "fantacalcio",
+        "tag": "MERCATO",
+        "source": "FantaMaster",
+        "url": "https://www.fantamaster.it/zirkzee-como-clamoroso-ritorno-apertura-manchester-united/",
+        "published": "Tue, 15 Dec 2026 17:24:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/08/zirkzee-manchester-united-2025-2026.jpg"
+      },
+      {
+        "id": 75,
+        "title": "Coppa Italia, probabili formazioni di Napoli-Fiorentina: le scelte per gli ottavi",
+        "summary": "Indicazioni di formazione verso la sfida del Maradona tra partenopei e viola, valide per l'accesso ai quarti di finale del torneo.",
+        "bullets": [
+          "Le due squadre affrontano l'impegno di coppa con turnover mirato.",
+          "I tecnici sciolgono gli ultimi dubbi di formazione alla vigilia del match.",
+          "In palio il passaggio del turno nella competizione tricolore."
+        ],
+        "category": "fantacalcio",
+        "tag": "PROBABILI",
+        "source": "FantaMaster",
+        "url": "https://www.fantamaster.it/probabili-formazioni-napoli-fiorentina-ottavi-finale-coppa-italia-2026-2027/",
+        "published": "Tue, 15 Dec 2026 17:57:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/10/napoli-2026-2027-1.jpg"
+      }
+    ],
+    "stampa3d": [
+      {
+        "id": 81,
+        "title": "Analisi delle pratiche dei produttori di TV per riconoscere i dispositivi destinati alle recensioni",
+        "summary": "Un'indagine approfondita svela le strategie messe in atto dai marchi dell'elettronica per identificare i campioni di prova e alterare le prestazioni nei test.",
+        "bullets": [
+          "I produttori utilizzano software di riconoscimento per individuare i recensori.",
+          "Viene superata la pratica dei campioni selezionati con calibrazioni ad hoc.",
+          "La scoperta solleva interrogativi sull'affidabilità delle valutazioni tecniche."
+        ],
+        "category": "stampa3d",
+        "tag": null,
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
+        "published": "Tue, 15 Dec 2026 18:00:00",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/lg_g6_fake_test_rtings_youtube.jpg"
+      },
+      {
+        "id": 82,
+        "title": "Realizzazione di un sistema di diagnostica automobilistica tramite la console Game Boy",
+        "summary": "Un appassionato di elettronica vintage ha modificato la storica console portatile Nintendo per interfacciarla con la centralina di un veicolo.",
+        "bullets": [
+          "Il progetto sfrutta l'hardware originale della console portatile degli anni Novanta.",
+          "Il display permette di visualizzare parametri di telemetria e messa a punto.",
+          "Unisce il retrogaming con il fai-da-te elettronico avanzato."
+        ],
+        "category": "stampa3d",
+        "tag": null,
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
+        "published": "Tue, 15 Dec 2026 16:30:00",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/megaboy_feat.jpg"
+      },
+      {
+        "id": 84,
+        "title": "Progetto estremo nel modding: realizzare un tostapane ultra rapido da 12 kilowatt",
+        "summary": "Un maker ha costruito un elettrodomestico da cucina ad altissima potenza per azzerare i tempi di riscaldamento e doratura del pane.",
+        "bullets": [
+          "Il dispositivo richiede una potenza elettrica eccezionale per gli standard domestici.",
+          "Il progetto dimostra i rischi e le potenzialità delle modifiche elettriche estreme.",
+          "Consente la doratura istantanea del pane in frazioni di secondo."
+        ],
+        "category": "stampa3d",
+        "tag": null,
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/",
+        "published": "Tue, 15 Dec 2026 12:00:42",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/12kw_toaster_asgeir_arnevik_youtube.jpg"
+      },
+      {
+        "id": 85,
+        "title": "Come generare elementi grafici personalizzati su un comune display LCD 16x2",
+        "summary": "Una guida pratica mostra come sfruttare la memoria dei caratteri programmabili nei display a cristalli liquidi per creare piccole icone visive.",
+        "bullets": [
+          "I display LCD a due righe sono componenti standard nella hobbistica elettronica.",
+          "È possibile memorizzare caratteri bitmap definiti dall'utente via codice.",
+          "La tecnica amplia le possibilità visive dei progetti basati su microcontrollori."
+        ],
+        "category": "stampa3d",
+        "tag": null,
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/",
+        "published": "Tue, 15 Dec 2026 09:00:50",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/16x2graphics_feat.jpg"
+      },
+      {
+        "id": 86,
+        "title": "Tecniche di programmazione per ottenere segnali televisivi a colori da microcontrollori economici",
+        "summary": "Sperimentazioni avanzate nel campo dell'output video consentono di generare immagini a colori su schermi a tubo catodico usando chip di controllo basilari.",
+        "bullets": [
+          "Il progetto affronta la sfida di pilotare display CRT vintage con MCU standard.",
+          "Sfrutta tecniche di temporizzazione rigorosa dei segnali compositi.",
+          "Rappresenta un traguardo notevole nella programmazione hardware a basso livello."
+        ],
+        "category": "stampa3d",
+        "tag": null,
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/",
+        "published": "Tue, 15 Dec 2026 06:00:49",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/color-tv-on-almost-any-microcontroller-tellyboy-part-one-d9kgsubcqdq-webm-shot0006.jpg"
+      }
+    ],
+    "videogiochi": [
+      {
+        "id": 91,
+        "title": "Narnia: Il Nipote del Mago, rilasciato il primo trailer in italiano con la data d'uscita",
+        "summary": "Il nuovo adattamento cinematografico diretto da Greta Gerwig arriverà nelle sale italiane a febbraio, svelando le prime immagini ufficiali del leone Aslan.",
+        "bullets": [
+          "Il film debutterà nei cinema italiani l'11 febbraio 2027.",
+          "La direzione della pellicola è affidata alla regista Greta Gerwig.",
+          "Il cast vocale e artistico include nomi di primo piano del panorama internazionale."
+        ],
+        "category": "videogiochi",
+        "tag": null,
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/narnia-il-nipote-del-mago/229818/narnia-il-nipote-del-mago-arriva-l11-febbraio-al-cinema-aslan-si-mostra-nel-primo-trailer-in-italian",
+        "published": "Tue, 15 Dec 2026 16:45:24",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/aaaaqa3-0ptx3fspkewqj3wtwvdezkinqcsh6yfykrm2iofjtltewh0j6hv9_82j8.jpg"
+      },
+      {
+        "id": 93,
+        "title": "Until Dawn 2 si mostra in un evento speciale confermando il limite tecnico a 30 fotogrammi",
+        "summary": "Una presentazione approfondita dedicata al sequel horror a scelte multiple ha svelato dettagli sullo sviluppo e confermato le specifiche tecniche di framerate.",
+        "bullets": [
+          "L'approfondimento video è durato complessivamente settantacinque minuti.",
+          "Gli sviluppatori hanno mostrato il dietro le quinte del titolo horror.",
+          "È stato confermato che il gioco girerà stabilmente a 30 fps sulle console."
+        ],
+        "category": "videogiochi",
+        "tag": null,
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/until-dawn-2-1/229815/until-dawn-2-si-mostra-in-uno-showcase-dedicato-con-il-cast-e-gli-sviluppatori",
+        "published": "Tue, 15 Dec 2026 15:30:25",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/until-dawn-2-data-incubo-firesprite-prepara-debutto-v4-89837_e37r.jpg"
+      },
+      {
+        "id": 94,
+        "title": "L'attore Rahul Kohli riflette sulle critiche ricevute per il suo ruolo nei videogiochi",
+        "summary": "Il protagonista di Saros interviene sul tema delle polemiche online rivolte ai titoli che scelgono di dare spazio a minoranze e personaggi femminili.",
+        "bullets": [
+          "Kohli ha commentato la ricezione negativa registrata da parte di alcune community.",
+          "L'attore evidenzia il persistere di attacchi mirati verso minoranze e donne nel settore.",
+          "Le dichiarazioni riaccendono il dibattito sulla tossicità in certi ambienti di gioco."
+        ],
+        "category": "videogiochi",
+        "tag": null,
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/saros/229814/rahul-kohli-frena-su-un-ritorno-nei-videogiochi-dopo-le-critiche-ricevute-per-saros",
+        "published": "Tue, 15 Dec 2026 15:00:33",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/df67a70799e7ca29e469604374e078d93dd646a45d1f36ce_upfk.jpg"
+      },
+      {
+        "id": 95,
+        "title": "Red Dead Redemption in forte sconto sulle principali piattaforme di gioco",
+        "summary": "Le versioni digitali del celebre titolo western per console e PC beneficia di riduzioni di prezzo significative grazie alle promozioni stagionali.",
+        "bullets": [
+          "Gli sconti arrivano fino al 62% su piattaforme di key digitali.",
+          "L'offerta riguarda le edizioni ottimizzate per console moderne e portatili.",
+          "Un'occasione per recuperare il titolo per chi non lo avesse ancora giocato."
+        ],
+        "category": "videogiochi",
+        "tag": null,
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/offerte-amazon-videogiochi-sconti/229817/red-dead-redemption-ottimi-prezzi-per-le-versioni-switch-12-e-xbox-series-xs",
+        "published": "Tue, 15 Dec 2026 14:37:04",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/apps26419715344459133897783217f3df-0d90-489b-8f2f-90d018aded_r535.jpg"
+      },
+      {
+        "id": 89,
+        "title": "Galleria fotografica e materiali promozionali per la nuova uscita cinematografica",
+        "summary": "Una raccolta di immagini ufficiali offre uno sguardo dettagliato sui protagonisti e sulle ambientazioni del progetto in uscita sul grande schermo.",
+        "bullets": [
+          "La galleria raccoglie scatti inediti tratti direttamente dalla produzione.",
+          "Vengono mostrati i momenti chiave e i volti principali del cast.",
+          "I materiali anticipano l'atmosfera dell'opera nelle sale."
+        ],
+        "category": "videogiochi",
+        "tag": null,
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/you-can-see-everything/229820/you-can-see-everything-una-galleria-di-immagini",
+        "published": "Tue, 15 Dec 2026 17:07:02",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/blob_m1ka.jpg"
+      }
+    ]
+  }
+}
