@@ -11,7 +11,7 @@ from bs4 import BeautifulSoup
 from google import genai
 from google.genai import types
 
-# --- CONFIGURAZIONE FONTI RSS AMPLIATE ---
+# --- CONFIGURAZIONE FONTI RSS ---
 FEEDS = {
     "mondo": [
         ("Il Post", "https://www.ilpost.it/feed/"),
@@ -37,6 +37,11 @@ FEEDS = {
         ("ESPN NBA", "https://www.espn.com/espn/rss/nba/news"),
         ("PianetaBasket", "https://www.pianetabasket.com/rss/"),
     ],
+    "juventus": [
+        ("TuttoJuve", "https://www.tuttojuve.com/rss/"),
+        ("JuventusNews24", "https://www.juventusnews24.com/feed/"),
+        ("IlBianconero", "https://www.ilbianconero.com/rss"),
+    ],
     "fantacalcio": [
         ("SOS Fanta", "https://www.sosfanta.com/feed/"),
         ("FantaMaster", "https://www.fantamaster.it/feed/"),
@@ -55,6 +60,16 @@ FEEDS = {
         ("IGN Italia", "https://it.ign.com/feed.xml"),
         ("Everyeye", "https://www.everyeye.it/feed/feed_notizie_videogiochi.asp"),
         ("Eurogamer.it", "https://www.eurogamer.it/feed"),
+    ],
+    "film": [
+        ("Movieplayer Cinema", "https://movieplayer.it/rss/news/cinema/"),
+        ("ComingSoon Cinema", "https://www.comingsoon.it/rss/cinema/"),
+        ("BadTaste Cinema", "https://www.badtaste.it/cinema/feed/"),
+    ],
+    "serietv": [
+        ("Movieplayer TV", "https://movieplayer.it/rss/news/tv/"),
+        ("ComingSoon Serie TV", "https://www.comingsoon.it/rss/serietv/"),
+        ("SerialMinds", "https://www.serialminds.com/feed/"),
     ],
 }
 
@@ -99,7 +114,6 @@ def extract_rss_image(entry) -> str | None:
 
 
 def fetch_og_image(url: str) -> str | None:
-    """Usata solo per le notizie curate dall'AI (circa 25-30) per mantenere lo script veloce."""
     if "reddit.com" in url:
         return None
     try:
@@ -158,12 +172,11 @@ def curate_with_gemini(articles: dict[int, dict]) -> dict:
 
     client = genai.Client(api_key=api_key)
 
-    # Passiamo all'AI fino a 16 articoli per categoria per la selezione principale
     per_cat_count = {}
     compact_list = []
     for a in articles.values():
         cat = a["category_hint"]
-        if per_cat_count.get(cat, 0) >= 16:
+        if per_cat_count.get(cat, 0) >= 14:
             continue
         per_cat_count[cat] = per_cat_count.get(cat, 0) + 1
         compact_list.append({
@@ -171,7 +184,7 @@ def curate_with_gemini(articles: dict[int, dict]) -> dict:
             "cat": cat,
             "src": a["source"],
             "title": a["title"],
-            "snippet": a["snippet"][:180],
+            "snippet": a["snippet"][:160],
         })
 
     prompt = f"""
@@ -187,7 +200,7 @@ IL TUO COMPITO:
 4. LIVELLO 2 ("top_stories"):
    - Scegli esattamente 4 notizie principali della giornata, diverse da "breaking".
 5. LIVELLO 3 ("sections"):
-   - Per ciascuna delle 7 categorie: "mondo", "tech", "finanza", "sport", "fantacalcio", "stampa3d", "videogiochi", scegli le 3 o 4 notizie più interessanti (senza ripetere quelle di "breaking" o "top_stories").
+   - Per ciascuna delle 10 categorie esatte: "mondo", "tech", "finanza", "sport", "juventus", "fantacalcio", "stampa3d", "videogiochi", "film", "serietv", scegli le 3 o 4 notizie più interessanti (senza ripetere quelle di "breaking" o "top_stories").
    - Per "sport", assegna "tag" tra: "CALCIO", "BASKET", "ALTRO" (priorità calcio e basket).
    - Per "fantacalcio", assegna "tag" tra: "INFORTUNI", "PROBABILI", "SQUALIFICATI", "CONSIGLI", "MERCATO".
    - Per tutte le altre categorie, imposta "tag": null.
@@ -197,7 +210,7 @@ Per OGNI notizia selezionata restituisci:
 - "title": titolo pulito in italiano
 - "summary": riassunto fattuale di 2 righe in italiano
 - "bullets": lista di esattamente 3 punti chiave brevi in italiano
-- "category": una tra ["mondo", "tech", "finanza", "sport", "fantacalcio", "stampa3d", "videogiochi"]
+- "category": una tra ["mondo", "tech", "finanza", "sport", "juventus", "fantacalcio", "stampa3d", "videogiochi", "film", "serietv"]
 - "tag": stringa (solo per sport/fantacalcio) oppure null
 
 Restituisci ESCLUSIVAMENTE un JSON valido con questa struttura:
@@ -209,9 +222,12 @@ Restituisci ESCLUSIVAMENTE un JSON valido con questa struttura:
     "tech": [ ... ],
     "finanza": [ ... ],
     "sport": [ ... ],
+    "juventus": [ ... ],
     "fantacalcio": [ ... ],
     "stampa3d": [ ... ],
-    "videogiochi": [ ... ]
+    "videogiochi": [ ... ],
+    "film": [ ... ],
+    "serietv": [ ... ]
   }}
 }}
 
@@ -310,7 +326,6 @@ def main():
             if item
         ]
 
-        # Flusso Flash: tutte le altre notizie della categoria (fino a 18), pronte e veloci
         flash_items = []
         for a in articles.values():
             if a["category_hint"] == cat and a["id"] not in used_ids:
