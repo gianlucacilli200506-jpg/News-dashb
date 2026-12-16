@@ -2,8 +2,8 @@ name: Aggiorna Daily Brief
 
 on:
   schedule:
-    - cron: '30 6,12,18 * * *'
-  workflow_dispatch: # Ti permette di lanciarlo a mano quando vuoi dalla tab Actions
+    - cron: '17 6,12,18 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
