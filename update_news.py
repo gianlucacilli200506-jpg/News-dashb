@@ -232,9 +232,31 @@ LISTA ARTICOLI:
             return json.loads(response.text)
         except Exception as e:
             print(f"[WARN] Tentativo {attempt}/3 fallito: {e}")
-            if attempt == 3:
-                raise
-            time.sleep(20)
+            if attempt < 3:
+                time.sleep(20)
+
+    # FALLBACK SENZA AI: se Gemini è giù, costruisce comunque l'edizione dai feed RSS
+    print("[WARN] Gemini non disponibile: attivo modalità fallback RSS.")
+    top_stories = []
+    used = set()
+    for cat in ("mondo", "tech", "finanza", "sport"):
+        for a in articles.values():
+            if a["category_hint"] == cat and a["id"] not in used:
+                top_stories.append({"id": a["id"]})
+                used.add(a["id"])
+                break
+
+    sections = {}
+    for cat in FEEDS.keys():
+        sections[cat] = []
+        for a in articles.values():
+            if a["category_hint"] == cat and a["id"] not in used:
+                sections[cat].append({"id": a["id"]})
+                used.add(a["id"])
+                if len(sections[cat]) >= 4:
+                    break
+
+    return {"breaking": None, "top_stories": top_stories, "sections": sections}
 
 
 def enrich_item(ai_item: dict | None, articles: dict[int, dict], used_ids: set[int]) -> dict | None:
