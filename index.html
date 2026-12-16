@@ -51,19 +51,8 @@
       gap: 12px;
     }
 
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 12px;
-    }
-
-    .brand h1 {
-      font-size: 1.25rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      color: #fff;
-    }
-
+    .brand { display: flex; align-items: baseline; gap: 12px; }
+    .brand h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: 0.08em; color: #fff; }
     .brand h1 span { color: var(--accent); }
 
     .updated-at {
@@ -72,18 +61,8 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     }
 
-    .header-right {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .search-wrap {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
+    .header-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .search-wrap { position: relative; display: flex; align-items: center; }
 
     .search-input {
       background: var(--surface-2);
@@ -156,11 +135,7 @@
     .pill.active { background: var(--text); color: #0b0e14; border-color: var(--text); }
 
     /* MAIN */
-    main {
-      max-width: 1280px;
-      margin: 24px auto 0;
-      padding: 0 20px;
-    }
+    main { max-width: 1280px; margin: 24px auto 0; padding: 0 20px; }
 
     .section-label {
       font-size: 0.75rem;
@@ -176,11 +151,7 @@
 
     /* RISULTATI RICERCA */
     #search-results-container { display: none; margin-bottom: 32px; }
-    .search-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-    }
+    .search-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .search-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -207,25 +178,12 @@
       cursor: pointer;
       transition: transform 0.2s, border-color 0.2s;
     }
-
     .breaking-card:hover { transform: translateY(-2px); border-color: var(--danger); }
 
-    .breaking-img-wrap {
-      position: relative;
-      min-height: 280px;
-      background: #1a1f2e;
-      overflow: hidden;
-    }
-
+    .breaking-img-wrap { position: relative; min-height: 280px; background: #1a1f2e; overflow: hidden; }
     .breaking-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-    .breaking-body {
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 14px;
-    }
+    .breaking-body { padding: 28px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
 
     .breaking-badge {
       display: inline-flex;
@@ -243,13 +201,7 @@
       text-transform: uppercase;
     }
 
-    .pulse-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--danger);
-      animation: pulse 1.5s infinite;
-    }
+    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--danger); animation: pulse 1.5s infinite; }
 
     @keyframes pulse {
       0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
@@ -261,12 +213,7 @@
     .breaking-summary { color: #cbd5e1; font-size: 0.96rem; }
 
     /* LIVELLO 2: TOP STORIES */
-    .top-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      margin-bottom: 36px;
-    }
+    .top-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 36px; }
 
     .top-card {
       background: var(--surface);
@@ -278,16 +225,9 @@
       cursor: pointer;
       transition: transform 0.18s, border-color 0.18s;
     }
-
     .top-card:hover { transform: translateY(-3px); border-color: var(--accent); }
 
-    .top-img-wrap {
-      position: relative;
-      aspect-ratio: 16 / 9;
-      background: var(--surface-2);
-      overflow: hidden;
-    }
-
+    .top-img-wrap { position: relative; aspect-ratio: 16 / 9; background: var(--surface-2); overflow: hidden; }
     .top-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
     .top-card:hover .top-img-wrap img { transform: scale(1.04); }
 
@@ -307,14 +247,7 @@
       border: 1px solid rgba(56, 189, 248, 0.3);
     }
 
-    .top-content {
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      flex: 1;
-    }
-
+    .top-content { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
     .top-title { font-size: 0.98rem; font-weight: 700; line-height: 1.35; color: #fff; }
     .top-summary {
       font-size: 0.84rem;
@@ -342,6 +275,23 @@
       gap: 20px;
     }
 
+    /* VISTA SINGOLA CATEGORIA A TUTTA PAGINA */
+    .sections-grid.single-view {
+      grid-template-columns: 1fr;
+    }
+
+    .sections-grid.single-view .news-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .sections-grid.single-view .flash-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px 24px;
+    }
+
     .section-box {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -360,13 +310,7 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .section-header h2 {
-      font-size: 1rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+    .section-header h2 { font-size: 1rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
 
     .news-list { display: flex; flex-direction: column; gap: 12px; }
 
@@ -380,7 +324,6 @@
       cursor: pointer;
       transition: background 0.15s;
     }
-
     .news-item:hover { background: var(--surface-2); }
 
     .thumb {
@@ -456,12 +399,7 @@
 
     .flash-item:hover { background: var(--surface-2); color: #fff; }
     .flash-item.hidden-flash { display: none; }
-    .flash-src {
-      font-size: 0.7rem;
-      color: #64748b;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
+    .flash-src { font-size: 0.7rem; color: #64748b; white-space: nowrap; flex-shrink: 0; }
 
     .show-more-btn {
       margin-top: 4px;
@@ -475,7 +413,6 @@
       font-weight: 600;
       cursor: pointer;
     }
-
     .show-more-btn:hover { color: #fff; border-color: var(--accent); }
 
     /* MODALE BRIEFING AI */
@@ -490,7 +427,6 @@
       padding: 20px;
       z-index: 100;
     }
-
     .modal-backdrop.open { display: flex; }
 
     .modal {
@@ -532,15 +468,7 @@
       padding: 14px 16px;
       margin-bottom: 20px;
     }
-
-    .bullets-box h4 {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      margin-bottom: 10px;
-    }
-
+    .bullets-box h4 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 10px; }
     .bullets-box ul { padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; color: #e2e8f0; }
 
     .modal-link {
@@ -569,7 +497,9 @@
     @media (max-width: 768px) {
       .breaking-card { grid-template-columns: 1fr; }
       .breaking-img-wrap { min-height: 200px; }
-      .top-grid, .sections-grid, .search-grid { grid-template-columns: 1fr; }
+      .top-grid, .sections-grid, .search-grid,
+      .sections-grid.single-view .news-list,
+      .sections-grid.single-view .flash-list { grid-template-columns: 1fr; }
       .search-input, .search-input:focus { width: 100%; }
       .header-right { width: 100%; justify-content: space-between; }
       .search-wrap { flex: 1; }
@@ -586,7 +516,7 @@
       </div>
       <div class="header-right">
         <div class="search-wrap">
-          <input type="text" id="search-input" class="search-input" placeholder="Cerca notizie, giocatori, giochi..." />
+          <input type="text" id="search-input" class="search-input" placeholder="Cerca notizie, giocatori, film..." />
           <button id="search-clear" class="search-clear" onclick="clearSearch()">&times;</button>
         </div>
         <div class="controls">
@@ -617,7 +547,7 @@
       </section>
 
       <section id="sections-container" style="display:none;">
-        <div class="section-label">Sezioni Tematiche & Flusso Flash</div>
+        <div class="section-label" id="sections-label">Sezioni Tematiche & Flusso Flash</div>
         <div class="sections-grid" id="sections-grid"></div>
       </section>
     </div>
@@ -648,9 +578,12 @@
       tech:        { label: "Tech & Scienza",    icon: "⚡", color: "#a855f7" },
       finanza:     { label: "Finanza & Mercati", icon: "📈", color: "#22c55e" },
       sport:       { label: "Sport",             icon: "🏀", color: "#f97316" },
+      juventus:    { label: "Juventus",          icon: "⚫⚪", color: "#e2e8f0" },
       fantacalcio: { label: "Fantacalcio",       icon: "⚽", color: "#eab308" },
       stampa3d:    { label: "Stampa 3D & Maker", icon: "🧊", color: "#06b6d4" },
-      videogiochi: { label: "Videogiochi",       icon: "🎮", color: "#ec4899" }
+      videogiochi: { label: "Videogiochi",       icon: "🎮", color: "#ec4899" },
+      film:        { label: "Film",              icon: "🎬", color: "#f43f5e" },
+      serietv:     { label: "Serie TV",          icon: "📺", color: "#8b5cf6" }
     };
 
     let ALL_ITEMS = [];
@@ -686,12 +619,15 @@
 
       const topSection = document.getElementById("top-container");
       const breakingSection = document.getElementById("breaking-container");
+      const sectionsGrid = document.getElementById("sections-grid");
 
       if (cat === "all") {
+        sectionsGrid.classList.remove("single-view");
         topSection.style.display = "block";
         if (breakingSection.innerHTML.trim()) breakingSection.style.display = "block";
         document.querySelectorAll(".section-box").forEach(box => box.style.display = "flex");
       } else {
+        sectionsGrid.classList.add("single-view");
         topSection.style.display = "none";
         breakingSection.style.display = "none";
         document.querySelectorAll(".section-box").forEach(box => {
@@ -799,14 +735,12 @@
       document.getElementById("status-box").style.display = "none";
       document.getElementById("updated-at").textContent = formatDate(data.updated_at);
 
-      // Indicizza tutto per la ricerca
       ALL_ITEMS = [];
       if (data.breaking) ALL_ITEMS.push(data.breaking);
       if (data.top_stories) ALL_ITEMS.push(...data.top_stories);
       Object.values(data.sections || {}).forEach(arr => ALL_ITEMS.push(...arr));
       Object.values(data.flash || {}).forEach(arr => ALL_ITEMS.push(...arr));
 
-      // Pillole filtro
       const filterBar = document.getElementById("filter-bar");
       Object.entries(CATEGORIES).forEach(([key, cfg]) => {
         const btn = document.createElement("button");
@@ -816,7 +750,6 @@
         filterBar.appendChild(btn);
       });
 
-      // Livello 1: Breaking
       if (data.breaking) {
         const b = data.breaking;
         const container = document.getElementById("breaking-container");
@@ -836,7 +769,6 @@
         container.querySelector(".breaking-card").onclick = () => openModal(b);
       }
 
-      // Livello 2: Top Stories
       const topGrid = document.getElementById("top-grid");
       if (data.top_stories && data.top_stories.length) {
         document.getElementById("top-container").style.display = "block";
@@ -859,7 +791,6 @@
         });
       }
 
-      // Livello 3: Sezioni + Flusso Flash
       const sectionsGrid = document.getElementById("sections-grid");
       document.getElementById("sections-container").style.display = "block";
 
@@ -878,7 +809,6 @@
         header.innerHTML = `<h2><span>${cfg.icon}</span> ${cfg.label}</h2><span class="item-source">${totalCount} notizie</span>`;
         box.appendChild(header);
 
-        // Curate dall'AI
         const list = document.createElement("div");
         list.className = "news-list";
         items.forEach(item => {
@@ -897,7 +827,6 @@
         });
         box.appendChild(list);
 
-        // Flusso Flash
         if (flashItems.length) {
           const divider = document.createElement("div");
           divider.className = "flash-divider";
@@ -909,7 +838,7 @@
 
           flashItems.forEach((fItem, idx) => {
             const a = document.createElement("a");
-            a.className = "flash-item" + (idx >= 5 ? " hidden-flash" : "");
+            a.className = "flash-item" + (idx >= 6 ? " hidden-flash" : "");
             a.href = fItem.url;
             a.target = "_blank";
             a.rel = "noopener noreferrer";
@@ -918,10 +847,10 @@
           });
           box.appendChild(flashList);
 
-          if (flashItems.length > 5) {
+          if (flashItems.length > 6) {
             const moreBtn = document.createElement("button");
             moreBtn.className = "show-more-btn";
-            moreBtn.textContent = `Mostra tutte le flash (+${flashItems.length - 5})`;
+            moreBtn.textContent = `Mostra tutte le flash (+${flashItems.length - 6})`;
             moreBtn.onclick = () => {
               const hidden = flashList.querySelectorAll(".hidden-flash");
               if (hidden.length > 0) {
@@ -929,9 +858,9 @@
                 moreBtn.textContent = "Riduci flash";
               } else {
                 Array.from(flashList.children).forEach((el, i) => {
-                  if (i >= 5) el.classList.add("hidden-flash");
+                  if (i >= 6) el.classList.add("hidden-flash");
                 });
-                moreBtn.textContent = `Mostra tutte le flash (+${flashItems.length - 5})`;
+                moreBtn.textContent = `Mostra tutte le flash (+${flashItems.length - 6})`;
               }
             };
             box.appendChild(moreBtn);
