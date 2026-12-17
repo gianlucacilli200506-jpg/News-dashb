@@ -62,9 +62,10 @@ FEEDS = {
         ("Eurogamer.it", "https://www.eurogamer.it/feed"),
     ],
     "film": [
-        ("Movieplayer Cinema", "https://movieplayer.it/rss/news/cinema/"),
-        ("ComingSoon Cinema", "https://www.comingsoon.it/rss/cinema/"),
-        ("BadTaste Cinema", "https://www.badtaste.it/cinema/feed/"),
+        ("ANSA Cinema", "https://www.ansa.it/sito/notizie/cultura/cinema/cinema_rss.xml"),
+        ("Variety Film", "https://variety.com/v/film/feed/"),
+        ("Collider", "https://collider.com/feed/"),
+        ("Cinematografo", "https://www.cinematografo.it/feed"),
     ],
     "serietv": [
         ("Movieplayer TV", "https://movieplayer.it/rss/news/tv/"),
