@@ -1,246 +1,230 @@
 {
-  "updated_at": "2026-12-17T00:17:35.548476+00:00",
+  "updated_at": "2026-12-17T13:22:52.800765+00:00",
   "breaking": null,
   "top_stories": [
     {
-      "id": 74,
-      "title": "Nvidia dimezza la capitalizzazione e brucia 2.900 miliardi",
-      "summary": "Il titolo Nvidia crolla a Wall Street toccando i minimi da un anno e mezzo, travolta dallo scandalo e da vendite massicce che dimezzano il valore record della società.",
+      "id": 10,
+      "title": "Maximulta UE da 1,9 miliardi a TikTok: la piattaforma fa ricorso",
+      "summary": "La Commissione Europea ha inflitto una sanzione record a TikTok per la gestione dei rischi legati alla dipendenza dei minori. La società ha annunciato un ricorso definendo la decisione di natura politica.",
       "bullets": [
-        "Chiusura in calo superiore al 3% a Wall Street",
-        "Bruciati complessivamente 2.900 miliardi di dollari",
-        "Minimo storico annuale toccato dai titoli tecnologici"
+        "Multa di 1,91 miliardi di euro per design additivo",
+        "Richiesto un piano d'azione entro la fine di maggio",
+        "TikTok contesta la misura definendola punitiva"
+      ],
+      "category": "tech",
+      "tag": null,
+      "source": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
+      "published": "Thu, 17 Dec 2026 12:49:33",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2025/9/11/5643a3d608291a70decc4a24fedee12e.jpg"
+    },
+    {
+      "id": 71,
+      "title": "Borse europee in rialzo spinte dal tech, la BCE alza i tassi al 2,75%",
+      "summary": "Seduta positiva per i listini del Vecchio Continente grazie al settore tecnologico. La Banca Centrale Europea procede con un nuovo ritocco dei tassi d'interesse.",
+      "bullets": [
+        "Terzo intervento sui tassi da parte della BCE nel 2026",
+        "Milano chiude in rialzo sostenuta dai titoli tech",
+        "Bank of England ferma il proprio tasso di riferimento al 4%"
       ],
       "category": "finanza",
       "tag": null,
       "source": "Il Sole 24 Ore",
-      "url": "https://www.ilsole24ore.com/art/nvidia-dimezza-capitalizzazione-massimi-storici-e-brucia-2900-miliardi-AJ6bUSnC",
-      "published": "Tue, 15 Dec 2026 21:37:00",
-      "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/2026-12-15T054828Z_187248016_RC2MICAH3S6V_RTRMADP_5_NVIDIA-AMAZON-CHIPS-U78161858518XrL-1440x752@IlSole24Ore-Web.JPG"
+      "url": "https://www.ilsole24ore.com/art/borse-asia-positiva-il-rally-tech-wall-street-petrolio-rialzo-AJiQqfoC",
+      "published": "Thu, 17 Dec 2026 06:36:00",
+      "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/18/Immagini/Ritagli/Imagoeconomica_2196842-U21888151162vSf-1440x752@IlSole24Ore-Web.jpg"
     },
     {
-      "id": 9,
-      "title": "L'Unione Europea ribadisce il supporto all'Ucraina contro Mosca",
-      "summary": "Durante il vertice con i leader europei, Zelensky ribadisce la disponibilità al dialogo ma esclude cessioni territoriali, mentre Parigi spinge per uno scudo antimissili.",
+      "id": 103,
+      "title": "Napoli, scatta la fiducia temporanea ad Allegri dopo la crisi in Coppa Italia",
+      "summary": "Nonostante l'eliminazione e le difficoltà di risultati, la dirigenza conferma la guida tecnica almeno per la prossima sfida. Crescono i malumori interni e la pressione sulla squadra.",
       "bullets": [
-        "Zelensky al vertice Ue: 'Pronto al dialogo, ma non cedo il Donbass'",
-        "Parigi accelera sul progetto di uno scudo di difesa missilistico",
-        "L'Ue conferma la linea di fermezza e vicinanza a Kiev"
-      ],
-      "category": "mondo",
-      "tag": null,
-      "source": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
-      "published": "Wed, 16 Dec 2026 23:05:01",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/16/0beb38526cee49949f5cbe31c6dd3749.jpg"
-    },
-    {
-      "id": 108,
-      "title": "Rissa choc in Coppa Italia: McTominay ed Viery espulsi dopo botte e pugni",
-      "summary": "Nel recupero di Napoli-Fiorentina scoppia una clamorosa rissa tra McTominay e Viery con manate, pugni e sangue sul volto, che costa il rosso diretto a entrambi.",
-      "bullets": [
-        "Contatto duro nel finale tra il centrocampista e il difensore",
-        "Lunghi momenti di tensione con il coinvolgimento di entrambe le panchine",
-        "Cartellino rosso inevitabile per i due protagonisti"
+        "Allegri confermato in panchina per la trasferta di Bergamo",
+        "Pesa l'eliminazione recente dalla Coppa Italia",
+        "Riflessioni in corso sul futuro a medio termine"
       ],
       "category": "sport",
       "tag": "CALCIO",
       "source": "Gazzetta Calcio",
-      "url": "https://www.gazzetta.it/Calcio/Coppa-Italia/16-12-2026/rissa-mctominay-viery-pugni-ed-espulsioni.shtml",
-      "published": "Wed, 16 Dec 2026 23:01:52",
-      "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/uploads/2026/12/16/6b230ca929e3b.jpeg"
+      "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/17-12-2026/napoli-allegri-ranieri-de-laurentiis.shtml",
+      "published": "Thu, 17 Dec 2026 13:26:57",
+      "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/uploads/2026/12/15/6b21b1043af1b.jpeg"
     },
     {
-      "id": 32,
-      "title": "Apple Vision Pro, scorte esaurite nei negozi USA: ipotesi ridimensionamento",
-      "summary": "Il visore di Apple non è più disponibile per il ritiro in quasi nessuno store statunitense, alimentando le voci di un rallentamento della produzione da parte dell'azienda.",
+      "id": 169,
+      "title": "Squadron 42 ha una data d'uscita ufficiale fissata per giugno 2027",
+      "summary": "Cloud Imperium Games ha annunciato l'arrivo ufficiale dell'attesa avventura single-player ambientata nell'universo di Star Citizen. Il titolo supporterà anche la realtà virtuale.",
       "bullets": [
-        "Segnalata la totale assenza di scorte nei punti vendita fisici",
-        "Bloomberg parla di una possibile mossa per scalare la produzione",
-        "Apple sposta l'attenzione su altri mercati e progetti"
+        "Uscita prevista su PC il 30 giugno 2027",
+        "Confermato il supporto completo per la realtà virtuale",
+        "Coinvolto un cast stellare per la produzione"
       ],
-      "category": "tech",
+      "category": "videogiochi",
       "tag": null,
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-      "published": "2026-12-16T15:21:56-05:00",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "source": "IGN Italia",
+      "url": "https://it.ign.com/star-citizen-squadron-42/229856/squadron-42-ha-finalmente-una-data-duscita-arrivera-su-pc-il-30-giugno-2027-con-supporto-vr",
+      "published": "Thu, 17 Dec 2026 10:33:22",
+      "image": "https://sm.ign.com/ign_it/news/s/star-citiz/star-citizen-spinoff-squadron-42-delayed-to-2027-dev-insists_kp4b.jpg"
     }
   ],
   "sections": {
     "mondo": [
       {
         "id": 2,
-        "title": "L'UE approva la prima pillola giornaliera contro obesità e diabete",
-        "summary": "La Commissione Europea ha dato il via libera all'orforglipron, un farmaco innovativo in formato di piccola molecola agonista del recettore Glp-1.",
+        "title": "Creato l'albero di Natale più piccolo al mondo utilizzando solo 39 atomi",
+        "summary": "Un team di ricerca ha realizzato una microscopica struttura natalizia sfruttando i principi della fisica quantistica per l'illuminazione.",
         "bullets": [
-          "Prima pillola giornaliera approvata in Europa per obesità e diabete",
-          "Il principio attivo è l'orforglipron",
-          "Trattamento semplificato rispetto alle classiche iniezioni"
+          "Composto da soli 39 atomi in totale",
+          "Sfrutta fenomeni di fisica quantistica",
+          "Documentato anche in formato video"
         ],
         "category": "mondo",
         "tag": null,
         "source": "ANSA",
-        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-e-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html",
-        "published": "Wed, 16 Dec 2026 19:00:55",
-        "image": "https://www.ansa.it/webimages/img_1280x720/2026/10/13/a3888c4fe2c399c207385e928cc0ebd5.jpg"
+        "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/17/lalbero-di-natale-piu-piccolo-al-mondo-e-fatto-da-39-atomi-video_e56d535c-28d0-43f1-8685-3ecd7fe2fb4d.html",
+        "published": "Thu, 17 Dec 2026 08:32:06",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/17/5dd6366e8397559db58c2c4daca2a9fe.jpg"
       },
       {
         "id": 4,
-        "title": "L'intelligenza artificiale scopre centinaia di studi scientifici anomali",
-        "summary": "Un'indagine basata sull'IA ha rivelato la presenza di dati fittizi e generatori casuali in numerosi articoli scientifici, coinvolgendo anche un premio Nobel.",
+        "title": "Rilasciata la mappa dei circuiti cerebrali più dettagliata di sempre",
+        "summary": "Nuovi dati anatomici ottenuti sui roditori consentono di mappare con estrema precisione le connessioni neurali. La scoperta aiuterà la ricerca contro malattie neurodegenerative.",
         "bullets": [
-          "Identificati numerosi studi basati su dati non reali",
-          "Utilizzati generatori di numeri casuali per falsificare i risultati",
-          "Coinvolto nella vicenda anche un autore insignito del Nobel"
+          "Mappatura senza precedenti dei circuiti neurali",
+          "Studio condotto sui modelli di topo",
+          "Utile per comprendere meglio il morbo di Parkinson"
         ],
         "category": "mondo",
         "tag": null,
         "source": "ANSA",
-        "url": "https://www.ansa.it/canale_scienza/notizie/frontiere/2026/12/16/lia-scova-centinaia-di-studi-scientifici-anomali-coinvolto-anche-un-nobel_1eed53e6-3fa6-4eb2-b5f3-a496249f9fb7.html",
-        "published": "Wed, 16 Dec 2026 18:29:29",
-        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/16/c13751eac7581cd8b6b7a4da410827fb.jpg"
+        "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/17/e-online-la-piu-dettagliata-mappa-dei-circuiti-del-cervello-_2c413ea3-88d1-4146-a008-b1e85454932e.html",
+        "published": "Thu, 17 Dec 2026 08:21:45",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/16/ddb811a8b0cd3920fd599fe22ea97952.jpg"
       },
       {
-        "id": 10,
-        "title": "Aliscafo urta gli scogli a Ponza: quattro feriti, un membro dell'equipaggio è grave",
-        "summary": "Paura sull'isola pontina per un aliscafo che si è scontrato contro gli scogli provocando quattro feriti, tra cui un dipendente in condizioni critiche.",
+        "id": 5,
+        "title": "L'attività fisica produce una proteina che combatte Alzheimer e osteoporosi",
+        "summary": "La ricerca medica ha evidenziato il ruolo chiave dell'irisina, un messaggero chimico rilasciato dai muscoli durante l'esercizio che protegge ossa e cervello.",
         "bullets": [
-          "Forte impatto avvertito nettamente dagli abitanti dell'isola",
-          "Quattro persone rimaste ferite nell'incidente",
-          "Condizioni gravi per un componente dell'equipaggio"
+          "L'irisina fa da tramite tra muscoli, ossa e cervello",
+          "Rallenta i processi degenerativi dell'Alzheimer",
+          "Effetti positivi documentati anche sull'osteoporosi"
         ],
         "category": "mondo",
         "tag": null,
         "source": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/aliscafo-contro-gli-scogli-a-ponza-quattro-feriti_8e0c5419-fea4-49a2-bcf8-4044595c43b1.html",
-        "published": "Wed, 16 Dec 2026 23:08:03",
-        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/16/d34c55880b3c4c87b1c43f6486393d36.jpeg"
+        "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/16/lattivita-fisica-rallenta-alzheimer-e-osteoporosi_32d7b25f-afe4-4351-b031-eec6192256e3.html",
+        "published": "Wed, 16 Dec 2026 17:47:38",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/16/ed1d13979c8b94af8fb158cadf68164b.jpg"
       },
       {
-        "id": 11,
-        "title": "Trump celebra lo scambio di prigionieri tra Russia e Ucraina",
-        "summary": "L'ex presidente statunitense ha definito l'accordo un giorno memorabile per entrambi i Paesi, ringraziando Putin e Zelensky per il traguardo raggiunto.",
+        "id": 7,
+        "title": "Bianca Balti si racconta: 'La vita mi ha stupito, ho scoperto di avere l'ADHD'",
+        "summary": "La celebre modella ha condiviso in un'intervista dettagli sul suo percorso personale e sulla diagnosi ricevuta in età adulta.",
         "bullets": [
-          "Definito un giorno bellissimo per la liberazione dei prigionieri",
-          "Ringraziamenti ufficiali rivolti a Mosca e Kiev",
-          "Impegno costante per arrivare a una pace duratura"
+          "Riflessione aperta sul proprio passato",
+          "La diagnosi di ADHD arrivata da adulta",
+          "Intervista intima concessa a Vanity Fair"
         ],
         "category": "mondo",
         "tag": null,
-        "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/17/trump-giorno-bellissimo-per-russia-e-ucraina-con-lo-scambio-di-prigionieri_777e0105-aad9-4893-8a52-b638fa82e98b.html",
-        "published": "Thu, 17 Dec 2026 01:12:47",
-        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/14/9944cf3da21419ae866a2d00029ddd84.jpg"
+        "source": "ANSA",
+        "url": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/15/bianca-balti-la-vita-non-ha-fatto-che-stupirmi-ho-scoperto-di-avere-ladhd_eb6daa3e-bf62-41d1-99f0-ed4693388a51.html",
+        "published": "Wed, 16 Dec 2026 16:34:22",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/15/314e1aa06c411544f86676024f205a8a.jpg"
       }
     ],
     "tech": [
       {
-        "id": 31,
-        "title": "Power bank ultra compatto da 45W con cavi integrati in offerta a 30 dollari",
-        "summary": "Una soluzione ideale per viaggiare leggeri durante le festività, grazie a un caricabatterie portatile tascabile dotato di cavi incorporati.",
+        "id": 33,
+        "title": "Tesla riduce progressivamente l'attenzione sul settore automobilistico",
+        "summary": "Durante l'incontro annuale con gli azionisti, la strategia aziendale è apparsa orientata verso nuove priorità tecnologiche ed energetiche.",
         "bullets": [
-          "Potenza di ricarica pari a 45W in formato ridotto",
-          "Cavi integrati per evitare accessori extra in valigia",
-          "Prezzo promozionale ribassato a trenta dollari"
+          "Cambiamento graduale nelle priorità di business di Elon Musk",
+          "Presentate nuove direzioni aziendali ad Austin",
+          "Ridimensionamento percepito del core business auto"
         ],
         "category": "tech",
         "tag": null,
         "source": "The Verge",
-        "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-        "published": "2026-12-16T15:30:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+        "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+        "published": "2026-12-17T07:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
       },
       {
         "id": 36,
-        "title": "Meta lancia in beta l'assistente vocale Muse sugli occhiali smart IA",
-        "summary": "Gli utenti negli Stati Uniti possono ora attivare le funzionalità avanzate degli occhiali intelligenti Meta pronunciando semplicemente il nome Muse.",
+        "title": "Le scorte di Apple Vision Pro si esauriscono negli store statunitensi",
+        "summary": "I canali di distribuzione locali segnalano un'improvvisa carenza di disponibilità per il visore, suggerendo una possibile rimodulazione della produzione.",
         "bullets": [
-          "Nuova funzione in versione beta per gli occhiali smart",
-          "Attivazione vocale personalizzata tramite comando diretto",
-          "Rollout iniziale avviato sul mercato statunitense"
+          "Disponibilità azzerata in quasi tutti gli store USA",
+          "I report evidenziano un rallentamento della produzione",
+          "Apple potrebbe concentrarsi su future revisioni"
         ],
         "category": "tech",
         "tag": null,
         "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-        "published": "2026-12-16T13:30:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+        "published": "2026-12-16T15:21:56-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
       },
       {
-        "id": 43,
-        "title": "Google fa un passo indietro sull'IA nelle scuole e patteggia con la FTC",
-        "summary": "Per chiudere la contesa legale con l'agenzia federale, Google ha rimosso l'obbligo di includere le ricerche guidate dall'intelligenza artificiale nei prodotti scolastici.",
+        "id": 41,
+        "title": "Science Corp sviluppa un impianto cerebrale basato su cellule viventi",
+        "summary": "Una startup biomedicale sta lavorando a un dispositivo innovativo che combina componenti elettronici e cellule cerebrali vive per trattare disturbi motori.",
         "bullets": [
-          "Accordo raggiunto con la Federal Trade Commission",
-          "Eliminata la policy contestata dai genitori e dalle scuole",
-          "Una mossa costata circa un miliardo di modifiche strategiche"
+          "Uso integrato di cellule viventi nell'impianto",
+          "Progetto mirato alla cura del Parkinson",
+          "Unione di biologia e ingegneria elettronica"
         ],
         "category": "tech",
         "tag": null,
         "source": "Ars Technica",
-        "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-        "published": "Wed, 16 Dec 2026 17:49:10",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
+        "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+        "published": "Thu, 17 Dec 2026 13:00:01",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2266497868-1152x648.jpg"
       },
       {
         "id": 44,
-        "title": "Cina e Stati Uniti trovano un accordo di cooperazione sui semiconduttori",
-        "summary": "Secondo Pechino, Donald Trump e Xi Jinping avrebbero concordato di collaborare sul fronte dei chip, nonostante i dubbi sulle esportazioni di Nvidia.",
+        "title": "Chiarimenti da parte di LG su una stringa nel firmware delle TV",
+        "summary": "Emergono dettagli sul codice delle smart TV del marchio che includeva riferimenti a specifici siti di recensioni tecniche.",
         "bullets": [
-          "Intesa diplomatica annunciata sul mercato dei microchip",
-          "Apertura degli USA all'esportazione di componenti avanzati",
-          "Superate temporaneamente le tensioni sul fronte tecnologico"
+          "Il firmware menzionava esplicitamente 'RTINGS'",
+          "L'azienda ha risposto alle polemiche sulle prestazioni",
+          "Dubbi sull'ottimizzazione mirata ai test"
         ],
         "category": "tech",
         "tag": null,
         "source": "Ars Technica",
-        "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-        "published": "Wed, 16 Dec 2026 15:14:56",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg"
+        "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+        "published": "Wed, 16 Dec 2026 19:46:55",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg"
       }
     ],
     "finanza": [
       {
-        "id": 71,
-        "title": "Inwit verso il delisting nel 2027: i soci creano una nuova società",
-        "summary": "I azionisti di Inwit puntano al ritiro dal listino di Borsa attraverso un'OPA obbligatoria sul residuo 26,5%, per un'operazione da oltre 1,8 miliardi.",
+        "id": 73,
+        "title": "Nvidia perde terreno a Wall Street e dimezza la capitalizzazione dai massimi",
+        "summary": "Il titolo del colosso dei semiconduttori ha registrato un'ulteriore flessione, toccando i minimi annuali dopo le turbolenze dei mercati.",
         "bullets": [
-          "Operazione finanziaria orientata al delisting entro il 2027",
-          "Lanciata un'OPA obbligatoria sul 26,5% delle quote",
-          "Valore complessivo del pacchetto superiore a 1,8 miliardi"
+          "Bruciati oltre 2.900 miliardi di capitalizzazione",
+          "Chiusura in calo superiore al 3% a Wall Street",
+          "Riflesso delle tensioni nel settore tecnologico globale"
         ],
         "category": "finanza",
         "tag": null,
         "source": "Il Sole 24 Ore",
-        "url": "https://www.ilsole24ore.com/art/inwit-soci-una-newco-il-delisting-2027-AJd0F6mC",
-        "published": "Wed, 16 Dec 2026 06:05:43",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/images-U04342272287inu-1440x752@IlSole24Ore-Web.jpg"
+        "url": "https://www.ilsole24ore.com/art/nvidia-dimezza-capitalizzazione-massimi-storici-e-brucia-2900-miliardi-AJ6bUSnC",
+        "published": "Tue, 15 Dec 2026 21:37:00",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/2026-12-15T054828Z_187248016_RC2MICAH3S6V_RTRMADP_5_NVIDIA-AMAZON-CHIPS-U78161858518XrL-1440x752@IlSole24Ore-Web.JPG"
       },
       {
         "id": 75,
-        "title": "Volkswagen chiamata a versare 1,2 miliardi di dollari al fisco indiano",
-        "summary": "L'autorità fiscale indiana accusa il gruppo tedesco di aver eluso i dazi doganali sulle auto nuove importate nel Paese tramite componenti separati.",
+        "title": "AstraZeneca punta sui farmaci contro l'obesità con un'acquisizione miliardaria",
+        "summary": "La multinazionale farmaceutica si inserisce con forza nel lucroso mercato dei trattamenti per il controllo del peso acquisendo Rhythm Pharmaceuticals.",
         "bullets": [
-          "Richiesta di pagamento per 1,2 miliardi di dollari",
-          "Accusa di elusione dei dazi sulle importazioni di vetture",
-          "Contenzioso aperto nel mercato asiatico"
-        ],
-        "category": "finanza",
-        "tag": null,
-        "source": "Il Sole 24 Ore",
-        "url": "https://www.ilsole24ore.com/art/volkswagen-deve-12-miliardi-dollari-fisco-indiano-AJClIelC",
-        "published": "Mon, 14 Dec 2026 13:35:00",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/07/22/Immagini/Ritagli/2026-06-25T101534Z_1520398527_RC2MXJANFNYP_RTRMADP_5_VOLKSWAGEN-EVERLLENCE-BAIN-U27700827553jva-1440x752@IlSole24Ore-Web.JPG"
-      },
-      {
-        "id": 76,
-        "title": "AstraZeneca punta su Rhythm Pharmaceuticals con un'offerta da 10,5 miliardi",
-        "summary": "Il settore dei farmaci per la cura dell'obesità si infiamma ulteriormente grazie alla maxi acquisizione pianificata dal colosso farmaceutico.",
-        "bullets": [
-          "Investimento complessivo stimato in 10,5 miliardi di dollari",
-          "Target focalizzato sul lucrativo mercato dei farmaci antiobesità",
-          "Nuova mossa strategica tra le grandi multinazionali farmaceutiche"
+          "Operazione finanziaria da 10,5 miliardi",
+          "Forte competizione nel settore delle grandi farmaceutiche",
+          "Cresce l'interesse clinico ed economico per l'antiobesità"
         ],
         "category": "finanza",
         "tag": null,
@@ -250,245 +234,293 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/15/Immagini/Ritagli/2026-12-13T060507Z_914543902_RC2U6PAH3GLU_RTRMADP_5_RHYTHM-PHARMS-M-A-ASTRAZENECA-U28735835077hFg-1440x752@IlSole24Ore-Web.JPG"
       },
       {
-        "id": 83,
-        "title": "Prezzo del gas in calo ad Amsterdam: scende a 67,74 euro, minimi da agosto",
-        "summary": "Nuova boccata d'ossigeno per i mercati energetici europei con l'indice Ttf che registra una flessione del 5,7% toccando i livelli più bassi degli ultimi mesi.",
+        "id": 77,
+        "title": "La Lazio vola in Borsa e tocca i massimi storici dell'era Lotito",
+        "summary": "Il buon momento della squadra in campionato si riflette positivamente sull'andamento azionario del club biancoceleste a Piazza Affari.",
         "bullets": [
-          "Indice Ttf in calo del 5,7% alla borsa di Amsterdam",
-          "Prezzo stabilizzato a quota 67,74 euro al megawattora",
-          "Minimi toccati che non si vedevano dallo scorso agosto"
+          "Quotazioni ai massimi da luglio 2004",
+          "Spinta derivante dai risultati sportivi positivi",
+          "Consolidamento della posizione di vertice"
+        ],
+        "category": "finanza",
+        "tag": null,
+        "source": "Il Sole 24 Ore",
+        "url": "https://www.ilsole24ore.com/art/la-lazio-vince-derby-e-vola-massimi-era-lotito-AJVcSalC",
+        "published": "Mon, 14 Dec 2026 12:02:21",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/15/Immagini/Ritagli/3b7e61de0556ef1d70fd3d73056e9456-U14442811625GGs-1440x752@IlSole24Ore-Web.jpg"
+      },
+      {
+        "id": 84,
+        "title": "Stellantis al centro dell'attenzione politica con una convocazione alla Camera",
+        "summary": "I titoli del gruppo automobilistico registrano oscillazioni in Borsa in seguito alla decisione di audire i vertici aziendali in Parlamento.",
+        "bullets": [
+          "Convocazione ufficiale presso la commissione parlamentare",
+          "Richiesta avanzata dalle forze di opposizione",
+          "Azioni in altalena sui mercati finanziari"
         ],
         "category": "finanza",
         "tag": null,
         "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_7b95897a-a3c6-45aa-9326-ebd85fe99442.html",
-        "published": "Wed, 16 Dec 2026 18:34:58",
-        "image": "https://www.ansa.it/webimages/img_1280x720/2024/1/9/fa64558ac8fc443bf4337857ea6808de.jpg"
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/gusmeroli-stellantis-sara-convocata-in-commissione-alla-camera_ad0d6811-8e5e-4b36-85fa-0a6b62429606.html",
+        "published": "Thu, 17 Dec 2026 13:44:50",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2020/11/9/18c868e590ef524f3ca664d9e2abe66b.jpg"
       }
     ],
     "sport": [
       {
-        "id": 100,
-        "title": "Rabiot carica il Milan: 'Voglio lo scudetto e la Champions League'",
-        "summary": "Il centrocampista francese si racconta senza filtri, esprimendo grande ambizione per gli obiettivi stagionali dei rossoneri e difendendo il compagno Ramos.",
+        "id": 101,
+        "title": "Galliani incontra il commissario tecnico Mancini per ribadire pieno supporto",
+        "summary": "Vertice istituzionale in Federazione per fare il punto sulla Nazionale e sugli obiettivi futuri in vista dei prossimi impegni internazionali.",
         "bullets": [
-          "Dichiarazioni ambiziose sulla lotta per il tricolore",
-          "Confermata la volontà di fare strada in Europa con il Milan",
-          "Parole di stima e sostegno nei confronti di Ramos"
+          "Confermata totale fiducia nello staff tecnico",
+          "L'obiettivo dichiarato è la vittoria continentale",
+          "Coinvolgimento diretto in stile presidenza di club"
         ],
         "category": "sport",
         "tag": "CALCIO",
         "source": "Gazzetta Calcio",
-        "url": "https://www.gazzetta.it/Calcio/Serie-A/Milan/17-12-2026/rabiot-scudetto-ci-credo-milan-forte-ramos-si-sblocchera.shtml",
-        "published": "Thu, 17 Dec 2026 00:50:24",
-        "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/files/fp/uploads/2026/12/14/6b1f99eaab0f5.r_d.667-439-0.jpeg"
+        "url": "https://www.gazzetta.it/Calcio/Nazionale/17-12-2026/galliani-incontra-mancini.shtml",
+        "published": "Thu, 17 Dec 2026 13:53:17",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/uploads/2026/12/17/6b23dace65c81.jpeg"
       },
       {
-        "id": 105,
-        "title": "Champions Women: ko indolore per la Juve col PSG, disastri per Inter e Roma",
-        "summary": "Le bianconere perdono di misura a Parigi ma volano comunque ai playoff, mentre le altre italiane subiscono pesanti goleade dalle avversarie.",
+        "id": 102,
+        "title": "Il ritorno da record di Lenna nel Tottenham dopo un delicato intervento al cranio",
+        "summary": "Il calciatore è tornato a segnare in Premier League a distanza di mesi da una complessa operazione neurochirurgica per una cisti al midollo.",
         "bullets": [
-          "Juventus Women qualificate ai playoff nonostante la sconfitta",
-          "Inter travolta dall'Arsenal con sei reti al passivo",
-          "Pesante passivo anche per la Roma contro il Real Madrid"
+          "Diagnosi iniziale risalente al 2019",
+          "Rimozione parziale del cranio per evitare danni",
+          "Gol decisivo al rientro in campo col Tottenham"
         ],
         "category": "sport",
         "tag": "CALCIO",
         "source": "Gazzetta Calcio",
-        "url": "https://www.juvenews.eu/juve-women/juventus-women-sconfitta-a-parigi-ma-arriva-la-qualificazione-inter-e-roma-serata-da-dimenticare/?intcmp=gazzanet-juvenews",
-        "published": "Wed, 16 Dec 2026 23:50:37",
-        "image": "https://dimages2.gazzettaobjects.it/files/image_618_349/files/fp/uploads/2026/12/16/6b231249997b2.r_d.1500-1122-2060.jpeg"
+        "url": "https://www.gazzetta.it/calcio/calcio-femminile/17-12-2026/lenna-gunning-williams-tottenham-intervento-cervello.shtml",
+        "published": "Thu, 17 Dec 2026 13:37:43",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/uploads/2026/12/17/6b23d65bb4c00.png"
+      },
+      {
+        "id": 104,
+        "title": "Il ministro Abodi fa il bilancio dei suoi quattro anni di mandato sportivo",
+        "summary": "Intervento del ministro per lo Sport e i Giovani sul supporto economico garantito alle varie discipline e sulle risorse investite nel settore.",
+        "bullets": [
+          "Stanziati circa 5 miliardi per sport e giovani",
+          "Respinte le critiche sull'ingerenza governativa",
+          "Focalizzazione sul supporto e non sulla gestione"
+        ],
+        "category": "sport",
+        "tag": "ALTRO",
+        "source": "Gazzetta Calcio",
+        "url": "https://www.gazzetta.it/Calcio/Serie-A/17-12-2026/abodi-basta-con-il-governo-che-occupa-il-calcio.shtml",
+        "published": "Thu, 17 Dec 2026 13:16:24",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/files/fp/uploads/2026/12/17/6b23cce36ba7e.r_d.800-532-10000.jpeg"
       },
       {
         "id": 106,
-        "title": "Napoli eliminato in Coppa Italia: panchina di Allegri a rischio esonero",
-        "summary": "La sconfitta ai calci di rigore contro la Fiorentina costa cara agli azzurri, facendo precipitare le quote dei bookmaker sull'addio del tecnico toscano.",
+        "title": "Retroscena sulla rissa tra Rabiot e Rowe: il malore improvviso di Bakola",
+        "summary": "Emergono nuovi dettagli sull'episodio di tensione avvenuto al Marsiglia, legato all'assunzione eccessiva di integratori prima della lite.",
         "bullets": [
-          "Uscita prematura dalla competizione nazionale",
-          "Verdetto arrivato dopo la lotteria dei tiri dal dischetto",
-          "Posizione di Allegri valutata attentamente dalla dirigenza"
+          "Il giocatore ha assunto troppe pillole di caffeina",
+          "Il malore ha interrotto lo scontro fisico",
+          "Il centrocampista milita ora nel Sassuolo"
         ],
         "category": "sport",
         "tag": "CALCIO",
         "source": "Gazzetta Calcio",
-        "url": "https://www.gazzetta.it/scommesse/pronostici/calcio/serie-a/16-12-2026/allegri-esonero-quote-napoli-coppa-italia-83292.shtml",
-        "published": "Wed, 16 Dec 2026 23:46:29",
-        "image": "https://dimages2.gazzettaobjects.it/files/image_618_349/files/fp/uploads/2026/12/16/6b2314b34adc2.r_d.409-205-7555.png"
-      },
-      {
-        "id": 142,
-        "title": "Fiorentina-Bologna, emergenza infortuni: Palladino studia le alternative",
-        "summary": "In vista del prossimo impegno di campionato, i viola devono fare i conti con le pesanti assenze di Pobega e Ferguson, costringendo lo staff a variare la formazione.",
-        "bullets": [
-          "Pobega e Ferguson indisponibili per infortunio",
-          "Soluzioni tattiche al vaglio del tecnico per la mediana",
-          "Preparazione della sfida di campionato nel vivo"
-        ],
-        "category": "sport",
-        "tag": "CALCIO",
-        "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/fiorentina-bologna-pobega-squalifica-ferguson-infortunio-sostituti-palladino-seriea/",
-        "published": "Wed, 16 Dec 2026 21:03:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/04/palladino-atalanta-2025-2026.jpg"
+        "url": "https://www.gazzetta.it/Calcio/Ligue-1/17-12-2026/rabiot-rowe-bakola-svenne-per-troppe-pillole-di-guronsan-cosa-e-successo.shtml",
+        "published": "Thu, 17 Dec 2026 12:34:15",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/files/fp/uploads/2026/12/17/6b23c400a9b33.r_d.1500-877-1760.jpeg"
       }
     ],
     "juventus": [
       {
-        "id": 111,
-        "title": "Juventus, Ait-Nouri è il preferito per la fascia sinistra ma solo in prestito",
-        "summary": "L'infortunio di Cabal costringe i bianconeri a intervenire sul mercato di gennaio, individuando nel laterale il rinforzo ideale ma ponendo paletti sulla formula.",
+        "id": 110,
+        "title": "Antonio Conte ricorda il legame con la Juventus e il sogno di bambino",
+        "summary": "Durante la premiazione a Napoli, l'allenatore salentino ha ripercorso le tappe storiche del suo legame affettivo e professionale con i colori bianconeri.",
         "bullets": [
-          "Fascia sinistra da rinforzare a causa dei problemi fisici",
-          "Ait-Nouri in cima alla lista dei desideri della dirigenza",
-          "Apertura all'operazione esclusivamente tramite prestito"
+          "Dichiarato il tifo di infanzia per la Juventus",
+          "Riflessione sugli inizi della carriera in bianconero",
+          "Ricordi emersi a margine di un evento a Napoli"
         ],
         "category": "juventus",
         "tag": null,
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/calciomercato/juventus-ait-nouri-priorita-sinistra-bianconeri-vogliono-prestito-804634",
-        "published": "Thu, 17 Dec 2026 00:45:02",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/df/dfdc9bf2bff835c56e8f768b34b48f1b-73464-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/altre-notizie/conte-io-nasco-tifoso-juve-coronato-sogno-arrivare-squadra-tifavo-all-inizio-carriera-bianconero-pen-804730",
+        "published": "Thu, 17 Dec 2026 14:00:28",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/ad/ad223cd23dd8a30accfe366254e3c9e6-53031-oooz0000.jpeg"
       },
       {
         "id": 113,
-        "title": "Calciomercato Juventus, sfida al Milan per il talento Mahamadou Nagida",
-        "summary": "I bianconeri mettono nel mirino il giovane esterno del Rennes per sistemare la corsia mancina, ma la concorrenza dei rossoneri fa lievitare la valutazione.",
+        "title": "Locatelli racconta il calvario dell'infortunio: 'Spero di rientrare a marzo'",
+        "summary": "Il capitano della Juventus ha fatto il punto sul proprio recupero fisico dopo l'operazione al ginocchio, esprimendo il dispiacere per il periodo lontano dal campo.",
         "bullets": [
-          "Interesse concreto per il cartellino di Mahamadou Nagida",
-          "Derby di mercato tra Juventus e Milan a gennaio",
-          "Valutazione del giocatore fissata intorno ai 20 milioni"
+          "Intervento chirurgico superato, rientro previsto a inizio primavera",
+          "Amarezza nel vivere le difficoltà della squadra da spettatore",
+          "Intervista rilasciata al podcast di Gianluca Gazzoli"
         ],
         "category": "juventus",
         "tag": null,
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/esclusive-tj/calciomercato-juventus-derby-milan-nagida-talento-rennes-costa-20-804609",
-        "published": "Thu, 17 Dec 2026 00:15:38",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/fd/fd7adb540f47d57e1239d2f41fb35219-55160-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/altre-notizie/locatelli-e-dura-veder-soffrire-compagni-fuori-spero-rientrare-marzo-804725",
+        "published": "Thu, 17 Dec 2026 13:30:36",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/da/da8bd2ac34022ed1821add22463d004a-97252-oooz0000.jpeg"
       },
       {
-        "id": 116,
-        "title": "Assalto del Chelsea a Kenan Yildiz: i Blues preparano un'offerta da 100 milioni",
-        "summary": "La Juventus si gode il rientro in campo del suo numero dieci, ma la crescita esponenziale del talento turco attira le mire dei top club inglesi.",
+        "id": 115,
+        "title": "Il trionfo dell'Italia Under 17 accende i riflettori sulle strategie di mercato",
+        "summary": "Il recente successo mondiale della nazionale giovanile mette in luce i talenti emergenti e le mosse dei club italiani, tra cui l'Atalanta e la Juventus.",
         "bullets": [
-          "Prestazioni di alto livello che accendono i riflettori del mercato",
-          "Valutazione monstre vicina ai 100 milioni da parte del Chelsea",
-          "Nodo cruciale per la futura permanenza a Torino"
+          "Primo titolo storico per l'Italia Under 17",
+          "Riflettori puntati sui giovani talenti in rosa",
+          "Dinamiche di mercato tra i top club italiani"
         ],
         "category": "juventus",
         "tag": null,
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/primo-piano/juventus-yildiz-tra-rientro-e-futuro-il-chelsea-prepara-100-milioni-ma-senza-champions-la-cession-804579",
-        "published": "Thu, 17 Dec 2026 00:05:09",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/3f/3fa81a860c8de4930c93cbd12a3db52e-17911-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/altre-notizie/estate-giuntoli-soffiato-juve-campione-under-17-804723",
+        "published": "Thu, 17 Dec 2026 13:20:38",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/9e/9e61db036f8df069f68a95ad32c25725-07658-oooz0000.jpeg"
       },
       {
-        "id": 122,
-        "title": "Idea Jayden Oosterwolde per la difesa della Juventus nella sessione invernale",
-        "summary": "Il nome del laterale olandese entra ufficialmente nella lista dei papabili per rinforzare il reparto arretrato e dare nuove opzioni tattiche all'allenatore.",
+        "id": 120,
+        "title": "Ipotesi Balogun per l'attacco della Juventus nella finestra di gennaio",
+        "summary": "Il centravanti di proprietà del Monaco potrebbe lasciare il club francese, attirando l'interesse dei bianconeri e le valutazioni dello staff tecnico.",
         "bullets": [
-          "Nuovo profilo sondato per la corsia difensiva",
-          "Opportunità di mercato low cost valutata per gennaio",
-          "Possibile impatto sul nuovo assetto tattico della squadra"
+          "Possibile cessione da parte del Monaco",
+          "Valutazioni in corso da parte di Luciano Spalletti",
+          "Mercato di gennaio sullo sfondo"
         ],
         "category": "juventus",
         "tag": null,
         "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/oosterwolde-juve-occasione-gennaio-chi-e-come-cambia-formazione/",
-        "published": "Wed, 16 Dec 2026 21:20:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/08/oosterwolde.jpg"
+        "url": "https://www.juventusnews24.com/balogun-juventus-mercato-gennaio-spalletti-news/",
+        "published": "Thu, 17 Dec 2026 12:04:25",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/07/Balogun-2.jpg"
       }
     ],
     "fantacalcio": [
       {
-        "id": 136,
-        "title": "Napoli, tegola Anguissa: stop muscolare in Coppa Italia, da valutare Fagioli",
-        "summary": "Pessime notizie per i fantallenatori dopo la sfida di coppa: il centrocampista si ferma per un problema muscolare e aumenta l'emergenza in mediana.",
+        "id": 132,
+        "title": "Napoli in ansia per gli infortuni di Giovane e Anguissa in vista del turno",
+        "summary": "Lo staff medico attende l'esito degli esami strumentali per valutare l'entità dei problemi fisici accusati dai due centrocampisti azzurri.",
         "bullets": [
-          "Stop muscolare rimediato da Anguissa nel corso del match",
-          "Condizioni di Fagioli da monitorare nei prossimi giorni",
-          "Gestione delicata in ottica fantacalcio per i prossimi impegni"
+          "Sensazioni differenti in attesa dei report medici",
+          "Rischio forfait per la prossima giornata di campionato",
+          "Apprensione per il reparto mediana"
         ],
         "category": "fantacalcio",
         "tag": "INFORTUNI",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/squadra/napoli/breaking-napoli-stop-muscolare-anguissa-condizioni-fagioli-da-valutare-giovane/",
-        "published": "Wed, 16 Dec 2026 23:45:33",
-        "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-16-22-41-53-3eb51c5e9121.jpg"
+        "url": "https://www.sosfanta.com/squadra/napoli/napoli-infortuni-anguissa-giovane-cosa-filtra-tempi-recupero-fantacalcio/",
+        "published": "Thu, 17 Dec 2026 13:00:05",
+        "image": "https://static.sosfanta.com/202604/c2ee34364f1a0584985a5ae61136aef7.jpg"
       },
       {
-        "id": 139,
-        "title": "Udinese, tempi lunghi per il rientro degli attaccanti: il piano per Davis e Gueye",
-        "summary": "Lo staff medico dei friulani non intende accelerare i tempi di recupero per i propri terminali offensivi, prolungando l'attesa per i fantallenatori.",
+        "id": 133,
+        "title": "Attenzione ai cartellini: sono quattordici i diffidati in Serie A",
+        "summary": "Elenco dei giocatori a rischio squalifica per la diciassettesima giornata in caso di ammonizione durante il prossimo turno di campionato.",
         "bullets": [
-          "Nessun recupero lampo per il reparto avanzato",
-          "Programma di recupero graduale stabilito per Davis e Gueye",
-          "Gestione prudente per evitare ricadute muscolari"
+          "Quattordici calciatori attualmente in diffida",
+          "Un giallo farebbe saltare il turno successivo",
+          "Gestione delicata dei falli per i tecnici al fanta"
         ],
         "category": "fantacalcio",
-        "tag": "INFORTUNI",
+        "tag": "SQUALIFICATI",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/udinese-infortunio-gueye-davis-tempi-di-recupero-fantacalcio/",
-        "published": "Wed, 16 Dec 2026 23:00:10",
-        "image": "https://static.sosfanta.com/2026/11/GettyImages-2302419478-b59c824d0f3a-e1795348453111.jpeg"
+        "url": "https://www.sosfanta.com/diffidati/con-un-giallo-salteranno-la-17a-giornata-ecco-quattordici-diffidati-seriea-non-solo-balerdi-fantacalcio/",
+        "published": "Thu, 17 Dec 2026 12:45:07",
+        "image": "https://static.sosfanta.com/2026/12/GettyImages-2309643265-da147ec26668-e1797349894770.jpg"
       },
       {
-        "id": 141,
-        "title": "Calciomercato Como, non solo Zirkzee: occhi puntati su un doppio colpo dal Chelsea",
-        "summary": "Il club lombardo continua a sognare in grande sul mercato dopo l'approdo in Europa, pianificando innesti di altissimo profilo per rinforzare la rosa.",
+        "id": 140,
+        "title": "Le probabili scelte per il match salvezza Venezia-Monza",
+        "summary": "Analisi delle probabili formazioni in vista della sfida della sedicesima giornata, con le mosse dei rispettivi allenatori.",
         "bullets": [
-          "Trattative ambiziose avviate per la sessione invernale",
-          "Nome caldo di Zirkzee affiancato a possibili affari con i Blues",
-          "Occasioni d'oro in vista per il mercato di riparazione"
+          "Adorante candidato a partire dalla panchina",
+          "Conferme in vista per Varela e Robinson",
+          "Indicazioni preziose per le scelte di formazione"
         ],
         "category": "fantacalcio",
-        "tag": "MERCATO",
+        "tag": "PROBABILI",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/calciomercato-como-zirkzee-nuovo-attaccante-emegha-gusto-chelsea/",
-        "published": "Wed, 16 Dec 2026 21:32:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/como-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/probabili-formazioni-venezia-monza-16-giornata-seriea-2026-2027/",
+        "published": "Thu, 17 Dec 2026 12:57:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/09/venezia-2026-2027.jpg"
       },
       {
-        "id": 143,
-        "title": "Infortunio e lacrime per Giovane nel corso del primo tempo di Napoli-Fiorentina",
-        "summary": "Serata da incubo per il talento azzurro costretto a lasciare il terreno di gioco anzitempo a causa di un problema fisico che ha richiesto accertamenti.",
+        "id": 142,
+        "title": "Torino-Cagliari: le ultime notizie sulle probabili formazioni",
+        "summary": "Ultime indiscrezioni sui ballottaggi offensivi e sulle scelte di formazione per la gara in programma domenica pomeriggio.",
         "bullets": [
-          "Problema fisico occorso durante la prima frazione di gioco",
-          "Uscita dal campo visibilmente scosso e in lacrime",
-          "Esami strumentali necessari per stabilire i tempi di recupero"
+          "Valutazioni in corso su Vlasic e Simeone",
+          "Ballottaggi aperti per l'attacco",
+          "Consigli utili per la gestione del modificatore"
         ],
         "category": "fantacalcio",
-        "tag": "INFORTUNI",
+        "tag": "PROBABILI",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/infortunio-giovane-napoli-fiorentina-condizioni-coppa-italia/",
-        "published": "Wed, 16 Dec 2026 20:49:08",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/giovane-napoli-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/probabili-formazioni-torino-cagliari-16-giornata-seriea-2026-2027/",
+        "published": "Thu, 17 Dec 2026 12:01:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/12/torino-2026-2027.jpg"
       }
     ],
     "stampa3d": [
       {
-        "id": 160,
-        "title": "Monitoraggio cardiaco continuo al polso basato su tecnologia a ultrasuoni",
-        "summary": "Una nuova ricerca svela un metodo alternativo ai classici sensori ottici degli smartwatch, sfruttando gli ultrasuoni per tracciare il battito dal polso.",
+        "id": 159,
+        "title": "Numeri casuali generati dal decadimento nucleare resi disponibili online",
+        "summary": "Un progetto innovativo permette di ottenere sequenze di numeri realmente casuali sfruttando i dati fisici derivati dal decadimento radioattivo.",
         "bullets": [
-          "Superamento dei tradizionali sistemi di rilevazione ottica",
-          "Studio pubblicato basato sull'impiego di micro-ultrasuoni",
-          "Maggiore precisione potenziale per i dispositivi indossabili"
+          "Alternativa valida ai generatori pseudo-casuali software",
+          "Sfrutta la fisica quantistica del decadimento",
+          "Accessibile pubblicamente per vari utilizzi"
         ],
         "category": "stampa3d",
         "tag": null,
         "source": "Hackaday",
-        "url": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
-        "published": "Thu, 17 Dec 2026 00:00:00",
-        "image": "https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif"
+        "url": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
+        "published": "Thu, 17 Dec 2026 12:00:50",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png"
+      },
+      {
+        "id": 161,
+        "title": "Realizzato un rilevatore di reti Wi-Fi con quadrante analogico d'epoca",
+        "summary": "Un maker ha combinato la tecnologia di scansione wireless con un design vintage, utilizzando una vecchia ghiera meccanica per mostrare i segnali.",
+        "bullets": [
+          "Design anacronistico e affascinante",
+          "Rileva le reti wireless circostanti",
+          "Progetto creativo di ingegneria amatoriale"
+        ],
+        "category": "stampa3d",
+        "tag": null,
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
+        "published": "Thu, 17 Dec 2026 06:00:22",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png"
       },
       {
         "id": 162,
-        "title": "Ingegneria creativa: un cyberdeck completo nascosto dentro un giocattolo Polly Pocket",
-        "summary": "Un maker ha sfruttato le dimensioni ultracompatte della famosa custodia vintage per assemblare un computer portatile perfettamente funzionante.",
+        "title": "Guida pratica alla scelta della carta ideale per il trasferimento di toner",
+        "summary": "Analisi e consigli sui migliori supporti cartacei da utilizzare nella tecnica di stampa casalinga per la realizzazione di circuiti stampati.",
         "bullets": [
-          "Modding estremo basato sui vecchi giochi tascabili anni Ottanta",
-          "Integrazione di componenti hardware minuscoli nello spazio ridotto",
-          "Progetto originale che unisce nostalgia e tecnologia maker"
+          "Ottimizzazione del processo per i circuiti stampati",
+          "Confronto tra diversi tipi di carta laser",
+          "Consigli pratici per evitare sbavature di stampa"
+        ],
+        "category": "stampa3d",
+        "tag": null,
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/",
+        "published": "Thu, 17 Dec 2026 03:00:57",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg"
+      },
+      {
+        "id": 165,
+        "title": "Un computer portatile 'cyberdeck' nascosto dentro una scatola Polly Pocket",
+        "summary": "Un ingegnoso progetto hardware racchiude componenti informatici funzionanti all'interno di un celebre giocattolo vintage in miniatura.",
+        "bullets": [
+          "Estrema portabilità ispirata ai giocattoli anni '80",
+          "Modding hardware avanzato in spazi ridotti",
+          "Perfetto connubio tra nostalgia e tecnologia"
         ],
         "category": "stampa3d",
         "tag": null,
@@ -496,132 +528,149 @@
         "url": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
         "published": "Wed, 16 Dec 2026 18:00:00",
         "image": "https://hackaday.com/wp-content/uploads/2026/12/polly-pocket-main.jpg"
-      },
-      {
-        "id": 163,
-        "title": "Realizzare un motore a razzo stampato in 3D che resiste alle alte temperature",
-        "summary": "Superata una delle sfide ingegneristiche più complesse nella propulsione spaziale: evitare che la combustione estrema fonda i componenti stampati.",
-        "bullets": [
-          "Utilizzo della stampa 3D avanzata per parti aerospaziali",
-          "Studio dei flussi termici per impedire il collasso strutturale",
-          "Innovazione chiave nella produzione rapida di motori"
-        ],
-        "category": "stampa3d",
-        "tag": null,
-        "source": "Hackaday",
-        "url": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
-        "published": "Wed, 16 Dec 2026 16:30:34",
-        "image": "https://hackaday.com/wp-content/uploads/2026/12/air_vortex_rocket_engine_jacopo_youtube.jpg"
-      },
-      {
-        "id": 164,
-        "title": "Standard universale USB-C adottato ufficialmente anche in ambito militare",
-        "summary": "Il connettore reversibile che ha conquistato il mercato consumer negli ultimi dieci anni viene ora scelto per applicazioni di grado militare.",
-        "bullets": [
-          "Riconosciuta la maggiore robustezza rispetto al vecchio micro-USB",
-          "Supporto per alte velocità di trasferimento dati e ricarica",
-          "Transizione degli standard hardware verso specifiche unificate"
-        ],
-        "category": "stampa3d",
-        "tag": null,
-        "source": "Hackaday",
-        "url": "https://hackaday.com/2026/12/16/usb-c-joins-the-military/",
-        "published": "Wed, 16 Dec 2026 15:00:24",
-        "image": "https://hackaday.com/wp-content/uploads/2026/12/USBCmilitary.jpg"
       }
     ],
     "videogiochi": [
       {
-        "id": 167,
-        "title": "Ubisoft affida la divisione di Rayman e Prince of Persia al veterano Roger Collum",
-        "summary": "La Creative House 4 cambia guida: dall'11 gennaio 2027 sarà l'ex capo di Total War a supervisionare i brand storici della celebre software house.",
+        "id": 166,
+        "title": "Lady Gaga entusiasta del suo ruolo in The Witcher IV con CD Projekt Red",
+        "summary": "La popstar internazionale ha commentato la sua esperienza sul set di motion capture per interpretare un personaggio nel prossimo capitolo della saga.",
         "bullets": [
-          "Nomina ufficiale di Roger Collum alla guida della divisione",
-          "Gestione affidata a un dirigente di grande esperienza nel settore",
-          "Nuovi progetti in arrivo per franchise iconici come Prince of Persia"
+          "Interpreterà il personaggio di Aurelia Vanderhoff",
+          "Utilizzata la tecnologia di motion capture",
+          "Lode al lavoro del team di sviluppo"
         ],
         "category": "videogiochi",
         "tag": null,
         "source": "IGN Italia",
-        "url": "https://it.ign.com/rayman-legends-retold/229842/ubisoft-affida-allex-capo-di-total-war-roger-collum-la-divisione-di-rayman-e-prince-of-persia",
-        "published": "Wed, 16 Dec 2026 16:45:26",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/frame-rayman-legends-retoldjpeg_8vh4.jpg"
+        "url": "https://it.ign.com/the-witcher-4-2/229859/lady-gaga-parla-del-suo-ruolo-in-the-witcher-iv-onorata-della-chiamata-il-team-e-brillante",
+        "published": "Thu, 17 Dec 2026 12:00:09",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/fsf_ndty.jpg"
+      },
+      {
+        "id": 168,
+        "title": "Resident Evil 0 Remake in sviluppo dal 2022 dopo un reboot interno",
+        "summary": "Indiscrezioni autorevoli rivelano lo stato dei lavori sul rifacimento del classico Capcom, che avrebbe attraversato una fase di ristrutturazione.",
+        "bullets": [
+          "Produzione avviata originariamente nel 2022",
+          "Subito un reboot interno durante il ciclo di sviluppo",
+          "Possibili finestre di lancio trapelate online"
+        ],
+        "category": "videogiochi",
+        "tag": null,
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/resident-evil-veronica/229857/resident-evil-0-remake-sarebbe-in-sviluppo-dal-2022-e-avrebbe-gia-subito-un-reboot-interno",
+        "published": "Thu, 17 Dec 2026 11:00:34",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/gds_ywvn.jpg"
       },
       {
         "id": 170,
-        "title": "Pragmata festeggia il traguardo di 3 milioni di copie vendute su PC e console",
-        "summary": "Capcom celebra il successo commerciale del suo action sci-fi, spinto costantemente dal passaparola positivo e dai riconoscimenti della critica.",
+        "title": "Annunciata la data d'uscita e i prezzi di Mega Man: Dual Override",
+        "summary": "Capcom ha svelato i dettagli commerciali e la data di lancio ufficiale del nuovo platform game dedicato al celebre robot azzurro.",
         "bullets": [
-          "Superata la soglia delle tre milioni di unità distribuite",
-          "Risultato raggiunto a circa otto mesi dal debutto sul mercato",
-          "Spinta decisiva arrivata dalle ottime recensioni e dai premi"
+          "Uscita fissata per il 23 aprile 2027",
+          "Venduto a prezzo budget sul mercato",
+          "Svelate le varie edizioni e dettagli di gameplay"
         ],
         "category": "videogiochi",
         "tag": null,
         "source": "IGN Italia",
-        "url": "https://it.ign.com/pragmata/229841/pragmata-supera-quota-3-milioni-di-copie-vendute-su-console-e-pc",
-        "published": "Wed, 16 Dec 2026 16:00:43",
-        "image": "https://sm.ign.com/ign_it/photo/t/the-best-s/the-best-shooter-of-2026_qh4p.jpg"
+        "url": "https://it.ign.com/mega-man-dual-override/229869/mega-man-dual-override-uscira-il-23-aprile-2027-svelate-edizioni-e-prezzi",
+        "published": "Thu, 17 Dec 2026 10:12:46",
+        "image": "https://sm.ign.com/ign_it/photo/default/mega-man-dual-override-reveal-trailer-1-14-screenshot-176551_7rkt.jpg"
       },
       {
         "id": 173,
-        "title": "Saros cresce lentamente nelle vendite: stimate 556.000 copie per l'esclusiva PS5",
-        "summary": "Il titolo di Housemarque fatica a trovare un pubblico di massa, spingendo gli analisti a ritenere indispensabile l'uscita di una versione per PC.",
+        "title": "Bungie lancia Marathon: Free Starter Edition in arrivo a marzo 2027",
+        "summary": "Il titolo sparatutto adotta una formula d'accesso permanente gratuita, debuttando in concomitanza con un importante aggiornamento di contenuto.",
         "bullets": [
-          "Vendite attuali stimate attorno alle 556.000 copie complessive",
-          "Esclusiva PlayStation 5 che fatica a rientrare nei costi di produzione",
-          "Ipotesi di porting su PC caldeggiata dagli esperti del settore"
+          "Accesso free-to-play permanente su Tau Ceti IV",
+          "Lancio previsto in contemporanea all'update Evolved",
+          "Evoluzione del precedente weekend di prova"
         ],
         "category": "videogiochi",
         "tag": null,
         "source": "IGN Italia",
-        "url": "https://it.ign.com/saros/229838/saros-cresce-a-rilento-si-stimano-556000-copie-vendute-potrebbe-non-rientrare-nei-costi",
-        "published": "Wed, 16 Dec 2026 15:00:34",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/titolo_8v1m.jpg"
-      },
-      {
-        "id": 175,
-        "title": "Armored Core: Prisoner's Vigil avrà una campagna longeva quanto il sesto capitolo",
-        "summary": "Il team di sviluppo chiarisce che la componente cooperativa sarà un'aggiunta gradita, ma l'esperienza principale resterà incentrata sul singleplayer.",
-        "bullets": [
-          "Durata della campagna principale in linea con Armored Core 6",
-          "Conferma della co-op come modalità secondaria e complementare",
-          "Focus primario mantenuto sull'esperienza narrativa e d'azione"
-        ],
-        "category": "videogiochi",
-        "tag": null,
-        "source": "IGN Italia",
-        "url": "https://it.ign.com/armored-core-prisoners-vigil/229835/armored-core-prisoners-vigil-avra-una-campagna-singleplayer-della-stessa-longevita-di-ac6",
-        "published": "Wed, 16 Dec 2026 14:00:33",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/dsg_kgvy.jpg"
+        "url": "https://it.ign.com/marathon/229862/bungie-annuncia-marathon-free-starter-edition-in-arrivo-a-marzo-2027",
+        "published": "Thu, 17 Dec 2026 08:30:24",
+        "image": "https://sm.ign.com/ign_it/news/b/bungie-is-/bungie-is-letting-players-try-marathon-for-free-for-a-limite_avyd.jpg"
       }
     ],
-    "film": [],
-    "serietv": [
+    "film": [
       {
-        "id": 177,
-        "title": "The Murder of JonBenét Ramsey: il fascino inquietante di un caso irrisolto",
-        "summary": "Melissa McCarthy e Clive Owen guidano il cast di una serie drammatica che riporta al centro della scena uno dei misteri più discussi di sempre.",
+        "id": 8,
+        "title": "Previsto un box office record da 500 milioni per l'evento 'Dunesday'",
+        "summary": "Gli analisti scommettono su un incasso storico per l'uscita in contemporanea di due dei kolossal più attesi del panorama cinematografico internazionale.",
         "bullets": [
-          "Interpretazioni di spessore affidate a due grandi attori",
-          "Adattamento incentrato su una tragica storia vera senza soluzione",
-          "Riflessione profonda sulla natura caotica della cronaca nera"
+          "Debutto congiunto di 'Avengers: Doomsday' e 'Dune - Parte Tre'",
+          "Stimati incassi record al botteghino globale",
+          "Grande attesa per il doppio evento sul grande schermo"
         ],
-        "category": "serietv",
+        "category": "film",
         "tag": null,
-        "source": "SerialMinds",
-        "url": "https://www.serialminds.com/2026/12/14/the-murder-of-jonbenet-ramsey-netflix-recensione-serie-tv/",
-        "published": "Mon, 14 Dec 2026 06:18:00",
-        "image": "https://www.serialminds.com/wp-content/uploads/2026/12/The-Murder-of-JonBenet-Ramsey-cover.png"
+        "source": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
+        "published": "Wed, 16 Dec 2026 20:01:58",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/16/1ecd3e356ccb83c2ae46cbb3d5014828.jpg"
       },
       {
-        "id": 178,
-        "title": "The Body su Netflix: un teen drama venato di horror e sorprese inattese",
-        "summary": "La nuova serie della piattaforma streaming sorprende il pubblico superando i cliché del genere, mescolando atmosfere cupe a racconti generazionali.",
+        "id": 38,
+        "title": "Riflessioni e delusioni attorno all'universo Marvel con Avengers: Doomsday",
+        "summary": "Analisi critica sui meccanismi narrativi ripetitivi dei fumetti moderni e dei cinecomic trasposti sul grande schermo.",
         "bullets": [
-          "Mix insolito tra le dinamiche del teen drama e tinte horror",
-          "Capace di offrire spunti narrativi originali e inaspettati",
-          "Disponibile nel catalogo della piattaforma Netflix"
+          "Critiche alla ripetitività delle trame supereroistiche",
+          "Personaggi spesso bloccati in pattern narrativi fissi",
+          "Dibattito aperto tra gli appassionati del genere"
+        ],
+        "category": "film",
+        "tag": null,
+        "source": "The Verge",
+        "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+        "published": "2026-12-16T14:45:40-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.6618056609735%2C7.0143745936492%2C90.708889898756%2C92.985625406351&w=1200"
+      },
+      {
+        "id": 172,
+        "title": "Il folk-horror italiano Curse of the Crimson Stag apre i preordini",
+        "summary": "Daedalic Entertainment e One-O-One Games annunciano l'arrivo imminente del titolo con una demo già disponibile per gli utenti su Steam.",
+        "bullets": [
+          "Uscita ufficiale fissata per il 18 gennaio",
+          "Disponibile una demo giocabile sulla piattaforma Steam",
+          "Atmosfere cupe e legate al folklore"
+        ],
+        "category": "film",
+        "tag": null,
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/curse-of-the-crimson-stag/229851/curse-of-the-crimson-stag-ha-una-data-duscita-il-folk-horror-italiano-arriva-il-18-gennaio",
+        "published": "Thu, 17 Dec 2026 09:03:22",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/asf_v7k7.jpg"
+      },
+      {
+        "id": 174,
+        "title": "Intervista esclusiva a Dmitry Glukhovsky, autore della saga di Metro",
+        "summary": "Lo scrittore si racconta in una lunga intervista parlando di videogiochi, del suo esilio e del rapporto con le sue opere letterarie.",
+        "bullets": [
+          "Approfondimento sul franchise di Metro 2039",
+          "Riflessioni sulla vita in esilio e la situazione geopolitica",
+          "Il rapporto tra letteratura e adattamenti videoludici"
+        ],
+        "category": "film",
+        "tag": null,
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/metro-2039/229844/intervista-a-dmitry-glukhovsky-lautore-dei-romanzi-della-serie-metro-ign-first",
+        "published": "Thu, 17 Dec 2026 08:00:43",
+        "image": "https://sm.ign.com/ign_it/interview/w/what-metro/what-metros-author-thinks-of-metro-2039-the-invasion-of-ukra_gbqb.jpg"
+      }
+    ],
+    "serietv": [
+      {
+        "id": 178,
+        "title": "The Body su Netflix: un teen drama venato di sfumature horror",
+        "summary": "La nuova serie disponibile sulla piattaforma streaming mescola i codici del genere adolescenziale con elementi di tensione inattesi.",
+        "bullets": [
+          "Mix inaspettato tra dramma giovanile e orrore",
+          "Capace di offrire spunti narrativi originali",
+          "Disponibile nel catalogo Netflix"
         ],
         "category": "serietv",
         "tag": null,
@@ -631,29 +680,13 @@
         "image": "https://www.serialminds.com/wp-content/uploads/2026/12/The-Body-1-1600x900.jpg"
       },
       {
-        "id": 181,
-        "title": "WAR: un legal drama magnetico ma penalizzato da qualche rallentamento",
-        "summary": "Dominic West e Sienna Miller vestono i panni di una coppia facoltosa in piena crisi coniugale all'interno di una serie giudiziaria elegante ma imperfetta.",
-        "bullets": [
-          "Protagonisti di alto livello per una complessa causa di divorzio",
-          "Atmosfera visiva curata e impianto legal molto affascinante",
-          "Qualche piccolo difetto di ritmo nello sviluppo della trama"
-        ],
-        "category": "serietv",
-        "tag": null,
-        "source": "SerialMinds",
-        "url": "https://www.serialminds.com/2026/12/03/war-serie-tv-sky-recensione/",
-        "published": "Thu, 03 Dec 2026 06:38:00",
-        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/War-cover-1600x900.jpg"
-      },
-      {
         "id": 182,
-        "title": "Blade Runner 2099: come vincere una scommessa apparentemente impossibile",
-        "summary": "La serie prodotta da Prime Video si rivela un successo inaspettato, riuscendo a espandere e modernizzare l'immaginario sci-fi originale con grande rispetto.",
+        "title": "Blade Runner 2099 su Prime Video vince la scommessa dell'eredità visiva",
+        "summary": "La nuova serie televisiva ambientata nel celebre universo fantascientifico riesce a modernizzare il materiale originale rispettandone l'identità.",
         "bullets": [
-          "Impresa riuscita nel proseguire un franchise storico e complesso",
-          "Atmosfere cyberpunk fedeli e aggiornate per il piccolo schermo",
-          "Accolta con entusiasmo da critica e appassionati di fantascienza"
+          "Continuazione fedele del materiale di partenza",
+          "Ottima ricezione per la produzione Prime Video",
+          "Atmosfere cyberpunk fedeli al cult cinematografico"
         ],
         "category": "serietv",
         "tag": null,
@@ -661,6 +694,38 @@
         "url": "https://www.serialminds.com/2026/11/30/blade-runner-2099-recensione-prime-video-serie-tv/",
         "published": "Mon, 30 Nov 2026 06:16:00",
         "image": "https://www.serialminds.com/wp-content/uploads/2026/11/Blade-Ruinnder-2099-cover-1600x900.jpg"
+      },
+      {
+        "id": 183,
+        "title": "Nord Sud Ovest Est: si chiude il viaggio televisivo dedicato agli 883",
+        "summary": "La serie che ripercorre la storia del celebre duo musicale giunge al termine, celebrando l'amicizia e la nostalgia attraverso i ricordi di gioventù.",
+        "bullets": [
+          "Conclusione della narrazione dedicata agli 883",
+          "Un mix equilibrato di musica, viaggi e malinconia",
+          "Al centro del racconto il valore dell'amicizia"
+        ],
+        "category": "serietv",
+        "tag": null,
+        "source": "SerialMinds",
+        "url": "https://www.serialminds.com/2026/11/26/nord-sud-ovest-est-recensione-sky-883-serie-tv/",
+        "published": "Thu, 26 Nov 2026 06:07:00",
+        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/nord-sud-ovest-est-serie-sky-now-presentazione.jpg"
+      },
+      {
+        "id": 184,
+        "title": "Mobland 2 conclude la propria corsa tra carisma e colpi di scena",
+        "summary": "Il finale della seconda stagione della serie televisiva lascia gli spettatori soddisfatti grazie a una forte dose di tensione drammatica.",
+        "bullets": [
+          "Epilogo intenso per la seconda stagione",
+          "Apprezzato il carisma del cast principale",
+          "Bilancio complessivamente positivo per il crime drama"
+        ],
+        "category": "serietv",
+        "tag": null,
+        "source": "SerialMinds",
+        "url": "https://www.serialminds.com/2026/11/23/mobland-2-finale-recensione-serie-tv/",
+        "published": "Mon, 23 Nov 2026 06:10:00",
+        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/Mobland-2-cover-1600x900.jpg"
       }
     ]
   },
@@ -668,36 +733,36 @@
     "mondo": [
       {
         "id": 1,
-        "title": "Cos'è lo shadow banking e come funziona",
-        "summary": "",
+        "title": "La classifica dei regali aziendali che nessuno vorrebbe trovare sotto l'albero",
+        "summary": "Utile, originale e a logo discreto il gadget più desiderato",
         "category": "mondo",
         "source": "ANSA",
-        "url": "https://www.ansa.it/native/ansacom/2026/12/16/cose-lo-shadow-banking-e-come-funziona_998dd786-f62d-47e4-a32b-35614b4fbc43.html",
-        "published": "Wed, 16 Dec 2026 07:22:49",
+        "url": "https://www.ansa.it/canale_lifestyle/notizie/tempo_libero/2026/12/16/la-classifica-dei-regali-aziendali-che-nessuno-vorrebbe-trovare-sotto-lalbero_b11a9215-4470-4daf-936d-398c906b6c10.html",
+        "published": "Wed, 16 Dec 2026 19:39:25",
         "image": null
       },
       {
         "id": 3,
-        "title": "Panettone artigianale in mille varianti, i trend del Natale 2026",
-        "summary": "Con creme accanto, farciture di albicocca e altre golosità",
+        "title": "Blind Inclusive Orchestra il 17 dicembre in concerto nella Basilica di S. Maria Sopra Minerva",
+        "summary": "E' l'unica orchestra sinfonica che comprende anche musicisti non vedenti e ipovedenti",
         "category": "mondo",
         "source": "ANSA",
-        "url": "https://www.ansa.it/canale_lifestyle/notizie/food/2026/12/04/panettone-artigianale-in-mille-varianti-i-trend-del-natale-2026_2fd4327c-8a7e-4766-a824-364e8ab1b5e6.html",
-        "published": "Wed, 16 Dec 2026 16:39:38",
-        "image": null
-      },
-      {
-        "id": 5,
-        "title": "Bianca Balti: 'La vita non ha fatto che stupirmi, ho scoperto di avere l'Adhd'",
-        "summary": "Si racconta a Vanity Fair: \"Per la prima volta sono riuscita a perdonare il mio passato\"",
-        "category": "mondo",
-        "source": "ANSA",
-        "url": "https://www.ansa.it/canale_lifestyle/notizie/people/2026/12/15/bianca-balti-la-vita-non-ha-fatto-che-stupirmi-ho-scoperto-di-avere-ladhd_eb6daa3e-bf62-41d1-99f0-ed4693388a51.html",
-        "published": "Wed, 16 Dec 2026 16:34:22",
+        "url": "https://www.ansa.it/responsabilmente/notizie/accessibilita/2026/12/16/blind-inclusive-orchestra-domani-in-concerto-nella-basilica-di-s.-maria-sopra-minerva_aff0a74e-6f60-4c62-904c-14c70dbe73f5.html",
+        "published": "Wed, 16 Dec 2026 18:04:41",
         "image": null
       },
       {
         "id": 6,
+        "title": "Wikipedia, il boom dell'IA ha triplicato i costi dell'enciclopedia del web",
+        "summary": "Sul bilancio pesano i prezzi delle memorie e il traffico generato dai software automatici",
+        "category": "mondo",
+        "source": "ANSA",
+        "url": "https://www.ansa.it/canale_tecnologia/notizie/future_tech/2026/12/16/wikipedia-il-boom-dellia-ha-triplicato-i-costi-dellenciclopedia-del-web_8dab9153-0970-433e-b717-43fff5f899fa.html",
+        "published": "Wed, 16 Dec 2026 14:46:27",
+        "image": null
+      },
+      {
+        "id": 8,
         "title": "'Dunesday', previsto il box office più ricco della storia con 500 milioni",
         "summary": "Debutto congiunto di 'Avengers: Doomsday' e 'Dune - Parte Tre'",
         "category": "mondo",
@@ -707,149 +772,189 @@
         "image": null
       },
       {
-        "id": 7,
-        "title": "#ioleggoperché, nuovo record di donazioni per un totale di oltre 713.000 volumi",
-        "summary": "'Il ladro di zucche', 'Nonna Gruffalò' e 'Il ladro di neve' i titoli più donati",
+        "id": 9,
+        "title": "Il M5s frena sulla proposta di Avs sull'Ucraina. Fratoianni e Bonelli: 'Ora altri incontri'",
+        "summary": "Il Pd aveva aperto: 'Doveroso proteggere i civili. Questo passa attraverso la possibilità di difendere'. Ma per i Cinquestelle 'apre alle armi, noi contro l'escalation'",
         "category": "mondo",
         "source": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/cultura/libri/approfondimenti/2026/12/15/ioleggoperche-nuovo-record-di-donazioni-per-un-totale-di-oltre-713.000-volumi_a6fb08f8-7753-4aa5-8731-be970b6c6164.html",
-        "published": "Tue, 15 Dec 2026 18:32:05",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/il-pd-apre-alla-proposta-di-avs-sullucraina-doveroso-proteggere-i-civili_ce7841ce-bf14-49a6-8311-34c10346b08e.html",
+        "published": "Thu, 17 Dec 2026 14:07:16",
         "image": null
       },
       {
-        "id": 8,
-        "title": "Al Met in mostra il mare di Omero sulle rotte di Ulisse ed Ercole",
-        "summary": "Lo Zeus di Ugento debutta negli Usa, da Selinunte a Vulci l'Italia protagonista",
+        "id": 11,
+        "title": "Teheran, tra fine marzo e fine settembre Pil in calo del 10,8%",
+        "summary": "Contrazione pari al 4% se si escludono i prodotti petroliferi",
         "category": "mondo",
-        "source": "ANSA",
-        "url": "https://www.ansa.it/canale_viaggi/notizie/mondo/2026/12/15/al-met-in-mostra-il-mare-di-omero-sulle-rotte-di-ulisse-ed-ercole_85979288-360e-49a7-9d6a-9b9632cbfad2.html",
-        "published": "Tue, 15 Dec 2026 18:11:29",
+        "source": "ANSA Mondo",
+        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/teheran-tra-fine-marzo-e-fine-settembre-pil-in-calo-del-108_e9d22868-79e5-43f3-9c47-a3bb2a9efa3f.html",
+        "published": "Thu, 17 Dec 2026 13:58:03",
         "image": null
       },
       {
         "id": 12,
-        "title": "Zelensky: 'Trump ormai sta con Mosca'. E l'Ue gli fa scudo",
-        "summary": "Parigi spinge sullo scudo anti-missili. Costa, 'nessuno al G20 ha difeso la Russia'",
+        "title": "Burnham promette di abolire la Camera dei Lord, al suo posto un Senato elettivo",
+        "summary": "Premier Gb, 'riforma da presentare in questa legislatura'",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_05dd2a7e-05f9-42bf-95af-869a7acda19a.html",
-        "published": "Thu, 17 Dec 2026 00:54:20",
+        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/burnham-promette-di-abolire-la-camera-dei-lord-al-suo-posto-un-senato-elettivo_47fba96d-58ac-4799-81de-8a678ed59ba1.html",
+        "published": "Thu, 17 Dec 2026 13:38:14",
         "image": null
       },
       {
         "id": 13,
-        "title": "Costa, 'al G20 nessuno ha difeso la Russia, nessuno'",
-        "summary": "Il presidente del Consiglio Europeo: 'La voce dell'Ucraina era presente'",
+        "title": "007 Finlandia, la Russia ha tentato di hackerare account Signal del governo",
+        "summary": "Presi di mira in particolare gli utenti che si occupano di politica estera e di sicurezza",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/costa-al-g20-nessuno-ha-difeso-la-russia-nessuno_843fe8f6-d87e-4a5d-ab1b-4474d4952c3f.html",
-        "published": "Thu, 17 Dec 2026 00:11:38",
+        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/007-finlandia-la-russia-ha-tentato-di-hackerare-account-signal-del-governo_8885866e-b560-451b-b6b9-3540c7b4f2df.html",
+        "published": "Thu, 17 Dec 2026 13:08:08",
         "image": null
       },
       {
         "id": 14,
-        "title": "Von der Leyen, 'tregua natalizia a Kiev sia l'inizio di pace duratura'",
-        "summary": "'Pronti a dialogare con la Russia come 'Team Europe''",
+        "title": "Cremlino, i cessate il fuoco non si applicheranno al Mar Nero",
+        "summary": "Lo ha detto oggi il portavoce del Cremlino, Dmitry Peskov",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/von-der-leyen-tregua-natalizia-a-kiev-sia-linizio-di-pace-duratura_5cdca602-9013-4bb2-84f9-701e184cbe28.html",
-        "published": "Thu, 17 Dec 2026 00:04:50",
+        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/cremlino-i-cessate-il-fuoco-non-si-applicheranno-al-mar-nero_10ac8bb8-5ec6-4fb0-b46d-76ad5003faa0.html",
+        "published": "Thu, 17 Dec 2026 13:03:51",
         "image": null
       },
       {
         "id": 15,
-        "title": "Zelensky, 'con i leader Ue coordinati i prossimi passi, restiamo uniti'",
-        "summary": "'Le tattiche russe non sono cambiate, serve più pressione'",
+        "title": "Venezuela, i graziati ora chiedono una commissione per la verità",
+        "summary": "Per documentare i casi di repressione. Anche le ong invocano più trasparenza",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/zelensky-con-i-leader-ue-coordinati-i-prossimi-passi-restiamo-uniti_fd7e8f9b-20ec-41d9-a600-ffdc4aff52db.html",
-        "published": "Thu, 17 Dec 2026 00:04:01",
+        "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/venezuela-i-graziati-ora-chiedono-una-commissione-per-la-verita_02038c41-5bcf-4286-8c61-5918d634ac46.html",
+        "published": "Thu, 17 Dec 2026 12:33:31",
         "image": null
       },
       {
         "id": 16,
-        "title": "Vertice Ue, 'stretta sui visti ai russi e stop all'ingresso dei combattenti'",
-        "summary": "Leader, ridurre i viaggi non essenziali. In arrivo la riforma del Codice",
+        "title": "Il Consiglio Ue adotta ufficialmente le nuove sanzioni alla Russia",
+        "summary": "'Prorogata validità di misure per 36 mesi, fino a fine dicembre 2029'",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/vertice-ue-stretta-sui-visti-ai-russi-e-stop-allingresso-dei-combattenti_08482a61-431f-4761-ac2d-f2448ad5daa6.html",
-        "published": "Wed, 16 Dec 2026 23:28:02",
+        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/il-consiglio-ue-adotta-ufficialmente-le-nuove-sanzioni-alla-russia_1ce4f576-f179-46cb-a05e-eecaa42bd79e.html",
+        "published": "Thu, 17 Dec 2026 11:45:45",
         "image": null
       },
       {
         "id": 17,
-        "title": "Costa, 'l'Ue sarà al fianco dell'Ucraina per tutto il tempo necessario'",
-        "summary": "Approvate le conclusioni del vertice dei 27 sull'Ucraina",
+        "title": "Von der Leyen, 'altri 3 miliardi per Kiev, accordo su industria per la difesa'",
+        "summary": "\"Abbiamo deciso di aprire i restanti cluster ai negoziati di adesione\"",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/costa-lue-sara-al-fianco-dellucraina-per-tutto-il-tempo-necessario_5f45d52a-8b91-4d24-853c-206b503172dd.html",
-        "published": "Wed, 16 Dec 2026 23:25:26",
+        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/von-der-leyen-altri-3-miliardi-per-kiev-accordo-su-industria-per_3a29829e-5330-4403-bcc6-5a4e0780de5e.html",
+        "published": "Thu, 17 Dec 2026 11:26:19",
         "image": null
       },
       {
         "id": 18,
-        "title": "Ong, 'tra i 709 detenuti indultati a Cuba ci sono circa 24 prigionieri politici'",
-        "summary": "Cubalex conferma il dato, Justicia 11J e OCDH ne contano 23, Prisoners Defenders 21",
+        "title": "Il Senato filippino vota l'impeachment per Sara Duterte, sarà destituita",
+        "summary": "Media, il verdetto comporta l'impossibilità di candidarsi alle presidenziali del 2028",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/16/ong-tra-i-709-detenuti-indultati-a-cuba-ci-sono-circa-24-prigionieri-politici_957d1651-d8f0-4418-86d0-af833791b832.html",
-        "published": "Wed, 16 Dec 2026 23:04:11",
+        "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/17/il-senato-filippino-vota-limpeachment-per-sara-duterte-sara-destituita_a73a2a49-4f0a-459c-92f9-cd32af0ba0a2.html",
+        "published": "Thu, 17 Dec 2026 10:39:14",
         "image": null
       },
       {
         "id": 19,
-        "title": "I leader Ue nominano de Cos prossimo presidente della Bce",
-        "summary": "Boone e Brunnermeier nominati membri del comitato esecutivo",
+        "title": "Scoperte fosse comuni e resti di almeno sette persone in Messico",
+        "summary": "Il ritrovamento a Chihuahua, teatro di conflitti tra cartelli della droga",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/i-leader-ue-nominano-de-cos-prossimo-presidente-della-bce_d4dc2c91-d9e1-4d59-ab5d-d2708162dc2e.html",
-        "published": "Wed, 16 Dec 2026 22:55:13",
+        "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/17/scoperte-fosse-comuni-e-resti-di-almeno-sette-persone-in-messico_e2cfd258-579c-45b7-a2d6-e90b32f80cf3.html",
+        "published": "Thu, 17 Dec 2026 10:40:00",
         "image": null
       },
       {
         "id": 20,
-        "title": "Zelensky, 'Trump sta prendendo le parti della Russia, non è una mediazione'",
-        "summary": "'Una sciocchezza' dire che Putin vuole la fine della guerra e io no",
+        "title": "Eisenkot vedrà Trump martedì, 'sarà una visita lampo'",
+        "summary": "Il primo faccia a faccia negli Usa alle 22 italiane",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/zelensky-trump-sta-prendendo-le-parti-della-russia-non-e-una-mediazione_7b36ceb8-6e64-4e85-a4f6-721c36315964.html",
-        "published": "Wed, 16 Dec 2026 22:41:36",
+        "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/17/eisenkot-vedra-trump-martedi-sara-una-visita-lampo_018eeb40-c525-4b75-9721-ba8022b2f32a.html",
+        "published": "Thu, 17 Dec 2026 10:37:53",
         "image": null
       },
       {
         "id": 21,
-        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-        "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+        "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+        "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
         "category": "mondo",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 16 Dec 2026 20:46:34",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg"
+        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 17 Dec 2026 12:13:04",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
       },
       {
         "id": 22,
-        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-        "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+        "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+        "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
         "category": "mondo",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 16 Dec 2026 14:22:58",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg"
+        "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 17 Dec 2026 10:59:20",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg"
       },
       {
         "id": 23,
-        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-        "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
         "category": "mondo",
         "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-        "published": "Wed, 16 Dec 2026 21:50:42",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
+        "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 17 Dec 2026 11:20:14",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/409a/live/1c8687d0-fa12-11f1-83aa-1be806eb3ef7.jpg"
       }
     ],
     "tech": [
       {
-        "id": 33,
+        "id": 31,
+        "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+        "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scr",
+        "category": "tech",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+        "published": "2026-12-17T08:07:21-05:00",
+        "image": null
+      },
+      {
+        "id": 32,
+        "title": "Your Govee smart Christmas lights could have given a hacker your home address",
+        "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security sn",
+        "category": "tech",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+        "published": "2026-12-17T08:00:00-05:00",
+        "image": null
+      },
+      {
+        "id": 34,
+        "title": "Google is limiting Search results for users who aren’t signed in",
+        "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to",
+        "category": "tech",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+        "published": "2026-12-17T06:26:21-05:00",
+        "image": null
+      },
+      {
+        "id": 35,
+        "title": "This compact 45W power bank with two built-in cables is down to $30",
+        "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 of",
+        "category": "tech",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+        "published": "2026-12-16T15:30:00-05:00",
+        "image": null
+      },
+      {
+        "id": 37,
         "title": "Alexa is coming to the Amazon Photos app",
         "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the sma",
         "category": "tech",
@@ -859,7 +964,7 @@
         "image": null
       },
       {
-        "id": 34,
+        "id": 38,
         "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
         "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While o",
         "category": "tech",
@@ -869,7 +974,7 @@
         "image": null
       },
       {
-        "id": 35,
+        "id": 39,
         "title": "I tested several cases for the Switch 2 and these are the best",
         "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or wo",
         "category": "tech",
@@ -879,57 +984,37 @@
         "image": null
       },
       {
-        "id": 37,
-        "title": "Google scraps plan to force schools to allow AI summaries to use search",
-        "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Googl",
-        "category": "tech",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-        "published": "2026-12-16T13:20:59-05:00",
-        "image": null
-      },
-      {
-        "id": 38,
-        "title": "Even Apple can’t make ‘health age’ a good idea",
-        "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES i",
-        "category": "tech",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
-        "published": "2026-12-16T13:00:00-05:00",
-        "image": null
-      },
-      {
-        "id": 39,
-        "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-        "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have ",
-        "category": "tech",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-        "published": "2026-12-16T12:26:06-05:00",
-        "image": null
-      },
-      {
         "id": 40,
-        "title": "OpenAI thinks AI agents need to get simpler",
-        "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming",
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see whi",
         "category": "tech",
         "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-        "published": "2026-12-16T11:33:19-05:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "published": "2026-12-16T13:30:00-05:00",
         "image": null
-      },
-      {
-        "id": 41,
-        "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-        "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-        "category": "tech",
-        "source": "Ars Technica",
-        "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-        "published": "Wed, 16 Dec 2026 19:46:55",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg"
       },
       {
         "id": 42,
+        "title": "ESA member states approve 1% of funding required for human spaceflight program",
+        "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+        "category": "tech",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+        "published": "Thu, 17 Dec 2026 12:15:24",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/More_power_first_Ariane_6_with_four_boosters_launched-2-1152x648-1797461382.jpg"
+      },
+      {
+        "id": 43,
+        "title": "Open models had a moment this year: Here's what you need to know about them.",
+        "summary": "Experts explain why open models don’t work quite like open source software.",
+        "category": "tech",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+        "published": "Thu, 17 Dec 2026 12:00:05",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg"
+      },
+      {
+        "id": 45,
         "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
         "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
         "category": "tech",
@@ -939,7 +1024,27 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg"
       },
       {
-        "id": 45,
+        "id": 46,
+        "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+        "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+        "category": "tech",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+        "published": "Wed, 16 Dec 2026 17:49:10",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
+      },
+      {
+        "id": 47,
+        "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+        "category": "tech",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+        "published": "Wed, 16 Dec 2026 15:14:56",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg"
+      },
+      {
+        "id": 48,
         "title": "Everyone's pivoting to military space—except this deep space startup",
         "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
         "category": "tech",
@@ -949,7 +1054,7 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg"
       },
       {
-        "id": 46,
+        "id": 49,
         "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
         "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
         "category": "tech",
@@ -959,7 +1064,7 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
       },
       {
-        "id": 47,
+        "id": 50,
         "title": "FDA approves unproven blood test for multiple cancers; experts wary",
         "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
         "category": "tech",
@@ -969,79 +1074,29 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg"
       },
       {
-        "id": 48,
-        "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-        "summary": "Cases of the parasitic flies have tripled since the start of November.",
-        "category": "tech",
-        "source": "Ars Technica",
-        "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-        "published": "Tue, 15 Dec 2026 19:44:38",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/NWS-two-whole-larvae.png"
-      },
-      {
-        "id": 49,
-        "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-        "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-        "category": "tech",
-        "source": "Ars Technica",
-        "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-        "published": "Tue, 15 Dec 2026 18:49:20",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg"
-      },
-      {
-        "id": 50,
-        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-        "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-        "category": "tech",
-        "source": "Ars Technica",
-        "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-        "published": "Tue, 15 Dec 2026 18:00:31",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
-      },
-      {
         "id": 51,
-        "title": "Volante, pedaliera e cambio Logitech a prezzo scontato: il G29 è in offerta",
-        "summary": "Volante con ritorno di forza, pedaliera regolabile e rotazione a 900 gradi: il Logitech G29 porta la simulazione di guida su PS5, PS4 e PC a un prezzo più accessibile ... Leggi tutto",
+        "title": "La dark mode arriva sull'app di Amazon per IOS, finalmente",
+        "summary": "Era da anni che gli utenti la chiedevano a gran voce. Il rilascio avverrà gradualmente e per ora non ci sono notizie dell'arrivo su Android ... Leggi tutto",
         "category": "tech",
         "source": "DDay.it",
-        "url": "https://images.dday.it/y4LAe_7qW1bMAxI-vjI4iUSffvMkiPH4Vxy1uujAaF8/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59490/b96257_71+ZaAjfjjL._AC_SL1500_.jpeg",
-        "published": "2026-12-16T18:42:00+01:00",
-        "image": "https://images.dday.it/y4LAe_7qW1bMAxI-vjI4iUSffvMkiPH4Vxy1uujAaF8/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59490/b96257_71+ZaAjfjjL._AC_SL1500_.jpeg"
+        "url": "https://images.dday.it/VQpUiQE4_WpyVYvNqPBvC2xb1PsJMKJKzGXUSSkPcpY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59926/1a8e64_A.png",
+        "published": "2026-12-17T14:15:00+01:00",
+        "image": "https://images.dday.it/VQpUiQE4_WpyVYvNqPBvC2xb1PsJMKJKzGXUSSkPcpY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59926/1a8e64_A.png"
       },
       {
         "id": 52,
-        "title": "Tutti pazzi per Muse e per gli agenti IA. Come funzionano, i rischi e la privacy",
-        "summary": "L'agente di Meta è in testa alle classifiche delle app anche in Italia: è gratis, funziona bene ed è davvero facile da usare. Quello che fa lui lo fanno, o lo faranno, anche tutti gli altri ed è bene capire come funziona un agente, a quali dati ha accesso e co",
+        "title": "TikTok, multa UE da 1,91 miliardi: deve cambiare il design che tiene gli utenti incollati all’app",
+        "summary": "La Commissione Europea ha contestato lo scorrimento infinito, la riproduzione automatica e i feed altamente personalizzati ... Leggi tutto",
         "category": "tech",
         "source": "DDay.it",
-        "url": "https://images.dday.it/dX6EOTqGOgt_M8QBjw2hdNTphy2IpMPluVneBg1ztzM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/59911/976c2c_Gemini_Generated_Image_dd5a24a71ddbe6e1.jpeg",
-        "published": "2026-12-16T17:43:00+01:00",
-        "image": "https://images.dday.it/dX6EOTqGOgt_M8QBjw2hdNTphy2IpMPluVneBg1ztzM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/59911/976c2c_Gemini_Generated_Image_dd5a24a71ddbe6e1.jpeg"
-      },
-      {
-        "id": 53,
-        "title": "Ora puoi disabilitare l'IA generativa su Photoshop e Lightroom. Adobe introduce maggiori controlli",
-        "summary": "La funzionalità verrà presto estesa alle altre app della suite, permettendo anche di spegnere specifici strumenti e definire regoli globali in azienda ... Leggi tutto",
-        "category": "tech",
-        "source": "DDay.it",
-        "url": "https://images.dday.it/9SDDV3JV2vYIG08lqMxAWpplMxWAx7F-VLHrmOHGPFo/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59910/166899_media_17a51a58a287db0110552ad40cfee635fa816ff9c.png",
-        "published": "2026-12-16T17:08:00+01:00",
-        "image": "https://images.dday.it/9SDDV3JV2vYIG08lqMxAWpplMxWAx7F-VLHrmOHGPFo/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59910/166899_media_17a51a58a287db0110552ad40cfee635fa816ff9c.png"
+        "url": "https://images.dday.it/3SXaZL2vN-XgCLC14FZ5gVYk4RLcn_E5eaCzOVXpIZI/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59927/9a38cc_tiktok_thumb.jpg",
+        "published": "2026-12-17T14:10:00+01:00",
+        "image": "https://images.dday.it/3SXaZL2vN-XgCLC14FZ5gVYk4RLcn_E5eaCzOVXpIZI/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/59927/9a38cc_tiktok_thumb.jpg"
       }
     ],
     "finanza": [
       {
         "id": 72,
-        "title": "Borse, rally di Natale a rischio. A WS Dj -1,6%, Nvidia -3%. Europa in rosso con Milano a -1%",
-        "summary": "I conti di Oracle sopra le attese non bastano a convincere gli investitori, mentre Nvidia scivola ai minimi da un anno e mezzo. A Piazza Affari ancora vendite su Stellantis che termina a -1,8%. Brent ai livelli più bassi da agosto a quota 82,8 dollari",
-        "category": "finanza",
-        "source": "Il Sole 24 Ore",
-        "url": "https://www.ilsole24ore.com/art/borsa-ultime-notizie-indici-martedi-19-dicembre-2026-AJiRWWmC",
-        "published": "Tue, 15 Dec 2026 06:24:00",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/NEGATIVEAdobeStock_279850020-U00808350771GbB-1440x752@IlSole24Ore-Web.jpeg"
-      },
-      {
-        "id": 73,
         "title": "Ford: nessun ritiro dall’Europa, «alleanze la chiave strategica»",
         "summary": "Davino: «La chiusura dell’impianto a Colonia uno step necessario per il futuro - La quota di mercato del 2,6% è «una quota di transizione è un nuovo punto di partenza»",
         "category": "finanza",
@@ -1051,7 +1106,17 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/16/Immagini/Ritagli/2026-06-15T190841Z_1936216915_RC20ZDAQRNAZ_RTRMADP_5_AUTOS-CHINA-RULES-U24784636084cMr-1440x752@IlSole24Ore-Web.JPG"
       },
       {
-        "id": 77,
+        "id": 74,
+        "title": "Volkswagen deve 1,2 miliardi di dollari al fisco indiano",
+        "summary": "Secondo l’erario, il gruppo tedesco avrebbe eluso il pagamento di buona parte dei dazi all’importazione delle auto nuove facendo entrare nel Paese asiatico i pezzi da assemblare come «ricambi»",
+        "category": "finanza",
+        "source": "Il Sole 24 Ore",
+        "url": "https://www.ilsole24ore.com/art/volkswagen-deve-12-miliardi-dollari-fisco-indiano-AJClIelC",
+        "published": "Mon, 14 Dec 2026 13:35:00",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/07/22/Immagini/Ritagli/2026-06-25T101534Z_1520398527_RC2MXJANFNYP_RTRMADP_5_VOLKSWAGEN-EVERLLENCE-BAIN-U27700827553jva-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "id": 76,
         "title": "A Francoforte Puma crolla dopo allarme su perdite 2026 causa partner Usa",
         "summary": "Il rosso operativo dell'anno in corso sarà maggiore del previsto a causa di problemi di pagamento con un partner di licenza nordamericano",
         "category": "finanza",
@@ -1062,16 +1127,6 @@
       },
       {
         "id": 78,
-        "title": "La Lazio vince il derby e vola ai massimi dell'era Lotito",
-        "summary": "Il Club biancoceleste consolida il primo posto in campionato. In Borsa a livelli che non si vedevano da luglio 2004",
-        "category": "finanza",
-        "source": "Il Sole 24 Ore",
-        "url": "https://www.ilsole24ore.com/art/la-lazio-vince-derby-e-vola-massimi-era-lotito-AJVcSalC",
-        "published": "Mon, 14 Dec 2026 12:02:21",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/15/Immagini/Ritagli/3b7e61de0556ef1d70fd3d73056e9456-U14442811625GGs-1440x752@IlSole24Ore-Web.jpg"
-      },
-      {
-        "id": 79,
         "title": "Snam spinge sulla decarbonizzazione: emissioni dirette e indirette giù del 32% al 2028",
         "summary": "L’ad Scornajenchi: «I dati mostrano che il gas è la spina dorsale del sistema energetico»",
         "category": "finanza",
@@ -1081,97 +1136,117 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/15/Immagini/Ritagli/Imagoeconomica_2666621-U25616564567yzp-1440x752@IlSole24Ore-Web.jpg"
       },
       {
-        "id": 80,
-        "title": "Il petrolio chiude in deciso rialzo a New York a 78,59 dollari",
-        "summary": "Aumento del 3,3%",
+        "id": 79,
+        "title": "La Bce alza i tassi di un quarto di punto al 2,75%. BoE ferma",
+        "summary": "La decisione come da attese degli economisti",
         "category": "finanza",
         "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-petrolio-chiude-in-deciso-rialzo-a-new-york-a-7859-dollari_7a1bb1cb-c089-4b58-bf5f-c7bf80cf50b4.html",
-        "published": "Wed, 16 Dec 2026 20:38:01",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bce-alza-i-tassi-di-un-quarto-di-punto-al-275_524ab908-9b2e-42d2-abe3-474f757968fb.html",
+        "published": "Thu, 17 Dec 2026 14:19:46",
+        "image": null
+      },
+      {
+        "id": 80,
+        "title": "Tim, Deloitte nuovo revisore dei conti, Collegio sindacale più snello",
+        "summary": "L'assemblea approva tutti i punti all'odg con le modifiche allo Statuto",
+        "category": "finanza",
+        "source": "ANSA Economia",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/tim-deloitte-nuovo-revisore-dei-conti-collegio-sindacale-piu-snello_e59d4fcf-2639-46ee-99b4-486aa6ebf434.html",
+        "published": "Thu, 17 Dec 2026 14:04:37",
         "image": null
       },
       {
         "id": 81,
-        "title": "Pininfarina, Lapucci nominato chief marketing & communication officer",
-        "summary": "Esperienza di 18 anni nel mondo del lusso",
+        "title": "Borsa: Milano in rialzo del 2%",
+        "summary": "A Piazza Affari volano i titoli legati alla tecnologia",
         "category": "finanza",
         "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/pininfarina-lapucci-nominato-chief-marketing-communication-officer_2120126a-5b72-4e31-8a6a-8a8354fb6efd.html",
-        "published": "Wed, 16 Dec 2026 19:24:29",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-in-rialzo-del-2_bec861c1-8eb8-46c8-8b6d-a0a275a46016.html",
+        "published": "Thu, 17 Dec 2026 13:53:02",
         "image": null
       },
       {
         "id": 82,
-        "title": "Oipe, in calo a 2,2 milioni le famiglie in povertà energetica nel 2025",
-        "summary": "(V. 'Bankitalia, dal 2027 Istat misurerà...' delle 14.54)",
+        "title": "Il fatturato di Conad sale a 22,6 miliardi (+4%) nel 2026",
+        "summary": "Confermato il piano di investimenti 2026-2028 da 2,3 miliardi",
         "category": "finanza",
         "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/oipe-in-calo-a-22-milioni-le-famiglie-in-poverta-energetica-nel-2025_ae9c37c5-6ad3-4b7f-b805-7962535d754c.html",
-        "published": "Wed, 16 Dec 2026 19:07:54",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/il-fatturato-di-conad-sale-a-226-miliardi-4-nel-2026_32511a3f-ccdc-4651-95b0-da8635eba525.html",
+        "published": "Thu, 17 Dec 2026 13:30:36",
         "image": null
       },
       {
-        "id": 84,
-        "title": "Leo Dell'Orco, scelte realtà di prestigio come indicato da Armani nel testamento'",
-        "summary": "'Fondazione resta saldamente azionista di maggioranza'",
+        "id": 83,
+        "title": "Cdp, deliberate nuove operazioni per 4,3 miliardi di euro",
+        "summary": "Interventi per imprese italiane, infrastrutture strategiche e Cooperazione internazionale.",
         "category": "finanza",
         "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/leo-dellorco-scelte-realta-di-prestigio-come-indicato-da-armani-nel-testamento_4f83b2af-f525-49b1-a078-b98ecd26cc33.html",
-        "published": "Wed, 16 Dec 2026 18:18:37",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/cdp-deliberate-nuove-operazioni-per-43-miliardi-di-euro_34f2e08a-0ac6-4fdc-a697-999647e7d62f.html",
+        "published": "Thu, 17 Dec 2026 13:29:14",
         "image": null
       },
       {
         "id": 85,
-        "title": "Borsa: Milano chiude in calo con l'Europa, scivolano Stellantis e Cucinelli",
-        "summary": "Brillante Stm, bene Unipol. Lo spread tra Btp e Bund a 103 punti",
+        "title": "La Bank of England lascia i tassi invariati al 4%",
+        "summary": "Smentite le attese prevalenti malgrado l'inflazione Gb al 3,6%",
         "category": "finanza",
         "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-milano-chiude-in-calo-con-leuropa-scivolano-stellantis-e-cucinelli_ace3d02f-6d29-4f80-aca5-878621bdc160.html",
-        "published": "Wed, 16 Dec 2026 18:11:54",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-bank-of-england-lascia-i-tassi-invariati-al-4_0573271f-e207-453b-92b7-a831b3f51c3d.html",
+        "published": "Thu, 17 Dec 2026 13:24:57",
         "image": null
       },
       {
         "id": 86,
-        "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con la visione del fondatore'",
-        "summary": "Per il gruppo francese un posto in cda",
+        "title": "Orsini: \"Accordo imprese-sindacati, buona notizia per l'Italia di oggi e di domani\"",
+        "summary": "\"Ora dare continuità a questo metodo\". Anche in Europa, \"insieme possiamo incidere\"",
         "category": "finanza",
         "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
-        "published": "Wed, 16 Dec 2026 19:29:27",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/orsini-accordo-imprese-sindacati-buona-notizia-per-litalia-di-oggi-e-di-domani_8b51177c-a380-4135-8566-b1eb27d08c21.html",
+        "published": "Thu, 17 Dec 2026 13:15:53",
         "image": null
       },
       {
         "id": 87,
-        "title": "Lo spread tra Btp e Bund chiude in rialzo a 013 punti",
-        "summary": "Il rendimento del decennale italiano sale al 4,13%",
+        "title": "Borsa: l'Europa positiva attende Bce e Wall Street, Milano +1,6%",
+        "summary": "A Piazza Affari riduce il calo Stellantis. Volano Stm e Technoprobe",
         "category": "finanza",
         "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-013-punti_9b794334-407f-4b59-a678-0d4345062d95.html",
-        "published": "Wed, 16 Dec 2026 18:09:59",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-leuropa-positiva-attende-bce-e-wall-street-milano-16_9496c2ad-4ef1-4d8e-b976-3e2c3c157974.html",
+        "published": "Thu, 17 Dec 2026 13:13:24",
         "image": null
       },
       {
         "id": 88,
-        "title": "Borsa: l'Europa chiude in calo tra banche centrali e timori per l'Ia",
-        "summary": "Parigi (-1,37%), Francoforte (-1,27%) e Londra (-1,02%)",
+        "title": "Stellantis: Fim-Cisl, 'Termoli rallenta dopo fermate Melfi e Mirafiori'",
+        "summary": "Il segretario Abruzzo-Molise, 'stabilimento in forte difficoltà'",
         "category": "finanza",
         "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/borsa-leuropa-chiude-in-calo-tra-banche-centrali-e-timori-per-lia_a02d79ef-2828-4028-9d00-12fcfce7851c.html",
-        "published": "Wed, 16 Dec 2026 17:54:14",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/stellantis-fim-cisl-termoli-rallenta-dopo-fermate-melfi-e-mirafiori_ea0dd703-ff73-4320-95f1-634b5596fdef.html",
+        "published": "Thu, 17 Dec 2026 13:02:17",
         "image": null
       },
       {
         "id": 89,
-        "title": "Manovra: cambia natura il prelievo sulle banche, il gettito per lo Stato sale",
-        "summary": "Equita, conto oltre i 5 miliardi. Disinnescati rilievi costituzionalità",
+        "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+        "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
         "category": "finanza",
-        "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/manovra-cambia-natura-il-prelievo-sulle-banche-il-gettito-per-lo-stato-sale_39478abe-4fd0-49f3-a4aa-eedc606415b6.html",
-        "published": "Wed, 16 Dec 2026 17:51:42",
+        "source": "CNBC Finance",
+        "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+        "published": "Thu, 17 Dec 2026 12:00:01",
         "image": null
       },
       {
         "id": 90,
+        "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+        "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+        "category": "finanza",
+        "source": "CNBC Finance",
+        "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+        "published": "Thu, 17 Dec 2026 05:07:40",
+        "image": null
+      },
+      {
+        "id": 91,
         "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
         "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
         "category": "finanza",
@@ -1181,7 +1256,7 @@
         "image": null
       },
       {
-        "id": 91,
+        "id": 92,
         "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
         "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
         "category": "finanza",
@@ -1191,7 +1266,7 @@
         "image": null
       },
       {
-        "id": 92,
+        "id": 93,
         "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
         "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
         "category": "finanza",
@@ -1199,153 +1274,213 @@
         "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
         "published": "Wed, 16 Dec 2026 22:44:02",
         "image": null
-      },
-      {
-        "id": 93,
-        "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-        "summary": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
-        "category": "finanza",
-        "source": "CNBC Finance",
-        "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-        "published": "Tue, 15 Dec 2026 19:25:23",
-        "image": null
       }
     ],
     "sport": [
       {
-        "id": 101,
-        "title": "Atalanta-Mjallby, Sarri vuole blindare gli ottavi con una vittoria: il pronostico",
-        "summary": "Sesta giornata del torneo con i nerazzurri impegnati di nuovo in casa e pronti a chiudere il discorso qualificazione con altri tre punti",
+        "id": 99,
+        "title": "I centrocampisti low cost da schierare al fanta nella 16ª giornata",
+        "summary": "I tre consigli per una mediana a basso costo in vista del sedicesimo turno di Serie A",
         "category": "sport",
         "source": "Gazzetta Calcio",
-        "url": "https://www.gazzetta.it/scommesse/pronostici/calcio/16-12-2026/pronostico-atalanta-mjallby-quote-6a-giornata-conference-league-83273.shtml",
-        "published": "Thu, 17 Dec 2026 00:22:14",
-        "image": "https://dimages2.gazzettaobjects.it/files/image_618_349/uploads/2026/12/16/6b22fd4b71e8d.jpeg"
+        "url": "https://www.gazzetta.it/calcio/fantanews/consigli-fantacalcio/centrocampisti-consigliati/17-12-2026/centrocampisti-fantacalcio-tre-low-cost-da-schierare-16-giornata-serie-a.shtml",
+        "published": "Thu, 17 Dec 2026 14:04:38",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/files/fp/uploads/2026/11/17/6afc0938064c6.r_d.667-520-0.jpeg"
       },
       {
-        "id": 102,
-        "title": "Napoli-Fiorentina, le pagelle: Lucca 4, il Maradona non ne può più. De Gea eroe di Coppa: 7,5",
-        "summary": "Tra i viola brillano anche Brescianini e Njie, delude Jimenez. Vieiry e McTominay da 4: rissa vergognosa",
+        "id": 100,
+        "title": "I difensori low cost da schierare al fanta nella 16ª giornata",
+        "summary": "I tre consigli per una difesa a basso costo in vista del sedicesimo turno di Serie A",
         "category": "sport",
         "source": "Gazzetta Calcio",
-        "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/17-12-2026/pagelle-napoli-fiorentina-i-voti-gazzetta.shtml",
-        "published": "Thu, 17 Dec 2026 00:17:24",
-        "image": "https://dimages2.gazzettaobjects.it/files/image_618_349/files/fp/uploads/2026/12/17/6b231a1a3da5d.r_d.991-770-0.jpeg"
+        "url": "https://www.gazzetta.it/calcio/fantanews/consigli-fantacalcio/difensori-consigliati/17-12-2026/difensori-fantacalcio-i-tre-low-cost-da-schierare-nella-16-giornata-di-serie-a.shtml",
+        "published": "Thu, 17 Dec 2026 14:04:10",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/files/fp/uploads/2026/10/19/6ad61746415f2.r_d.667-533-0.jpeg"
       },
       {
-        "id": 103,
-        "title": "Allegri si difende: \"Non abbiamo giocato una brutta gara. Lucca? In allenamento l'avevo visto bene\"",
-        "summary": "Il tecnico dopo la sconfitta contro la Fiorentina: \"Troppo turnover? McTominay fino a stamattina non sapevo se sarebbe stato a disposizione perché ha avuto un affaticamento al flessore\"",
+        "id": 105,
+        "title": "Conte: \"Io, sarto come mia madre: faccio l'abito migliore con quello che c'è. Alla Juve un titolo della Gazzetta...\"",
+        "summary": "L'ex allenatore azzurro al ritiro del Premio Saxifraga: \"Per me, uomo del Sud, aver vinto in una città del meridione è un grosso orgoglio. Ero appena arrivato a Torino, la Rosea scrisse 'Nel Principato sbaglia Conte', me lo portai dietro per mesi\"",
         "category": "sport",
         "source": "Gazzetta Calcio",
-        "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/17-12-2026/allegri-dopo-la-sfida-contro-la-fiorentina-non-abbiamo-giocato-una-brutta-gara.shtml",
-        "published": "Thu, 17 Dec 2026 00:12:18",
-        "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/files/fp/uploads/2026/12/17/6b2318940322f.r_d.1575-537-4891.jpeg"
-      },
-      {
-        "id": 104,
-        "title": "Vanoli: \"Umiltà? Ho sbagliato io a comunicare. La Fiorentina ha margini grandi, serve pazienza\"",
-        "summary": "Le parole del tecnico viola dopo il successo ai rigori contro il Napoli",
-        "category": "sport",
-        "source": "Gazzetta Calcio",
-        "url": "https://www.violanews.com/news-viola/radio-e-tv/vanoli-ora-facciamo-bene-con-le-piccole-umilta-ho-sbagliato-io-a-comunicare/?intcmp=gazzanet-violanews",
-        "published": "Thu, 17 Dec 2026 00:09:39",
-        "image": "https://dimages2.gazzettaobjects.it/files/image_618_349/files/fp/uploads/2026/12/17/6b2319bb000e6.r_d.1500-860-2060.jpeg"
+        "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/17-12-2026/conte-napoli-juve-madre-sarta.shtml",
+        "published": "Thu, 17 Dec 2026 13:03:48",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/uploads/2026/12/17/6b23c5241c8c1.jpeg"
       },
       {
         "id": 107,
-        "title": "VIDEO Rissa McTominay-Viery: pugni e due rossi in Napoli-Fiorentina",
-        "summary": "Rissa incredibile tra Scott McTominay e Viery nell’ottavo di finale di Coppa Italia tra Napoli e Fiorentina: il centrocampista scozzese e il difensore brasiliano al 94’ vengono a contatto dopo un cross, vanno faccia a faccia e poi si scontrano fisicamente con ",
+        "title": "Lettera ai campioncini dell'Under 17: il difficile viene ora, prendete esempio da Bellingham...",
+        "summary": "Oltre alla determinazione, conteranno le scelte e i consigli dei maestri e dei familiari. L'importante sarà continuare a divertirvi",
         "category": "sport",
         "source": "Gazzetta Calcio",
-        "url": "https://video.gazzetta.it/video-rissa-mctominay-viery-pugni-e-due-rossi-in-napoli-fiorentina/0ff471e6-9762-442a-94d8-67aacfaeexlk",
-        "published": "Wed, 16 Dec 2026 23:23:19",
-        "image": "https://dimages2.gazzettaobjects.it/files/image_896_504/uploads/2026/12/16/6b230ebea300e.jpeg"
+        "url": "https://www.gazzetta.it/Calcio/Nazionale/17-12-2026/italia-u17-l-opinione-di-vocalelli-sulla-gazzetta.shtml",
+        "published": "Thu, 17 Dec 2026 12:32:43",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_618_349/uploads/2026/12/16/6b2301638d973.jpeg"
       },
       {
-        "id": 109,
-        "title": "Caos a fine primo tempo: tolto al Var un rigore alla Viola, Manganiello poi si \"dimentica\" del corner",
-        "summary": "Nel finale del primo tempo di Napoli-Fiorentina l'arbitro valuta un contatto fra Lobotka e Gnonto al check, poi sbaglia nel restituire palla agli azzurri e ammonisce due viola",
+        "id": 108,
+        "title": "Mandas svela il retroscena: \"Gattuso mi ha convinto a tornare alla Lazio, con Sarri non era così\"",
+        "summary": "Il portiere racconta il ritorno in biancoceleste e il rapporto con i due tecnici",
         "category": "sport",
         "source": "Gazzetta Calcio",
-        "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-caos-manganiello-rigore-tolto-e-niente-angolo.shtml",
-        "published": "Wed, 16 Dec 2026 22:09:54",
-        "image": "https://dimages2.gazzettaobjects.it/files/image_640_384/uploads/2026/12/16/6b22fdef67348.jpeg"
+        "url": "https://www.cittaceleste.it/news/mandas-sono-tornato-alla-lazio-grazie-a-gattuso-su-sarri/",
+        "published": "Thu, 17 Dec 2026 11:36:30",
+        "image": "https://dimages2.gazzettaobjects.it/files/image_618_349/uploads/2026/11/03/6ae9a12846581.jpeg"
       }
     ],
     "juventus": [
       {
-        "id": 110,
-        "title": "Roma-Juventus, la probabile formazione giallorossa: Gasperini in emergenza sulle fasce, dubbio Dybala",
-        "summary": "La Roma arriva alla sfida contro la Juventus in un momento particolarmente delicato, la formazione giallorossa è reduce da due sconfitte consecutive in campionato, contro Bologna e Lazio, che hanno rallentato sensibilmente la corsa verso le pr ...",
+        "id": 109,
+        "title": "Rigo: \"L'essere Juventus è qualcosa che ti entra dentro\"",
+        "summary": "Protagonista al Mondiale Under 17 come gli altri bianconeri Corigliano e Del Fabro, anche Davide Rigo ha parlato della recente esperienza in Qatar, della sua carriera e del suo futuro alla Gazzetta dello Sport.",
         "category": "juventus",
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/l-avversario/roma-juventus-probabile-formazione-giallorossa-gasperini-emergenza-fasce-dubbio-dybala-804636",
-        "published": "Thu, 17 Dec 2026 01:00:12",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/7b/7b286dc5d74f974394860e2b184c9c5a-77367-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/altre-notizie/rigo-l-juventus-entra-dentro-804729",
+        "published": "Thu, 17 Dec 2026 14:10:23",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/be/be8bac58619b89676660570eb296508a-71110-oooz0000.jpeg"
+      },
+      {
+        "id": 111,
+        "title": "Kovacic ha voglia d'Italia e può essere un'occasione",
+        "summary": "Un ritorno in Serie A potrebbe profilarsi all'orizzonte per Mateo Kovacic. Il centrocampista croato è in scadenza di contratto con il Manchester City e, al momento, non sembrano esserci particolari margini per un prolungamento.",
+        "category": "juventus",
+        "source": "TuttoJuve",
+        "url": "https://www.tuttojuve.com/calciomercato/kovacic-voglia-italia-occasione-804727",
+        "published": "Thu, 17 Dec 2026 13:50:27",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/a9/a910a376d7ca1cf432f5e7692341af09-98530-oooz0000.jpeg"
       },
       {
         "id": 112,
-        "title": "Juventus, a centrocampo servono rinforzi ma il fair play finanziario limita tutto: il piano di gennaio",
-        "summary": "La Juventus ha un problema a centrocampo e lo sanno tutti, la mediana di Spalletti è spesso lenta, prevedibile, senza quel cambio di passo che serve per spezzare le partite, gli infortuni di Thuram e Locatelli hanno assottigliato le rotazioni ...",
+        "title": "Juventus, prende forma il nuovo scouting, possibili altri arrivi dal Sassuolo",
+        "summary": "La Juventus si prepara a rinnovare profondamente il proprio settore scouting.",
         "category": "juventus",
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/calciomercato/juventus-centrocampo-servono-rinforzi-fair-play-finanziario-limita-tutto-piano-gennaio-804611",
-        "published": "Thu, 17 Dec 2026 00:30:41",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/d3/d3b0d20b16fe0f9cdb589a4afdfd7770-14352-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/altre-notizie/juventus-prende-forma-scouting-possibili-arrivi-sassuolo-804717",
+        "published": "Thu, 17 Dec 2026 13:40:17",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/da/da06cb77a3b50e88ec929bb7103791ad-55431-oooz0000.jpeg"
       },
       {
         "id": 114,
-        "title": "C'era una volta la legge Boniperti: chi normalizza la sconfitta non è da Juve",
-        "summary": "La parola sconfitta ormai ha pieno diritto di cittadinanza nel mondo Juve. Le statistiche sono chiare: i bianconeri sono caduti 5 volte nei primi 15 turni di campionato, qualcosa di aberrante per chi un tempo dominava il calcio italiano.",
+        "title": "Allenamento in mattinata per la Juventus. Domani non ci sarà la conferenza di Spalletti: il motivo",
+        "summary": "La Juventus ha ripreso la preparazione a pochi giorni dalla sfida contro la Roma.",
         "category": "juventus",
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/podcast-tj/legge-boniperti-normalizza-sconfitta-juve-804593",
-        "published": "Thu, 17 Dec 2026 00:11:00",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/da/da065ed4c0dc88a4c0ef862eb849f9ca-55158-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/in-diretta-dalla-continassa/allenamento-mattinata-juventus-domani-conferenza-spalletti-motivo-804724",
+        "published": "Thu, 17 Dec 2026 13:29:30",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/80/801ca762b1ffd6c9d2cecca548d405d2-20673-oooz0000.jpeg"
       },
       {
-        "id": 115,
-        "title": "La Juve svolta a sinistra, Mendes la chiave di mercato",
-        "summary": "La Juve deve risalire in classifica, ma guarda anche il mercato, con l'apertura fissata per il 28 dicembre. Il primo obiettivo dei bianconeri è l'acquisto del terzino sinistro, necessità aumentata con l'infortunio di Cabal.",
+        "id": 116,
+        "title": "Corigliano: \"Alla Juve insegnano il peso della maglia\"",
+        "summary": "Fresco campione del mondo con l'Italia Under 17, Thomas Corigliano si è raccontato alla Gazzetta dello Sport, dalla già lunga trafila alla Juventus a quelli che sono i suoi progetti e gli obiettivi che vuole inseguire in futuro.",
         "category": "juventus",
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/approfondimenti/juve-svolta-sinistra-mendes-chiave-mercato-804580",
-        "published": "Thu, 17 Dec 2026 00:10:00",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/fe/fe876cd6924442cf5c5fea2c4b0085ae-28890-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/altre-notizie/corigliano-alla-juve-insegnano-peso-maglia-804722",
+        "published": "Thu, 17 Dec 2026 13:10:47",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/5c/5cb1cd36f1b2c104b1d7673b297d4de2-82698-1127o563o2566o2002z1872.jpeg"
       },
       {
         "id": 117,
-        "title": "Domanda secca: c’è qualcuno che capisce quando Spalletti parla?",
-        "summary": "Luciano Spalletti è in giro da una vita. Il 67enne toscanaccio ha iniziato ad allenare nell’anno in cui l’Italia perdeva la finale del Mondiale contro il Brasile (1994).",
+        "title": "Spalletti precario, Conte strizza l'occhio, la Juve resiste...per ora",
+        "summary": "La Juve vive l'ennesima stagione tormentata. Sabato sfida in casa della Roma, quarta a +9 dai bianconeri.",
         "category": "juventus",
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/firme-bianconere/domanda-secca-c-e-capisce-spalletti-parla-804610",
-        "published": "Thu, 17 Dec 2026 00:01:23",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/68/686ec7a41f1f35cae9f55210425830b5-83946-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/primo-piano/spalletti-precario-conte-strizza-occhio-juve-resiste-per-804694",
+        "published": "Thu, 17 Dec 2026 13:00:00",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/64/643e94d00281e3679a40587051fe9902-32776-oooz0000.jpeg"
       },
       {
         "id": 118,
-        "title": "Juventus, non è il momento di parlare ma di agire: a Roma l'ulteriore prova della verità",
-        "summary": "Basta parole, dopo la sconfitta in casa contro il Monza, la Juventus non ha più bisogno di dichiarazioni, promesse o messaggi sui social, ha bisogno di una prestazione vera, di carattere, di una vittoria che dica finalmente chi è questa ...",
+        "title": "Udogie resta un obiettivo, ma la Juve ha due dubbi",
+        "summary": "Destiny Udogie resta uno dei candidati più graditi a Luciano Spalletti per rinforzare la corsia mancina della Juventus.",
         "category": "juventus",
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/approfondimenti/juventus-parlare-agire-roma-prova-verita-804608",
-        "published": "Thu, 17 Dec 2026 00:00:45",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/d2/d26edcf7c2d2871514adec59a93abcda-05567-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/calciomercato/udogie-resta-obiettivo-juve-dubbi-804718",
+        "published": "Thu, 17 Dec 2026 12:50:26",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/f1/f11ec796b0b87bd31f3dbae73cb3adfd-67596-oooz0000.jpeg"
       },
       {
         "id": 119,
-        "title": "Napoli, Adani e il criptico messaggio dopo l'eliminazione: frecciata ad Allegri?",
-        "summary": "Lele Adani interviene sui social nella serata dell'eliminazione del Napoli dalla Coppa Italia.",
+        "title": "Locatelli al BSMT: «Torno per fine febbraio/inizio marzo. La Juve è il sogno della mia vita, vederla da fuori è tremendo» – DIRETTA",
+        "summary": "Manuel Locatelli, capitano della Juventus, ha rilasciato un’intervista al The BSMT di Gianluca Gazzoli. Le sue dichiarazioni Il capitano della Juventus, Manuel Locatelli, è passato dal The BSMT di Gianluca Gazzoli. QUI: ULTIMISSIME JUVE LIVE, TUTTE LE NOTIZIE ",
         "category": "juventus",
-        "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/altre-notizie/napoli-adani-criptico-messaggio-eliminazione-frecciata-allegri-804684",
-        "published": "Wed, 16 Dec 2026 23:54:42",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/d9/d9dbed944ac01ca1e3d911593a820b49-31502-oooz0000.jpeg"
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/locatelli-bsmt-gazzoli-juve-parole-intervista/",
+        "published": "Thu, 17 Dec 2026 12:44:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/09/locatelli.jpg"
       },
       {
-        "id": 120,
+        "id": 121,
+        "title": "Woltemade si racconta: «All’inizio è stato difficile alla Juve, ma adesso sono felice e sto migliorando. Se resto qui in futuro? Ecco cosa penso»",
+        "summary": "Nick Woltemade si è raccontato riguardo il periodo di ambientamento con la Juve: dal confronto con la Germania al suo futuro. Le sue parole In una lunga intervista concessa a GQ Italia, Nick Woltemade ha raccontato la propria quotidianità fuori dal campo alla ",
+        "category": "juventus",
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/woltemade-parole-juve-felice-futuro-news/",
+        "published": "Thu, 17 Dec 2026 11:20:40",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/woltemade-juventus-monza.jpg"
+      },
+      {
+        "id": 122,
+        "title": "Calciomercato Juve LIVE: occasione Oosterwolde, Kovacic apre a un ritorno in Serie A",
+        "summary": "Segui con noi tutte le trattative di calciomercato Juve in tempo reale: indiscrezioni, incontri e affari conclusi Il calciomercato Juve non si ferma mai. La dirigenza bianconera è già al lavoro da settimane per individuare i profili giusti nel mercato invernal",
+        "category": "juventus",
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/ultimissime-calciomercato-juve/",
+        "published": "Thu, 17 Dec 2026 11:00:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/yildiz-juve-monza.png"
+      },
+      {
+        "id": 123,
+        "title": "La Juve non può più sbagliare: Spalletti si affida di nuovo a Kolo Muani, contro la Roma gli ha avanzato una richiesta",
+        "summary": "Scontate le due giornate di squalifica rimediate a Como, Kolo Muani torna titolare contro la Roma: farà coppia con Woltemade La Juventus non ha più margini di errore e nella notte dell’Olimpico contro la Roma si gioca una fetta pesantissima della rincorsa alla",
+        "category": "juventus",
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/roma-juve-serie-a-campionato-kolo-muani-ultime-notizie/",
+        "published": "Thu, 17 Dec 2026 10:30:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/Kolo-Muani-esultanza-Juve-Sassuolo.jpg"
+      },
+      {
+        "id": 124,
+        "title": "Ultimissime Juve LIVE: nessun ritiro punitivo verso la Roma, le novità su Yildiz",
+        "summary": "Ultimissime Juve LIVE, tutte le notizie del giorno in tempo reale. Le ultime ore della giornata in casa bianconera Ultimissime Juve live: rimanete aggiornati con tutte le notizie più rilevanti che riguardano la Juventus. Le informazioni vengono costantemente a",
+        "category": "juventus",
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/ultimissime-juve-live-notizie-tempo-reale/",
+        "published": "Thu, 17 Dec 2026 10:00:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/Spalletti.jpg"
+      },
+      {
+        "id": 125,
+        "title": "Yildiz pronto a riprendersi la Juve: titolare o ancora dalla panchina contro la Roma? Cosa filtra verso il big match di sabato",
+        "summary": "Dopo 113 giorni di assenza Yildiz è tornato in campo nel finale con il Monza: con la Roma va verso la panchina, ma con più minutaggio a gara in corso Il ritorno di Kenan Yildiz dopo 113 giorni di assenza ha riacceso l’entusiasmo dell’Allianz Stadium, trasforma",
+        "category": "juventus",
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/yildiz-roma-juve-ultime-notizie-campionato-serie-a-panchina-titolare/",
+        "published": "Thu, 17 Dec 2026 09:30:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/yildiz-juve-monza.png"
+      },
+      {
+        "id": 126,
+        "title": "Conte lancia nuovi segnali alla “sua” Juve: cosa si nasconde dietro le ultime dichiarazioni del tecnico",
+        "summary": "Premiato ieri dall’Ussi, Conte riapre il cassetto dei ricordi tra il legame con la città e il sentimento mai sopito per la Juve: cosa c’è dietro alle sue parole Ci sono immagini capaci di racchiudere una vita intera e Antonio Conte ne ha rivista una che risale",
+        "category": "juventus",
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/conte-nuovi-segnali-juve-panchina-futuro-allenatore-analisi/",
+        "published": "Thu, 17 Dec 2026 08:30:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/02/conte.jpg"
+      },
+      {
+        "id": 127,
+        "title": "Spalletti ha deciso: niente ritiro punitivo per la Juve in vista della Roma, solo la cena di Natale. Il programma verso la sfida dell’Olimpico",
+        "summary": "Spalletti non replica il programma svolto prima del Napoli: niente notte in più al J Hotel, gruppo atteso dalla cena natalizia prima della trasferta dell’Olimpico Niente ritiro anticipato e nessuno scossone al calendario per la Juventus in vista della sfida de",
+        "category": "juventus",
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/spalletti-decisione-ritiro-roma-juve-programma-ultime-notizie/",
+        "published": "Thu, 17 Dec 2026 07:30:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/11/spalletti-koopmeiners.jpg"
+      },
+      {
+        "id": 128,
         "title": "Pagelle PSG Juventus Women: bianconere leggere di testa e di fisico, Rosucci di esperienza, Rusek nel panico VOTI",
         "summary": "I voti e i giudizi alle protagoniste del match valido per la sesta giornata di Champions League: pagelle PSG Juventus Women I voti e i giudizi alle protagoniste del match valido per la sesta giornata di Women’s Champions League: pagelle PSG Juventus Women. LA ",
         "category": "juventus",
@@ -1353,273 +1488,213 @@
         "url": "https://www.juventusnews24.com/pagelle-psg-juventus-women-voti-champions-league-2026-27/",
         "published": "Wed, 16 Dec 2026 22:14:00",
         "image": "https://www.juventusnews24.com/wp-content/uploads/2026/09/rusek-juventus-women-1.jpg"
-      },
-      {
-        "id": 121,
-        "title": "PSG Juventus Women 1-0: decide Kanjinga. Bianconere ottave in Champions e playoff ancora a Parigi",
-        "summary": "PSG Juventus Women: sintesi, moviola, risultato, tabellino e cronaca live del match valido per la sesta giornata del League Stage di Champions Nonostante una rivoluzione quasi totale, la Juventus Women ritrova gli stessi risultati di un anno fa: la conquista d",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/psg-juventus-women-live-cronaca-tabellino-champions-league-2026-27/",
-        "published": "Wed, 16 Dec 2026 21:38:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/09/chiba-juventus-women.jpg"
-      },
-      {
-        "id": 123,
-        "title": "Qual è il piano della Juventus per Kenan Yildiz in vista della Roma: c’è un’idea che serpeggia alla Continassa",
-        "summary": "La Juventus ha in mente questo piano per Kenan Yildiz in vista della sfida di sabato all’Olimpico contro la Roma Una delle poche note liete della serata amara vissuta dalla Juventus nella sconfitta casalinga per 1-2 contro il Monza porta la firma di Kenan Yild",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/yildiz-roma-juve-titolare-panchina-condizioni-piano-spalletti/",
-        "published": "Wed, 16 Dec 2026 20:15:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/Yildiz-3.jpg"
-      },
-      {
-        "id": 124,
-        "title": "Ultimissime Juve LIVE: retroscena dallo spogliatorio bianconero, Kovacic apre alla Serie A",
-        "summary": "Ultimissime Juve LIVE, tutte le notizie del giorno in tempo reale. Le ultime ore della giornata in casa bianconera Ultimissime Juve live: rimanete aggiornati con tutte le notizie più rilevanti che riguardano la Juventus. Le informazioni vengono costantemente a",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/ultimissime-juve-live-notizie-tempo-reale/",
-        "published": "Wed, 16 Dec 2026 20:00:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/Spalletti.jpg"
-      },
-      {
-        "id": 125,
-        "title": "Kovacic apre al ritorno in Serie A: per la Juve può diventare un’occasione a zero. Attenzione a questo possibile ostacolo",
-        "summary": "Kovacic apre al ritorno in Serie A e la Juve ci pensa. Ma attenzione al possibile inserimento di club arabi. Il punto Il futuro di Kovacic appare sempre più lontano dalla Premier League e destinato a intrecciarsi nuovamente con il campionato italiano. Il centr",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/kovacic-serie-a-juve-mercato-ultime/",
-        "published": "Wed, 16 Dec 2026 19:27:55",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/10/Kovacic.jpg"
-      },
-      {
-        "id": 126,
-        "title": "Colombo arbitro Roma Juve, quei precedenti non sorridono ai bianconeri: due episodi fanno ancora discutere",
-        "summary": "Colombo arbitro Roma Juve, ci sono due episodi che ancora oggi fanno molto discutere. Ecco cosa è successo La designazione ufficiale per il big match dell’Olimpico ha sciolto ogni riserva: sarà Andrea Colombo arbitro di Roma Juve, una scelta che accende immedi",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/colombo-arbitro-roma-juve-precedenti/",
-        "published": "Wed, 16 Dec 2026 19:25:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2022/08/colombo-e1695538133990.jpg"
-      },
-      {
-        "id": 127,
-        "title": "Atalanta Juve Primavera 1-1: Durmisi illude i bianconeri, Bono pareggia al 92′. Dopo la Roma altro stop per Padoin",
-        "summary": "Beffa nel recupero per la Juve Primavera in Primavera 1: Durmisi illude i bianconeri sul campo dell’Atalanta, poi Bono firma l’1-1 al 92′ Un pareggio che lascia l’amaro in bocca quello della Juve Primavera sul campo dell’Atalanta nella 15ª giornata del campion",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/atalanta-juve-primavera-durmisi-illude-bianconeri-bono-pareggia-92-stop-padoin/",
-        "published": "Wed, 16 Dec 2026 18:40:09",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/10/padoin-juve.png"
-      },
-      {
-        "id": 128,
-        "title": "Quali sono i colpi più importanti di Cangini, nuovo Head of Scouting. Chi porterebbe alla Juventus",
-        "summary": "Cangini, nuovo Head of Scouting della Juve, ha chiuso diversi colpi importanti. E Bakola e Muharemovic potrebbero tornare di moda per i bianconeri L’approdo di Cangini alla Juventus segna una svolta strategica per il mercato bianconero, puntando su competenza,",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/cangini-colpi-importanti-bakola-muharemovic-juve-mercato/",
-        "published": "Wed, 16 Dec 2026 18:38:39",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/06/davide-cangini.jpeg"
-      },
-      {
-        "id": 129,
-        "title": "Continassa Juve: bianconeri KO in casa contro il Monza, ora testa alla Roma. Unica nota lieta il rientro di Yildiz",
-        "summary": "Le ultime notizie di formazione Juve in vista del prossimo impegno, infortunati e tempi di recupero, diffidati e news dalla Continassa Continassa Juve – Tutti gli aggiornamenti in casa Juve su infortunati e tempi di recupero, probabili formazioni in vista dei ",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/continassa-juve-infortunati-diffidati/",
-        "published": "Wed, 16 Dec 2026 18:00:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2025/10/spalletti-.png"
       }
     ],
     "fantacalcio": [
       {
-        "id": 130,
-        "title": "Allegri: \"Vi spiego McTominay fuori, aveva un affaticamento! Hojlund, Lucca e c'è una cosa che Alisson deve capire\"",
-        "summary": "PHOTO-2026-12-16-23-53-54",
+        "id": 129,
+        "title": "Di Francesco: \"Problemino per Gaspar, ecco come sta! Berisha, Gandelman, Gorter e il mercato...\"",
+        "summary": "Udinese Calcio v US Lecce - Serie A 2026/27",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/allegri-vi-spiego-mctominay-fuori-aveva-affaticamento-hojlund-lucca-alisson-deve-capire/",
-        "published": "Thu, 17 Dec 2026 00:05:35",
-        "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-16-23-53-54-33a03821f106.jpg"
+        "url": "https://www.sosfanta.com/news/di-francesco-lecce-inter-pre-gaspar-gandelman/",
+        "published": "Thu, 17 Dec 2026 14:00:59",
+        "image": "https://static.sosfanta.com/2026/11/GettyImages-2300789261-33b260390402-e1795946337968.jpeg"
+      },
+      {
+        "id": 130,
+        "title": "La preview della sedicesima giornata al fantacalcio: partita per partita, chi mettere e chi no",
+        "summary": "Berardi",
+        "category": "fantacalcio",
+        "source": "SOS Fanta",
+        "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/preview-16a-giornata-seriea-campionato-fantacalcio-tutti-consigli-chi-schierare/",
+        "published": "Thu, 17 Dec 2026 13:45:09",
+        "image": "https://static.sosfanta.com/2026/12/Berardi-c5ee0c880d5e-e1797455231666.jpg"
       },
       {
         "id": 131,
-        "title": "Vanoli: \"Atta da gestire così, mai avuto nessun dubbio su De Gea! E voglio elogiare questi due giocatori\"",
-        "summary": "Vanoli",
+        "title": "Potete schierarli! 3 scommesse e 3 certezze al fantacalcio per la 16a giornata di Serie A, non solo Cambiaghi",
+        "summary": "GettyImages-2304032700",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/vanoli-atta-da-gestire-cosi-mai-avuto-nessun-dubbio-su-de-gea-e-voglio-elogiare-questi-due-giocatori/",
-        "published": "Thu, 17 Dec 2026 00:00:50",
-        "image": "https://static.sosfanta.com/2026/12/Vanoli-9ae1789a89a3-e1797461790787.jpeg"
-      },
-      {
-        "id": 132,
-        "title": "Inter, Chivu: \"Mercato? Manderò un Whatsapp a qualcuno...\"",
-        "summary": "FC Internazionale v Como 1907 - Serie A 2026/27",
-        "category": "fantacalcio",
-        "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/video/inter-chivu-mercato-mandero-un-whatsapp-a-qualcuno/",
-        "published": "Wed, 16 Dec 2026 23:52:29",
-        "image": "https://static.sosfanta.com/2026/11/GettyImages-2304144759-ae6131249162-e1794158743673.jpg"
-      },
-      {
-        "id": 133,
-        "title": "Conte non dimentica la Juve: la dichiarazione d'amore e quel dolce ricordo...",
-        "summary": "Cagliari Calcio v SSC Napoli - Serie A",
-        "category": "fantacalcio",
-        "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/video/conte-non-dimentica-la-juve-la-dichiarazione-damore-e-quel-dolce-ricordo/",
-        "published": "Wed, 16 Dec 2026 23:51:27",
-        "image": "https://static.sosfanta.com/202603/9ac117469d4a59266052ceaf0230e8e6-scaled-e1774039036266.jpeg"
+        "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/potete-schierarli-3-scommesse-3-certezze-fantacalcio-16a-giornata-seriea-cambiaghi/",
+        "published": "Thu, 17 Dec 2026 13:15:35",
+        "image": "https://static.sosfanta.com/2026/12/GettyImages-2304032700-f1e2f3ffc6dc-e1797455591527.jpg"
       },
       {
         "id": 134,
-        "title": "\"Dove può arrivare il Como quest'anno?\": Nico Paz ha le idee chiare e risponde così",
-        "summary": "Como 1907 v Juventus - Serie A 2026/27",
+        "title": "NEWS - Orsolini, Zaccagni, Anguissa, Bastoni, Thuram, Calha, Zielinski, Carlos, Diouf, Berna e i veri tempi per Kean",
+        "summary": "PHOTO-2026-12-17-09-01-28",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/video/dove-puo-arrivare-il-como-questanno-nico-paz-ha-le-idee-chiare-e-risponde-cosi/",
-        "published": "Wed, 16 Dec 2026 23:50:20",
-        "image": "https://static.sosfanta.com/2026/11/Nico-Pazz-75cf6d31e925-e1795988425386.jpg"
+        "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/news-orsolini-zaccagni-anguissa-bastoni-thuram-calha-zielinski-carlos-diouf-berna-veri-tempi-kean/",
+        "published": "Thu, 17 Dec 2026 12:15:11",
+        "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-17-09-01-28-f4788102acab.jpg"
       },
       {
         "id": 135,
-        "title": "Rissa clamorosa McTominay-Viery: pugni e due rossi in Napoli-Fiorentina",
-        "summary": "SSC Napoli v ACF Fiorentina - Coppa Italia",
+        "title": "Inter, cosa trapela su Diouf tra Lecce e Supercoppa! Thuram e Bastoni saranno gestiti così da Chivu",
+        "summary": "Diouf",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/video/rissa-clamorosa-mctominay-viery-pugni-e-due-rossi-in-napoli-fiorentina/",
-        "published": "Wed, 16 Dec 2026 23:45:52",
-        "image": "https://static.sosfanta.com/2026/12/GettyImages-2310240392-8fc32f3ebb06.jpg"
+        "url": "https://www.sosfanta.com/squadra/inter/inter-gestione-diouf-thuram-bastoni-lecce-supercoppa/",
+        "published": "Thu, 17 Dec 2026 12:00:06",
+        "image": "https://static.sosfanta.com/2026/09/Diouf-40107ff85e65-e1788529867347.jpg"
+      },
+      {
+        "id": 136,
+        "title": "Napoli, torna l'aria pesante anche in spogliatoio: le ultime da Fabrizio Romano sul futuro di Allegri dopo il KO di ieri",
+        "summary": "PHOTO-2026-12-17-08-01-03",
+        "category": "fantacalcio",
+        "source": "SOS Fanta",
+        "url": "https://www.sosfanta.com/squadra/napoli/napoli-torna-aria-pesante-ultime-futuro-allegri-fabrizio-romano/",
+        "published": "Thu, 17 Dec 2026 11:45:48",
+        "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-17-08-01-03-6e75c2179f23.jpg"
       },
       {
         "id": 137,
-        "title": "De Gea: “Vogliamo vincere la Coppa Italia! Ecco qual è stata la parata più bella. E sulle critiche…”",
-        "summary": "GettyImages-2306561228",
+        "title": "McTominay dopo la rissa furiosa con Viery: \"Chiedo scusa a lui e ai miei compagni: andare testa testa così...\"",
+        "summary": "SSC Napoli v ACF Fiorentina - Coppa Italia",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/squadra/fiorentina/degea-vogliamo-vincere-coppa-italia-ecco-quale-stata-parata-piu-bella-sulle-critiche-fantacalcio/",
-        "published": "Wed, 16 Dec 2026 23:30:08",
-        "image": "https://static.sosfanta.com/2026/12/GettyImages-2306561228-b850bb8d1a29-e1797461903587.jpg"
+        "url": "https://www.sosfanta.com/news/mctominay-dopo-rissa-furiosa-viery-scuse/",
+        "published": "Thu, 17 Dec 2026 11:00:23",
+        "image": "https://static.sosfanta.com/2026/12/GettyImages-2310240392-8fc32f3ebb06.jpg"
       },
       {
         "id": 138,
-        "title": "Stones e le voci dall'Inghilterra su un addio già a gennaio all'Inter: cosa risulta a Matteo Moretto",
-        "summary": "PHOTO-2026-12-15-20-42-51",
+        "title": "Tabella indisponibili Serie A, tutti gli infortunati e i tempi di recupero per il fantacalcio: da Kean a Saelemaekers",
+        "summary": "Saelemaekers",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/squadra/inter/stones-inter-mercato-gennaio-via/",
-        "published": "Wed, 16 Dec 2026 23:15:14",
-        "image": "https://static.sosfanta.com/2026/12/PHOTO-2026-12-15-20-42-51-f4aa68e6a0b1-e1797363788659.jpg"
+        "url": "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
+        "published": "Thu, 17 Dec 2026 10:30:42",
+        "image": "https://static.sosfanta.com/2026/10/Saelemaekers-9e310359410c-e1791273979118.jpg"
       },
       {
-        "id": 140,
-        "title": "FLASH | Napoli-Fiorentina, non solo Giovane: si fermano Anguissa e Fagioli!",
-        "summary": "Infortunio Anguissa – Non si placano i problemi fisici nella sfida fra Napoli e Fiorentina degli ottavi di Coppa Italia: nel primo tempo c’era stato l’infortunio accusato da Giovane, mentre nella ripresa si sono fermati anche Anguissa e Fagioli. Per quanto rig",
+        "id": 139,
+        "title": "Infortunio Miranda, sì o no nella 16^ giornata? Novità in allenamento",
+        "summary": "Infortunio Miranda – Le condizioni di Juan Miranda andranno monitorate con grande attenzione in vista della 16^ giornata di Serie A. Il laterale spagnolo, infatti, non ha ancora smaltito il lieve infortunio accusato negli scorsi giorni. Già assente in Coppa It",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/infortunio-anguissa-stop-fagioli-napoli-fiorentina-coppa-italia/",
-        "published": "Wed, 16 Dec 2026 22:03:35",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/08/anguissa-napoli-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/infortunio-miranda-16-giornata-novita-allenamento-tempi-recupero/",
+        "published": "Thu, 17 Dec 2026 13:20:29",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/miranda-bologna-2026-2027.jpg"
+      },
+      {
+        "id": 141,
+        "title": "CONFERENZE STAMPA 16^ GIORNATA | DI FRANCESCO: “Gaspar in dubbio, out Gandelman e Berisha. Sul mercato, la salvezza e i cambi…”",
+        "summary": "Conferenza stampa 16^ giornata – In questo articolo riporteremo live le dichiarazioni degli allenatori, le quali chiariranno ogni tipo di dubbio, perplessità e possibili ballottaggi dell’ultimo minuto. Massima attenzione soprattutto prima di schierare la vostr",
+        "category": "fantacalcio",
+        "source": "FantaMaster",
+        "url": "https://www.fantamaster.it/conferenza-stampa-16-giornata-seriea-2026-2027-parole-tutti-allenatori/",
+        "published": "Thu, 17 Dec 2026 12:20:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/08/conferenze-stampa-allenatori-serie-a-2026-2027.jpg"
+      },
+      {
+        "id": 143,
+        "title": "Roma, deciso il futuro di Hermoso: svolta a sorpresa e occhio al fantacalcio!",
+        "summary": "Rinnovo Hermoso – La Roma è sempre più vicina a blindare Mario Hermoso con un nuovo contratto fino al 2029. Dopo settimane di riflessione sul proprio futuro, l’ex difensore dell’Atlético Madrid ha sciolto le riserve e ha deciso di proseguire in giallorosso: co",
+        "category": "fantacalcio",
+        "source": "FantaMaster",
+        "url": "https://www.fantamaster.it/rinnovo-hermoso-roma-svolta-sorpresa-occhio-fantacalcio/",
+        "published": "Thu, 17 Dec 2026 11:44:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/hermoso-roma-2026-2027.jpg"
       },
       {
         "id": 144,
-        "title": "Milan, Jashari via a gennaio? C’è la decisione definitiva",
-        "summary": "Cessione Jashari – Ottimo inizio di stagione per il Milan, che ha iniziato il nuovo corso targato Amorim con tante prestazioni convincenti e diversi risultati positivi (e il terzo posto attuale nella classifica di Serie A). In attesa dell’ultima sfida del 2026",
+        "title": "Probabili formazioni Fiorentina-Bologna: a rischio Njie e Bernardeschi, Atta dal 1′",
+        "summary": "Probabili formazioni Fiorentina Bologna – Dopo la vittoria in Coppa Italia contro il Napoli, la Fiorentina di Vanoli ripartirà da un’altra delicatissima sfida: quella contro il Bologna, valida per la 16^ giornata di Serie A. Proprio in vista del lunch match do",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/cessione-jashari-milan-gennaio-calciomercato-decisione-seriea/",
-        "published": "Wed, 16 Dec 2026 20:29:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/09/jashari-milan-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/probabili-formazioni-fiorentina-bologna-16-giornata-seriea-2026-2027/",
+        "published": "Thu, 17 Dec 2026 11:29:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/10/fiorentina-2026-2027-1-2.jpg"
       },
       {
         "id": 145,
-        "title": "Lazio, retroscena Noslin in estate e che stoccata a Sarri!",
-        "summary": "Noslin Lazio – La prima parte di questa Serie A sta regalando una capolista totalmente a sorpresa: si tratta della super Lazio di queste prime 15 giornate di campionato. Uno dei grandi protagonisti dell’incredibile cavalcata dei biancocelesti fin qui è Noslin:",
+        "title": "Milan, sfuma Endrick: spunta il piano B, proposto un nome da 6 gol in 13 presenze",
+        "summary": "Balogun Milan – Le difficoltà incontrate nella pista che porta a Endrick stanno spingendo la dirigenza del Milan a guardarsi attorno con largo anticipo. Come riferito da Matteo Moretto sul canale YouTube di Fabrizio Romano, il club rossonero sta già lavorando ",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/noslin-lazio-retroscena-calciomercato-estate-gattuso-sarri-intervista-seriea/",
-        "published": "Wed, 16 Dec 2026 19:58:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/noslin-lazio-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/balogun-milan-sfuma-endrick-piano-b-calciomercato/",
+        "published": "Thu, 17 Dec 2026 11:13:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/12/endrick-real-madrid-2026-2027.jpg"
       },
       {
         "id": 146,
-        "title": "Genoa, Ostigard torna prima? Le ultimissime novità",
-        "summary": "Infortunio Ostigard – Messo alle spalle il pesante ko di Bergamo con l’Atalanta, in casa Genoa si pensa ora all’ultimo impegno del 2026: quello di domenica 20 dicembre alle 18:00 a Marassi contro l’Udinese. In vista di questa sfida arrivano importanti novità s",
+        "title": "Probabili formazioni Roma-Juventus: Dybala più di Mora, riecco Kolo Muani",
+        "summary": "Probabili formazioni Roma Juventus – Una delle partite più interessanti della 16^ giornata di Serie A, sarà certamente il big match Roma-Juventus. Scopriamo le possibili scelte di formazione di Gasperini e Spalletti per una partita che peserà molto per le zone",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/infortunio-ostigard-genoa-rientro-novita-news-seriea/",
-        "published": "Wed, 16 Dec 2026 19:27:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/12/ostigaard-genoa-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/probabili-formazioni-roma-juventus-16-giornata-seriea-2026-2027/",
+        "published": "Thu, 17 Dec 2026 10:56:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/10/roma-2026-2027-1.jpg"
       },
       {
         "id": 147,
-        "title": "Formazioni UFFICIALI Napoli-Fiorentina Coppa Italia: fuori McTominay! Le scelte su Anguissa, Lucca, Gnonto, Njie e Beto",
-        "summary": "Formazioni UFFICIALI Napoli Fiorentina – Tutto pronto al Maradona per il calcio d’inizio di Napoli-Fiorentina, match valido per gli ottavi della Coppa Italia 2026/2027: ecco le rispettive formazioni ufficiali. Il tecnico degli azzurri Allegri concede una chanc",
+        "title": "Calciomercato gennaio, 4 attaccanti cambiano maglia e slot: occasioni al fantacalcio!",
+        "summary": "Il calciomercato di gennaio si prepara a entrare nel vivo quindi attenzione alle vostre strategie e alle vostre valutazioni anche in vista dell’asta di riparazione. Occhio alle possibili novità, soprattutto sul fronte attaccanti. Focus puntato su Scamacca, chi",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/formazioni-ufficiali-napoli-fiorentina-coppa-italia-indizi-16-giornata-seriea/",
-        "published": "Wed, 16 Dec 2026 18:58:13",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/10/fiorentina-2026-2027-2.jpg"
+        "url": "https://www.fantamaster.it/calciomercato-gennaio-consigli-fantacalcio-4-attaccanti-cambiano-maglia-slot-scamacca-camarda-lucca/",
+        "published": "Thu, 17 Dec 2026 10:29:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/12/scamacca-atalanta-2026-2027.jpg"
       },
       {
         "id": 148,
-        "title": "Torino, infortunio Perri: le sensazioni sul rientro nella 16^ giornata",
-        "summary": "Infortunio Perri – Archiviato il buon pari in casa dell’Inter (con vittoria sfiorata) in casa Torino si guarda ora al prossimo appuntamento, l’ultimo del 2026: la sfida casalinga contro il Cagliari di domenica 20 dicembre. In vista del confronto coi sardi, mis",
+        "title": "Mercato Juventus, 4 cessioni a gennaio: via anche Zhegrova!",
+        "summary": "Tiene banco il calciomercato della Juventus in vista dell’imminente sessione di gennaio. Stando a quanto trapelato dalle ultime indiscrezioni, il club bianconero potrebbe lavorare in maniera prioritaria sulle cessione, aprendo anche all’addio di Zhegrova. Con ",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/infortunio-perri-torino-sensazioni-rientro-16-giornata-seriea/",
-        "published": "Wed, 16 Dec 2026 18:26:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/perri-torino-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/mercato-juventus-4-cessioni-a-gennaio-via-anche-zhegrova/",
+        "published": "Thu, 17 Dec 2026 10:21:45",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/zhegrova-juventus-2026-2027.jpg"
       },
       {
         "id": 149,
-        "title": "Probabili formazioni Milan-Como: cosa filtra su Hutchinson, Cissè, Tomori, Diao e Couto",
-        "summary": "Probabili formazioni Milan Como – Nel tardo pomeriggio di sabato 19 dicembre, allo stadio Giuseppe Meazza di Milano andrà in scena il derby lombardo valido per il 16º turno del campionato di Serie A. La sfida tra Milan e Como rappresenta un vero e proprio scon",
+        "title": "Lo United prova a mettere una pezza alla difesa: nel mirino c'è Simakan dell'Al Nassr",
+        "summary": "Il Manchester United prova a guardare al mercato per uscire dalla crisi e tra i nomi finiti nel mirino c'è quello di Mohamed Simakan per rinforzare il proprio reparto difensivo.",
         "category": "fantacalcio",
-        "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/probabili-formazioni-milan-como-seriea-2026-2027-notizie-fantacalcio/",
-        "published": "Wed, 16 Dec 2026 17:59:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/10/milan-2026-2027.jpg"
+        "source": "TuttoMercatoWeb",
+        "url": "https://www.tuttomercatoweb.com/calcio-estero/united-prova-mettere-pezza-difesa-mirino-simakan-nassr-2304684",
+        "published": "Thu, 17 Dec 2026 14:12:10",
+        "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/ee/ee717eb365268dcc9ba7751f247b625d-34998-oooz0000.jpeg"
       },
       {
         "id": 150,
-        "title": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 16 dicembre",
-        "summary": "JUVENTUS, IL PIANO PER UDOGIE.",
+        "title": "Domani Lecce-Inter: a breve la conferenza stampa di Cristian Chivu",
+        "summary": "Dopo il 3-3 casalingo contro il Torino, l'Inter scende sul campo del Via del Mare per affrontare il Lecce di Eusebio Di Francesco nel venerdì di Serie A.",
         "category": "fantacalcio",
         "source": "TuttoMercatoWeb",
-        "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-i-stop-indiscrezioni-trattative-retroscena-16-dicembre-2304467",
-        "published": "Thu, 17 Dec 2026 01:00:00",
-        "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/5c/5cb1c2b1a613c7b7e93e1f6b743c835c-10921-oooz0000.jpeg"
-      },
-      {
-        "id": 151,
-        "title": "La Fiorentina fa festa, il Napoli sprofonda nella crisi: Allegri fuori dalla Coppa e contestato",
-        "summary": "La Fiorentina si regala una notte di festa, il Napoli deve fare i conti con l'ennesima delusione di una stagione fin qui avara di soddisfazioni.",
-        "category": "fantacalcio",
-        "source": "TuttoMercatoWeb",
-        "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/fiorentina-festa-napoli-sprofonda-crisi-allegri-coppa-contestato-2304575",
-        "published": "Thu, 17 Dec 2026 00:56:59",
-        "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/e3/e3ed8d451d6b224ee44e95c8440f18ac-48143-oooz0000.jpeg"
-      },
-      {
-        "id": 152,
-        "title": "Si muove il mercato del Milan: da Endrick ai due nomi nuovi per attacco e fascia sinistra",
-        "summary": "Inizia a muoversi con una certa consistenza il calciomercato del Milan in vista della sessione di gennaio.",
-        "category": "fantacalcio",
-        "source": "TuttoMercatoWeb",
-        "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/muove-mercato-milan-endrick-nomi-attacco-fascia-sinistra-2304481",
-        "published": "Thu, 17 Dec 2026 00:53:35",
-        "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/ce/ce25833f5b602cfb210891df0342229c-50080-oooz0000.jpeg"
+        "url": "https://www.tuttomercatoweb.com/serie-a/domani-lecce-inter-breve-conferenza-stampa-cristian-chivu-2304649",
+        "published": "Thu, 17 Dec 2026 14:10:00",
+        "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/4e/4eeb0840e1c83932b6bac35541145701-95737-oooz0000.jpeg"
       }
     ],
     "stampa3d": [
       {
-        "id": 161,
+        "id": 160,
+        "title": "A Bluetooth Bridge For Google Stadia Controllers",
+        "summary": "Google is notorious for bailing on products which aren’t performing they way they hoped, so the news that they would be shuttering their Stadia game streaming service back in 2023 …read more",
+        "category": "stampa3d",
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
+        "published": "Thu, 17 Dec 2026 09:00:19",
+        "image": "https://hackaday.com/wp-content/uploads/2023/01/stadia_feat.jpg"
+      },
+      {
+        "id": 163,
+        "title": "Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device",
+        "summary": "Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead. …read more",
+        "category": "stampa3d",
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
+        "published": "Thu, 17 Dec 2026 00:00:00",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif"
+      },
+      {
+        "id": 164,
         "title": "FLOSS Weekly Episode 885: Doesn’t Have to be Terrible",
         "summary": "This week Jonathan chats with Lukas Sénicourt about Renart and Sandbox Studio. Renart is a UI to design and manage data flows from all sorts of sources, and includes data …read more",
         "category": "stampa3d",
@@ -1627,92 +1702,82 @@
         "url": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
         "published": "Wed, 16 Dec 2026 21:00:02",
         "image": "https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg"
-      },
-      {
-        "id": 165,
-        "title": "A Modern Alternative to RTL-SDR",
-        "summary": "Some time over a decade and a half ago it was discovered that a digital TV chipset using an RTL2832U demodulator could be persuaded to act as software-defined radio (SDR) …read more",
-        "category": "stampa3d",
-        "source": "Hackaday",
-        "url": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
-        "published": "Wed, 16 Dec 2026 12:00:27",
-        "image": "https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg"
-      },
-      {
-        "id": 166,
-        "title": "Pull The Chain, Stop the Train? Not So Fast",
-        "summary": "If you were on British Rail during the right era, you may remember the slogan “Pull the Chain, Stop the Train” as it pertained to the passenger alarm system. The …read more",
-        "category": "stampa3d",
-        "source": "Hackaday",
-        "url": "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/",
-        "published": "Wed, 16 Dec 2026 09:00:28",
-        "image": "https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg"
       }
     ],
     "videogiochi": [
       {
-        "id": 168,
-        "title": "Avengers: Doomsday - La recensione",
-        "summary": "La fine del mondo o l'inizio di un altro? Sbarca finalmente al cinema l'attesissimo Avengers: Doomsday, il nuovo tassello del MCU. La nostra recensione.",
+        "id": 167,
+        "title": "Fatal Frame II: Crimson Butterfly Remake per PC è a metà prezzo, vi costa circa 25 euro",
+        "summary": "Recuperate un classico a un ottimo prezzo. L'ottimo Fatal Frame II: Crimson Butterfly Remake è proposto con un notevole sconto su Instant Gaming: approfittatene subito.",
         "category": "videogiochi",
         "source": "IGN Italia",
-        "url": "https://it.ign.com/avengers-doomsday/229849/avengers-doomsday-la-recensione",
-        "published": "Wed, 16 Dec 2026 16:38:11",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/avengers-trailerpull-copia_ukbu.jpg"
-      },
-      {
-        "id": 169,
-        "title": "Avengers: Doomsday - Una galleria di immagini",
-        "summary": "",
-        "category": "videogiochi",
-        "source": "IGN Italia",
-        "url": "https://it.ign.com/avengers-doomsday/229848/avengers-doomsday-una-galleria-di-immagini",
-        "published": "Wed, 16 Dec 2026 16:38:11",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/avengers-trailerpull_fxft.jpg"
+        "url": "https://it.ign.com/offerte-amazon-videogiochi-sconti/229858/fatal-frame-ii-crimson-butterfly-remake-per-pc-e-a-meta-prezzo-vi-costa-circa-25-euro",
+        "published": "Thu, 17 Dec 2026 11:30:32",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/blob_hucj.jpg"
       },
       {
         "id": 171,
-        "title": "The Last of Us: Parte 2 Remastered, la versione PC è disponibile al prezzo più basso dall'uscita",
-        "summary": "Sconto del 52% su Instant Gaming Su Instant Gaming è possibile acquistare The Last of Us: Parte 2 Remastered per PC con uno sconto del 52%.",
+        "title": "DokeV torna a mostrarsi in un breve video gameplay: uscita fissata per il 2028",
+        "summary": "Finalmente un aggiornamento dopo cinque anni di attesa. Pearl Abyss svela il mondo di DokeV tra tradizione e modernità, il combattimento con giocattoli e alcune attività opzionali.",
         "category": "videogiochi",
         "source": "IGN Italia",
-        "url": "https://it.ign.com/offerte-amazon-videogiochi-sconti/229847/the-last-of-us-parte-2-remastered-la-versione-pc-e-disponibile-al-prezzo-piu-basso-dalluscita",
-        "published": "Wed, 16 Dec 2026 15:36:54",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/658fe4422c7ce0403bfcf840df609447fd7e2dd7df342c56_gb1y.jpg"
+        "url": "https://it.ign.com/dokev/229855/dokev-torna-a-mostrarsi-in-un-breve-video-gameplay-uscita-fissata-per-il-2028",
+        "published": "Thu, 17 Dec 2026 10:00:35",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/sdg_n6q3.jpg"
       },
       {
         "id": 172,
-        "title": "La prima stagione della serie TV di Harry Potter su HBO è costata 200 milioni di dollari",
-        "summary": "Sono circa 25 milioni di dollari a episodio. Il numero uno di HBO Casey Bloys difende l'investimento da circa 25 milioni a episodio in vista del debutto natalizio e rassicura sul futuro dopo l'acquisizione di Skydance.",
+        "title": "Curse of the Crimson Stag ha una data d'uscita: il folk-horror italiano arriva il 18 gennaio",
+        "summary": "C'è anche una demo disponibile ora. Daedalic Entertainment e One-O-One Games aprono i preordini di Curse of the Crimson Stag, pubblicano una demo su Steam e confermano l'upgrade gratuito su Switch 2.",
         "category": "videogiochi",
         "source": "IGN Italia",
-        "url": "https://it.ign.com/harry-potter-hbo-max/229840/la-prima-stagione-della-serie-tv-di-harry-potter-su-hbo-e-costata-200-milioni-di-dollari",
-        "published": "Wed, 16 Dec 2026 15:33:26",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/dg_ac4a.jpg"
+        "url": "https://it.ign.com/curse-of-the-crimson-stag/229851/curse-of-the-crimson-stag-ha-una-data-duscita-il-folk-horror-italiano-arriva-il-18-gennaio",
+        "published": "Thu, 17 Dec 2026 09:03:22",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/asf_v7k7.jpg"
       },
       {
         "id": 174,
-        "title": "Muramasa: Revenant Blades si mostra in oltre sette minuti di gameplay dedicati a Momohime",
-        "summary": "Gli altri cinque personaggi giocabili riceveranno il loro spazio nelle settimane a seguire. Marvelous e Vanillaware inaugurano una serie di filmati sui protagonisti dell'action GdR rimasterizzato in 4K, in uscita il 4 febbraio 2027.",
+        "title": "Intervista a Dmitry Glukhovsky, l'autore dei romanzi della serie Metro - IGN First",
+        "summary": "Lo scrittore ha parlato dei videogiochi, dell’invasione dell’Ucraina e della sua vita in esilio. La cover story dedicata a Metro 2039 prosegue con un'intervista a Dmitry Glukhovsky, il quale ha parlato dei videogiochi, dell’invasione dell’Ucraina e della sua v",
         "category": "videogiochi",
         "source": "IGN Italia",
-        "url": "https://it.ign.com/muramasa-revenant-blades/229836/muramasa-revenant-blades-si-mostra-in-oltre-sette-minuti-di-gameplay-dedicati-a-momohime",
-        "published": "Wed, 16 Dec 2026 14:30:27",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/afs_aeqt.jpg"
+        "url": "https://it.ign.com/metro-2039/229844/intervista-a-dmitry-glukhovsky-lautore-dei-romanzi-della-serie-metro-ign-first",
+        "published": "Thu, 17 Dec 2026 08:00:43",
+        "image": "https://sm.ign.com/ign_it/interview/w/what-metro/what-metros-author-thinks-of-metro-2039-the-invasion-of-ukra_gbqb.jpg"
       },
       {
-        "id": 176,
-        "title": "Remedy Entertainment continuerà a sperimentare con generi e idee diverse dopo Control Resonant",
-        "summary": "L'ultimo gioco dello studio non getta la base per il futuro. Control Resonant è stato accolto positivamente e sta vendendo bene, ma Remedy non intende utilizzarlo come \"base\" per i suoi progetti futuri.",
+        "id": 175,
+        "title": "Ubisoft affida all'ex capo di Total War Roger Collum la divisione di Rayman e Prince of Persia",
+        "summary": "La Creative House 4 ha un nuovo capo. Il veterano Roger Collum assumerà dall'11 gennaio 2027 la guida della Creative House 4 di Ubisoft, che riunisce i team di Milano, Mainz e Montpellier e include anche Beyond Good & Evil.",
         "category": "videogiochi",
         "source": "IGN Italia",
-        "url": "https://it.ign.com/control-2/229833/remedy-entertainment-continuera-a-sperimentare-con-generi-e-idee-diverse-dopo-control-resonant",
-        "published": "Wed, 16 Dec 2026 13:30:18",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/control-resonant-pc-steam-wallpaper-1_4fyq.jpg"
+        "url": "https://it.ign.com/rayman-legends-retold/229842/ubisoft-affida-allex-capo-di-total-war-roger-collum-la-divisione-di-rayman-e-prince-of-persia",
+        "published": "Wed, 16 Dec 2026 16:45:26",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/frame-rayman-legends-retoldjpeg_8vh4.jpg"
       }
     ],
     "film": [],
     "serietv": [
+      {
+        "id": 176,
+        "title": "It Gets Worse – Tipo la versione british, sporca e cupa di Adults",
+        "summary": "Che bello essere giovani, spregiudicati, ribelli, trasgressivi. O forse no. The post It Gets Worse – Tipo la versione british, sporca e cupa di Adults appeared first on Serial Minds - Serie tv, telefilm, episodi .",
+        "category": "serietv",
+        "source": "SerialMinds",
+        "url": "https://www.serialminds.com/2026/12/17/it-gets-worse-recensione-serie-tv-paramount/",
+        "published": "Thu, 17 Dec 2026 09:03:25",
+        "image": "https://www.serialminds.com/wp-content/uploads/2026/12/It-Gets-Worse-cover.jpg"
+      },
+      {
+        "id": 177,
+        "title": "The Murder of JonBenét Ramsey – Il fascino terribile dell’ignoto",
+        "summary": "Melissa McCarthy e Clive Owen protagonista di una storia vera senza soluzione, a ricordarci il caos dell'esistenza The post The Murder of JonBenét Ramsey – Il fascino terribile dell’ignoto appeared first on Serial Minds - Serie tv, telefilm, episodi .",
+        "category": "serietv",
+        "source": "SerialMinds",
+        "url": "https://www.serialminds.com/2026/12/14/the-murder-of-jonbenet-ramsey-netflix-recensione-serie-tv/",
+        "published": "Mon, 14 Dec 2026 06:18:00",
+        "image": "https://www.serialminds.com/wp-content/uploads/2026/12/The-Murder-of-JonBenet-Ramsey-cover.png"
+      },
       {
         "id": 179,
         "title": "Orgoglio e Pregiudizio su Netflix – Amore, nostalgia e un po’ di polvere",
@@ -1734,24 +1799,14 @@
         "image": "https://www.serialminds.com/wp-content/uploads/2026/06/Classifica-utenti-2026-1-1650x900.png"
       },
       {
-        "id": 183,
-        "title": "Nord Sud Ovest Est – La fine di una serie con pochi mezzi e tanto cuore",
-        "summary": "La storia degli 883 arriva alla fine fra viaggi, video musicali, nostalgie e malinconie. Ma alla fine vince l'amicizia. The post Nord Sud Ovest Est – La fine di una serie con pochi mezzi e tanto cuore appeared first on Serial Minds - Serie tv, telefilm, episod",
+        "id": 181,
+        "title": "WAR – Un legal magnetico col fiato un po’ corto",
+        "summary": "Dominic West e Sienna Miller nei panni di una coppia facoltosa in fase di divorzio. Tutto bello, ma con qualche difetto. The post WAR – Un legal magnetico col fiato un po’ corto appeared first on Serial Minds - Serie tv, telefilm, episodi .",
         "category": "serietv",
         "source": "SerialMinds",
-        "url": "https://www.serialminds.com/2026/11/26/nord-sud-ovest-est-recensione-sky-883-serie-tv/",
-        "published": "Thu, 26 Nov 2026 06:07:00",
-        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/nord-sud-ovest-est-serie-sky-now-presentazione.jpg"
-      },
-      {
-        "id": 184,
-        "title": "Mobland 2 – Un finale di carisma, sangue, e strane aspettative",
-        "summary": "ATTENZIONE! SPOILER SU TUTTA LA SECONDA STAGIONE! Siamo arrivati alla fine della seconda stagione di Mobland, e siamo sostanzialmente felici. Mobland è una bella serie, ben scritta e ben messa in scena, piena di attori e attrici di primissimo livello, ed è sop",
-        "category": "serietv",
-        "source": "SerialMinds",
-        "url": "https://www.serialminds.com/2026/11/23/mobland-2-finale-recensione-serie-tv/",
-        "published": "Mon, 23 Nov 2026 06:10:00",
-        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/Mobland-2-cover-1600x900.jpg"
+        "url": "https://www.serialminds.com/2026/12/03/war-serie-tv-sky-recensione/",
+        "published": "Thu, 03 Dec 2026 06:38:00",
+        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/War-cover-1600x900.jpg"
       },
       {
         "id": 185,
@@ -1762,16 +1817,6 @@
         "url": "https://www.serialminds.com/2026/11/19/the-good-daughter-un-gran-bel-pilot-e-altre-cose/",
         "published": "Thu, 19 Nov 2026 09:49:50",
         "image": "https://www.serialminds.com/wp-content/uploads/2026/11/The-Good-Daughter-cover-1600x900.jpg"
-      },
-      {
-        "id": 186,
-        "title": "C’è un nuovo libro in città (e c’entra niente con le serie tv)",
-        "summary": "Negli ultimi otto anni, mentre guardavo serie tv, scorrevo anche profili sulle dating app. E alla fine ci ho scritto un libro. The post C’è un nuovo libro in città (e c’entra niente con le serie tv) appeared first on Serial Minds - Serie tv, telefilm, episodi ",
-        "category": "serietv",
-        "source": "SerialMinds",
-        "url": "https://www.serialminds.com/2026/11/17/ce-un-nuovo-libro-in-citta-e-centra-niente-con-le-serie-tv/",
-        "published": "Tue, 17 Nov 2026 11:20:05",
-        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/Cera-una-volta-in-chat-copertina-cover-orizzontale-1800x622.png"
       }
     ]
   }
