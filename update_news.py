@@ -32,10 +32,16 @@ FEEDS = {
         ("Yahoo Finance", "https://finance.yahoo.com/news/rssindex"),
     ],
     "sport": [
+        ("OA Sport", "https://www.oasport.it/feed/"),
+        ("ANSA Sport", "https://www.ansa.it/sito/notizie/sport/sport_rss.xml"),
         ("Sky Sport", "https://sport.sky.it/rss/sport_home.xml"),
         ("Gazzetta Calcio", "https://www.gazzetta.it/dynamic-feed/rss/section/Calcio.xml"),
-        ("ESPN NBA", "https://www.espn.com/espn/rss/nba/news"),
+    ],
+    "basket": [
+        ("Sportando", "https://sportando.basketball/feed/"),
         ("PianetaBasket", "https://www.pianetabasket.com/rss/"),
+        ("ESPN NBA", "https://www.espn.com/espn/rss/nba/news"),
+        ("NBAPassion", "https://www.nbapassion.com/feed/"),
     ],
     "juventus": [
         ("TuttoJuve", "https://www.tuttojuve.com/rss/"),
@@ -173,20 +179,33 @@ def curate_with_gemini(articles: dict[int, dict]) -> dict:
 
     client = genai.Client(api_key=api_key)
 
-    per_cat_count = {}
-    compact_list = []
+    # Prende gli articoli a turno da ogni fonte (round-robin) fino a 14 per categoria
+    by_cat_src = {}
     for a in articles.values():
-        cat = a["category_hint"]
-        if per_cat_count.get(cat, 0) >= 14:
-            continue
-        per_cat_count[cat] = per_cat_count.get(cat, 0) + 1
-        compact_list.append({
-            "id": a["id"],
-            "cat": cat,
-            "src": a["source"],
-            "title": a["title"],
-            "snippet": a["snippet"][:160],
-        })
+        by_cat_src.setdefault(a["category_hint"], {}).setdefault(a["source"], []).append(a)
+
+    compact_list = []
+    for cat, src_map in by_cat_src.items():
+        picked = 0
+        idx = 0
+        sources_lists = list(src_map.values())
+        while picked < 14:
+            added_this_round = False
+            for lst in sources_lists:
+                if idx < len(lst) and picked < 14:
+                    a = lst[idx]
+                    compact_list.append({
+                        "id": a["id"],
+                        "cat": cat,
+                        "src": a["source"],
+                        "title": a["title"],
+                        "snippet": a["snippet"][:160],
+                    })
+                    picked += 1
+                    added_this_round = True
+            if not added_this_round:
+                break
+            idx += 1
 
     prompt = f"""
 Sei il caporedattore di un quotidiano tech/generale personalizzato in ITALIANO.
@@ -203,8 +222,9 @@ IL TUO COMPITO:
 5. LIVELLO 2 ("top_stories"):
    - Scegli esattamente 4 notizie principali della giornata, diverse da "breaking".
 6. LIVELLO 3 ("sections"):
-   - Per ciascuna delle 10 categorie esatte: "mondo", "tech", "finanza", "sport", "juventus", "fantacalcio", "stampa3d", "videogiochi", "film", "serietv", scegli le 3 o 4 notizie più interessanti (senza ripetere quelle di "breaking" o "top_stories").
-   - Per "sport", assegna "tag" tra: "CALCIO", "BASKET", "ALTRO" (priorità calcio e basket).
+   - Per ciascuna delle 11 categorie esatte: "mondo", "tech", "finanza", "sport", "basket", "juventus", "fantacalcio", "stampa3d", "videogiochi", "film", "serietv", scegli le 3 o 4 notizie più interessanti (senza ripetere quelle di "breaking" o "top_stories").
+   - Per "sport", assegna "tag" tra: "CALCIO", "TENNIS", "MOTORI", "ALTRO".
+   - Per "basket", assegna "tag" tra: "NBA", "SERIE A", "EUROLEGA", "ALTRO".
    - Per "fantacalcio", assegna "tag" tra: "INFORTUNI", "PROBABILI", "SQUALIFICATI", "CONSIGLI", "MERCATO".
    - Per tutte le altre categorie, imposta "tag": null.
 
@@ -213,8 +233,8 @@ Per OGNI notizia selezionata restituisci:
 - "title": titolo pulito in italiano
 - "summary": riassunto fattuale di 2 righe in italiano
 - "bullets": lista di esattamente 3 punti chiave brevi in italiano
-- "category": una tra ["mondo", "tech", "finanza", "sport", "juventus", "fantacalcio", "stampa3d", "videogiochi", "film", "serietv"]
-- "tag": stringa (solo per sport/fantacalcio) oppure null
+- "category": una tra ["mondo", "tech", "finanza", "sport", "basket", "juventus", "fantacalcio", "stampa3d", "videogiochi", "film", "serietv"]
+- "tag": stringa (solo per sport/basket/fantacalcio) oppure null
 
 Restituisci ESCLUSIVAMENTE un JSON valido con questa struttura:
 {{
@@ -226,6 +246,7 @@ Restituisci ESCLUSIVAMENTE un JSON valido con questa struttura:
     "tech": [ ... ],
     "finanza": [ ... ],
     "sport": [ ... ],
+    "basket": [ ... ],
     "juventus": [ ... ],
     "fantacalcio": [ ... ],
     "stampa3d": [ ... ],
