@@ -195,12 +195,14 @@ Ti passo una lista di articoli raccolti oggi da vari feed RSS (alcuni in inglese
 IL TUO COMPITO:
 1. TRADUCI in italiano naturale tutti i titoli e i riassunti degli articoli in inglese.
 2. EVITA DOPPIONI: se più fonti parlano dello stesso evento, scegli solo l'articolo migliore.
-3. LIVELLO 1 ("breaking"):
+3. "daily_summary":
+   - Scrivi un breve briefing discorsivo di 3-4 frasi (leggibile in 30 secondi) in italiano naturale che riassuma i 3-4 fatti più importanti della giornata tra mondo, tech, finanza e sport.
+4. LIVELLO 1 ("breaking"):
    - Inserisci una notizia in "breaking" SOLO se è avvenuto un evento di portata storica, mondiale o straordinaria (es. morte di un leader mondiale o del Papa, crisi geopolitica grave, crollo storico dei mercati, disastro gravissimo).
    - Nei giorni normali "breaking" DEVE essere null.
-4. LIVELLO 2 ("top_stories"):
+5. LIVELLO 2 ("top_stories"):
    - Scegli esattamente 4 notizie principali della giornata, diverse da "breaking".
-5. LIVELLO 3 ("sections"):
+6. LIVELLO 3 ("sections"):
    - Per ciascuna delle 10 categorie esatte: "mondo", "tech", "finanza", "sport", "juventus", "fantacalcio", "stampa3d", "videogiochi", "film", "serietv", scegli le 3 o 4 notizie più interessanti (senza ripetere quelle di "breaking" o "top_stories").
    - Per "sport", assegna "tag" tra: "CALCIO", "BASKET", "ALTRO" (priorità calcio e basket).
    - Per "fantacalcio", assegna "tag" tra: "INFORTUNI", "PROBABILI", "SQUALIFICATI", "CONSIGLI", "MERCATO".
@@ -216,6 +218,7 @@ Per OGNI notizia selezionata restituisci:
 
 Restituisci ESCLUSIVAMENTE un JSON valido con questa struttura:
 {{
+  "daily_summary": "Testo di 3-4 frasi in italiano...",
   "breaking": null oppure {{ "id": 1, "title": "...", "summary": "...", "bullets": ["...", "...", "..."], "category": "mondo", "tag": null }},
   "top_stories": [ ...4 oggetti... ],
   "sections": {{
@@ -252,7 +255,7 @@ LISTA ARTICOLI:
             if attempt < 3:
                 time.sleep(20)
 
-    # FALLBACK SENZA AI: se Gemini è giù, costruisce comunque l'edizione dai feed RSS
+    # FALLBACK SENZA AI
     print("[WARN] Gemini non disponibile: attivo modalità fallback RSS.")
     top_stories = []
     used = set()
@@ -273,7 +276,7 @@ LISTA ARTICOLI:
                 if len(sections[cat]) >= 4:
                     break
 
-    return {"breaking": None, "top_stories": top_stories, "sections": sections}
+    return {"daily_summary": None, "breaking": None, "top_stories": top_stories, "sections": sections}
 
 
 def enrich_item(ai_item: dict | None, articles: dict[int, dict], used_ids: set[int]) -> dict | None:
@@ -311,6 +314,7 @@ def main():
 
     final_data = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
+        "daily_summary": curated.get("daily_summary"),
         "breaking": enrich_item(curated.get("breaking"), articles, used_ids),
         "top_stories": [
             item for item in (enrich_item(x, articles, used_ids) for x in curated.get("top_stories", []))
