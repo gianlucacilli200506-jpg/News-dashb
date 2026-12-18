@@ -7,21 +7,43 @@
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/jpeg" href="icon.jpeg" />
   <link rel="apple-touch-icon" href="icon.jpeg" />
-  <meta name="theme-color" content="#0b0e14" />
+  <meta name="theme-color" id="meta-theme-color" content="#0a0d12" />
   <style>
     :root {
       --bg: #0a0d12;
+      --header-bg: rgba(10, 13, 18, 0.92);
       --surface: #121721;
       --surface-2: #181f2c;
       --surface-hover: #1e2738;
       --border: #232d40;
       --text: #eef2f8;
+      --text-strong: #ffffff;
       --muted: #8b9bb4;
       --subtle: #64748b;
       --accent: #38bdf8;
+      --accent-text: #061018;
+      --radar: #f59e0b;
+      --radar-bg: rgba(245, 158, 11, 0.12);
       --danger: #ef4444;
       --danger-bg: rgba(239, 68, 68, 0.12);
       --radius: 14px;
+    }
+
+    body.light-mode {
+      --bg: #f4f6f9;
+      --header-bg: rgba(255, 255, 255, 0.92);
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --surface-hover: #e2e8f0;
+      --border: #dce3ec;
+      --text: #1e293b;
+      --text-strong: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --accent: #0284c7;
+      --accent-text: #ffffff;
+      --radar: #d97706;
+      --radar-bg: rgba(217, 119, 6, 0.1);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -33,6 +55,7 @@
       line-height: 1.55;
       padding-bottom: 72px;
       -webkit-font-smoothing: antialiased;
+      transition: background 0.2s, color 0.2s;
     }
 
     a { color: inherit; text-decoration: none; }
@@ -42,7 +65,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(10, 13, 18, 0.92);
+      background: var(--header-bg);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border);
     }
@@ -59,7 +82,7 @@
     }
 
     .brand { display: flex; align-items: baseline; gap: 12px; }
-    .brand h1 { font-size: 1.2rem; font-weight: 800; letter-spacing: 0.08em; color: #fff; }
+    .brand h1 { font-size: 1.2rem; font-weight: 800; letter-spacing: 0.08em; color: var(--text-strong); }
     .brand h1 span { color: var(--accent); }
 
     .updated-at {
@@ -68,7 +91,7 @@
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     }
 
-    .header-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .header-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .search-wrap { position: relative; display: flex; align-items: center; }
 
     .search-input {
@@ -78,12 +101,12 @@
       padding: 8px 32px 8px 14px;
       border-radius: 10px;
       font-size: 0.84rem;
-      width: 230px;
+      width: 210px;
       outline: none;
       transition: border-color 0.15s, width 0.2s;
     }
 
-    .search-input:focus { border-color: var(--accent); width: 270px; }
+    .search-input:focus { border-color: var(--accent); width: 250px; }
     .search-input::placeholder { color: var(--subtle); }
 
     .search-clear {
@@ -103,16 +126,20 @@
       background: var(--surface-2);
       color: var(--muted);
       border: 1px solid var(--border);
-      padding: 7px 12px;
+      padding: 7px 11px;
       border-radius: 9px;
       font-size: 0.78rem;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
     }
 
-    .btn:hover { border-color: var(--accent); color: #fff; }
-    .btn.active { background: var(--accent); color: #061018; border-color: var(--accent); }
+    .btn:hover { border-color: var(--accent); color: var(--text-strong); }
+    .btn.active { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+    .btn.radar-active { border-color: var(--radar); color: var(--radar); }
 
     /* NAV FILTRI */
     .filter-bar {
@@ -136,11 +163,11 @@
       cursor: pointer;
       transition: all 0.15s;
     }
-    .pill:hover { color: #fff; border-color: #3b4b6b; background: var(--surface-2); }
-    .pill.active { background: var(--text); color: #0a0d12; border-color: var(--text); }
+    .pill:hover { color: var(--text-strong); border-color: var(--accent); background: var(--surface-2); }
+    .pill.active { background: var(--text-strong); color: var(--bg); border-color: var(--text-strong); }
 
     /* MAIN */
-    main { max-width: 1280px; margin: 28px auto 0; padding: 0 20px; }
+    main { max-width: 1280px; margin: 26px auto 0; padding: 0 20px; }
 
     .section-label {
       font-size: 0.74rem;
@@ -151,8 +178,78 @@
       margin-bottom: 16px;
     }
 
-    /* RISULTATI RICERCA */
-    #search-results-container { display: none; margin-bottom: 36px; }
+    /* BRIEFING 30 SECONDI */
+    #daily-brief-box {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-bottom: 30px;
+    }
+
+    .brief-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .brief-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .brief-text {
+      font-size: 0.94rem;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* STATO GIÀ LETTO & RADAR */
+    .is-read { opacity: 0.52; }
+    .is-read:hover { opacity: 0.95; }
+
+    .radar-hit {
+      border-color: var(--radar) !important;
+      box-shadow: 0 0 0 1px var(--radar);
+      background: var(--radar-bg) !important;
+    }
+
+    .radar-badge {
+      display: inline-block;
+      font-size: 0.64rem;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-right: 6px;
+      background: var(--radar-bg);
+      color: var(--radar);
+      border: 1px solid var(--radar);
+      vertical-align: middle;
+    }
+
+    /* SEGNALIBRO BUTTON */
+    .bm-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 0.95rem;
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--subtle);
+      transition: transform 0.15s, color 0.15s;
+    }
+    .bm-btn:hover { transform: scale(1.15); color: var(--accent); }
+    .bm-btn.saved { color: var(--accent); }
+
+    /* RISULTATI RICERCA & SALVATI */
+    #search-results-container, #saved-container { display: none; margin-bottom: 36px; }
     .search-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
     .search-card {
       background: var(--surface);
@@ -173,7 +270,7 @@
     .breaking-card {
       display: grid;
       grid-template-columns: 1.1fr 1fr;
-      background: linear-gradient(135deg, #1b1116 0%, #121721 100%);
+      background: var(--surface);
       border: 1px solid rgba(239, 68, 68, 0.55);
       border-radius: var(--radius);
       overflow: hidden;
@@ -182,7 +279,7 @@
     }
     .breaking-card:hover { transform: translateY(-2px); border-color: var(--danger); }
 
-    .breaking-img-wrap { position: relative; min-height: 280px; background: #1a1f2e; overflow: hidden; }
+    .breaking-img-wrap { position: relative; min-height: 280px; background: var(--surface-2); overflow: hidden; }
     .breaking-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .breaking-body { padding: 30px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
 
@@ -192,7 +289,7 @@
       gap: 8px;
       width: fit-content;
       background: var(--danger-bg);
-      color: #ff6b6b;
+      color: var(--danger);
       border: 1px solid rgba(239, 68, 68, 0.4);
       padding: 4px 10px;
       border-radius: 6px;
@@ -210,8 +307,8 @@
       100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
     }
 
-    .breaking-title { font-size: 1.65rem; line-height: 1.25; font-weight: 800; color: #fff; }
-    .breaking-summary { color: #cbd5e1; font-size: 0.95rem; }
+    .breaking-title { font-size: 1.65rem; line-height: 1.25; font-weight: 800; color: var(--text-strong); }
+    .breaking-summary { color: var(--muted); font-size: 0.95rem; }
 
     /* LIVELLO 2: TOP STORIES */
     .top-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-bottom: 42px; }
@@ -224,7 +321,7 @@
       display: flex;
       flex-direction: column;
       cursor: pointer;
-      transition: transform 0.18s, border-color 0.18s;
+      transition: transform 0.18s, border-color 0.18s, opacity 0.2s;
     }
     .top-card:hover { transform: translateY(-3px); border-color: var(--accent); }
 
@@ -238,7 +335,7 @@
       left: 10px;
       background: rgba(10, 13, 18, 0.84);
       backdrop-filter: blur(6px);
-      color: var(--accent);
+      color: #38bdf8;
       font-size: 0.67rem;
       font-weight: 700;
       letter-spacing: 0.06em;
@@ -249,7 +346,7 @@
     }
 
     .top-content { padding: 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
-    .top-title { font-size: 0.98rem; font-weight: 700; line-height: 1.38; color: #fff; }
+    .top-title { font-size: 0.98rem; font-weight: 700; line-height: 1.38; color: var(--text-strong); }
     .top-summary {
       font-size: 0.83rem;
       color: var(--muted);
@@ -294,7 +391,7 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .section-header h2 { font-size: 1.05rem; font-weight: 800; display: flex; align-items: center; gap: 10px; color: #fff; }
+    .section-header h2 { font-size: 1.05rem; font-weight: 800; display: flex; align-items: center; gap: 10px; color: var(--text-strong); }
 
     .news-list { display: flex; flex-direction: column; gap: 14px; }
 
@@ -305,8 +402,9 @@
       padding: 10px;
       margin: -6px -10px;
       border-radius: 12px;
+      border: 1px solid transparent;
       cursor: pointer;
-      transition: background 0.15s;
+      transition: background 0.15s, opacity 0.2s;
     }
     .news-item:hover { background: var(--surface-2); }
 
@@ -320,7 +418,7 @@
     }
 
     .item-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
-    .item-title { font-size: 0.94rem; font-weight: 600; line-height: 1.38; color: #f1f5f9; }
+    .item-title { font-size: 0.94rem; font-weight: 600; line-height: 1.38; color: var(--text-strong); }
 
     .micro-tag {
       display: inline-block;
@@ -335,7 +433,6 @@
       border: 1px solid rgba(56, 189, 248, 0.28);
     }
 
-    /* VISTA PULITA (DEFAULT) VS DETTAGLI */
     .item-summary {
       display: none;
       font-size: 0.82rem;
@@ -348,9 +445,10 @@
     body.show-details .item-summary { display: -webkit-box; }
     body:not(.show-details) .top-summary { display: none; }
 
+    .item-footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
     .item-source { font-size: 0.74rem; color: var(--subtle); font-weight: 500; }
 
-    /* FLUSSO FLASH A SCHEDE ARIOSE */
+    /* FLUSSO FLASH */
     .flash-divider {
       margin-top: 6px;
       padding-top: 16px;
@@ -375,19 +473,14 @@
       border-radius: 10px;
       background: var(--surface-2);
       border: 1px solid transparent;
-      transition: background 0.15s, border-color 0.15s;
+      transition: background 0.15s, border-color 0.15s, opacity 0.2s;
     }
 
     .flash-item:hover { background: var(--surface-hover); border-color: var(--border); }
     .flash-item.hidden-flash { display: none; }
 
-    .flash-title {
-      font-size: 0.86rem;
-      font-weight: 500;
-      line-height: 1.4;
-      color: #e2e8f0;
-    }
-
+    .flash-title { font-size: 0.86rem; font-weight: 500; line-height: 1.4; color: var(--text); }
+    .flash-bottom { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
     .flash-src { font-size: 0.71rem; color: var(--subtle); font-weight: 600; }
 
     .show-more-btn {
@@ -403,9 +496,9 @@
       cursor: pointer;
       transition: all 0.15s;
     }
-    .show-more-btn:hover { color: #fff; border-color: var(--accent); background: rgba(56, 189, 248, 0.06); }
+    .show-more-btn:hover { color: var(--text-strong); border-color: var(--accent); }
 
-    /* VISTA SINGOLA CATEGORIA STILE MAGAZINE */
+    /* VISTA SINGOLA CATEGORIA */
     .sections-grid.single-view { grid-template-columns: 1fr; }
 
     .sections-grid.single-view .news-list {
@@ -430,16 +523,9 @@
     .sections-grid.single-view .news-item:hover {
       transform: translateY(-3px);
       border-color: var(--accent);
-      background: var(--surface-2);
     }
 
-    .sections-grid.single-view .thumb {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 16 / 10;
-      border-radius: 0;
-    }
-
+    .sections-grid.single-view .thumb { width: 100%; height: auto; aspect-ratio: 16 / 10; border-radius: 0; }
     .sections-grid.single-view .item-body { padding: 14px; gap: 8px; }
     .sections-grid.single-view .item-title { font-size: 0.95rem; }
 
@@ -449,11 +535,11 @@
       gap: 10px;
     }
 
-    /* MODALE BRIEFING AI */
+    /* MODALI (BRIEFING & RADAR) */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(4, 7, 12, 0.82);
+      background: rgba(4, 7, 12, 0.78);
       backdrop-filter: blur(8px);
       display: none;
       align-items: center;
@@ -492,8 +578,8 @@
 
     .modal-body { padding: 24px; }
     .modal-meta { font-size: 0.78rem; color: var(--accent); font-weight: 700; margin-bottom: 8px; text-transform: uppercase; }
-    .modal-title { font-size: 1.35rem; font-weight: 800; line-height: 1.3; margin-bottom: 12px; color: #fff; }
-    .modal-summary { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 18px; }
+    .modal-title { font-size: 1.35rem; font-weight: 800; line-height: 1.3; margin-bottom: 12px; color: var(--text-strong); }
+    .modal-summary { color: var(--muted); font-size: 0.94rem; margin-bottom: 18px; }
 
     .bullets-box {
       background: var(--surface-2);
@@ -503,16 +589,72 @@
       margin-bottom: 20px;
     }
     .bullets-box h4 { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 10px; }
-    .bullets-box ul { padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; color: #e2e8f0; }
+    .bullets-box ul { padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; color: var(--text); }
+
+    .modal-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 
     .modal-link {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       background: var(--accent);
-      color: #061018;
+      color: var(--accent-text);
       font-weight: 700;
-      font-size: 0.88rem;
-      padding: 11px 20px;
+      font-size: 0.86rem;
+      padding: 10px 18px;
       border-radius: 10px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .modal-btn-sec {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 10px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .modal-btn-sec:hover { border-color: var(--accent); }
+
+    /* RADAR MODAL */
+    .radar-input-row { display: flex; gap: 8px; margin: 14px 0 16px; }
+    .radar-input-row input {
+      flex: 1;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      outline: none;
+    }
+    .radar-input-row input:focus { border-color: var(--accent); }
+    .radar-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .radar-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--radar-bg);
+      color: var(--radar);
+      border: 1px solid var(--radar);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+    .radar-chip button {
+      background: none;
+      border: none;
+      color: inherit;
+      cursor: pointer;
+      font-size: 1rem;
+      line-height: 1;
     }
 
     .status-box {
@@ -557,13 +699,16 @@
           <button id="search-clear" class="search-clear" onclick="clearSearch()">&times;</button>
         </div>
         <div class="controls">
+          <button class="btn" id="btn-radar" onclick="openRadarModal()" title="Radar parole chiave">📡 Radar</button>
           <button class="btn active" id="btn-clean" onclick="setDetails(false)">Pulito</button>
           <button class="btn" id="btn-details" onclick="setDetails(true)">Dettagli</button>
+          <button class="btn" id="btn-theme" onclick="toggleTheme()" title="Cambia tema">☀️</button>
         </div>
       </div>
     </div>
     <nav class="filter-bar" id="filter-bar">
-      <button class="pill active" onclick="filterCategory('all', this)">Tutte</button>
+      <button class="pill active" data-cat="all" onclick="filterCategory('all', this)">Tutte</button>
+      <button class="pill" data-cat="saved" id="pill-saved" onclick="filterCategory('saved', this)">🔖 Salvati (0)</button>
     </nav>
   </header>
 
@@ -575,7 +720,20 @@
       <div class="search-grid" id="search-grid"></div>
     </section>
 
+    <section id="saved-container">
+      <div class="section-label" id="saved-label">Articoli salvati (Leggi dopo)</div>
+      <div class="search-grid" id="saved-grid"></div>
+    </section>
+
     <div id="normal-view">
+      <section id="daily-brief-box">
+        <div class="brief-top">
+          <span class="brief-title">⚡ La giornata in 30 secondi</span>
+          <button class="btn" id="btn-speak" onclick="toggleSpeak()">🔊 Ascolta</button>
+        </div>
+        <p class="brief-text" id="daily-brief-text"></p>
+      </section>
+
       <section id="breaking-container"></section>
 
       <section id="top-container" style="display:none;">
@@ -590,7 +748,8 @@
     </div>
   </main>
 
-  <div class="modal-backdrop" id="modal-backdrop" onclick="closeModal(event)">
+  <!-- MODALE BRIEFING -->
+  <div class="modal-backdrop" id="modal-backdrop" onclick="closeModal()">
     <div class="modal" onclick="event.stopPropagation()">
       <button class="modal-close" onclick="closeModal()">&times;</button>
       <img id="modal-img" class="modal-img" src="" alt="" />
@@ -602,9 +761,32 @@
           <h4>Punti chiave</h4>
           <ul id="modal-bullets"></ul>
         </div>
-        <a id="modal-link" class="modal-link" href="#" target="_blank" rel="noopener noreferrer">
-          Leggi l'articolo originale &rarr;
-        </a>
+        <div class="modal-actions">
+          <a id="modal-link" class="modal-link" href="#" target="_blank" rel="noopener noreferrer">
+            Leggi l'articolo &rarr;
+          </a>
+          <button id="modal-share" class="modal-btn-sec" onclick="shareCurrentItem()">📤 Condividi</button>
+          <button id="modal-save" class="modal-btn-sec" onclick="toggleSaveCurrentItem()">🔖 Salva</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODALE RADAR PAROLE CHIAVE -->
+  <div class="modal-backdrop" id="radar-backdrop" onclick="closeRadarModal()">
+    <div class="modal" style="max-width: 480px;" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeRadarModal()">&times;</button>
+      <div class="modal-body">
+        <div class="modal-meta">Radar Parole Chiave</div>
+        <h3 class="modal-title" style="font-size: 1.15rem;">Evidenzia ciò che ti interessa</h3>
+        <p class="modal-summary" style="margin-bottom: 10px; font-size: 0.86rem;">
+          Aggiungi giocatori, film, aziende o temi: ogni notizia che li contiene verrà evidenziata in arancione.
+        </p>
+        <div class="radar-input-row">
+          <input type="text" id="radar-input" placeholder="Es. Yildiz, Doomsday, Bambu Lab..." onkeydown="if(event.key==='Enter') addRadarKeyword()" />
+          <button class="modal-link" onclick="addRadarKeyword()">Aggiungi</button>
+        </div>
+        <div class="radar-tags" id="radar-tags"></div>
       </div>
     </div>
   </div>
@@ -615,7 +797,7 @@
       tech:        { label: "Tech & Scienza",    icon: "⚡", color: "#a855f7" },
       finanza:     { label: "Finanza & Mercati", icon: "📈", color: "#22c55e" },
       sport:       { label: "Sport",             icon: "🏀", color: "#f97316" },
-      juventus:    { label: "Juventus",          icon: "⚫⚪", color: "#e2e8f0" },
+      juventus:    { label: "Juventus",          icon: "⚫⚪", color: "#94a3b8" },
       fantacalcio: { label: "Fantacalcio",       icon: "⚽", color: "#eab308" },
       stampa3d:    { label: "Stampa 3D & Maker", icon: "🧊", color: "#06b6d4" },
       videogiochi: { label: "Videogiochi",       icon: "🎮", color: "#ec4899" },
@@ -623,8 +805,158 @@
       serietv:     { label: "Serie TV",          icon: "📺", color: "#8b5cf6" }
     };
 
+    let RAW_DATA = null;
     let ALL_ITEMS = [];
+    let CURRENT_MODAL_ITEM = null;
+    let CURRENT_CAT = "all";
 
+    // --- STORAGE LOCALE ---
+    const getStore = (k, def) => { try { return JSON.parse(localStorage.getItem(k)) ?? def; } catch { return def; } };
+    const setStore = (k, v) => localStorage.setItem(k, JSON.stringify(v));
+
+    let READ_URLS = new Set(getStore("daily_brief_read", []));
+    let SAVED_ITEMS = getStore("daily_brief_saved", []);
+    let RADAR_WORDS = getStore("daily_brief_radar", []);
+
+    function markAsRead(url, el) {
+      if (!url) return;
+      READ_URLS.add(url);
+      setStore("daily_brief_read", Array.from(READ_URLS).slice(-300));
+      if (el) el.classList.add("is-read");
+    }
+
+    function isSaved(url) { return SAVED_ITEMS.some(i => i.url === url); }
+
+    function toggleSaveItem(item, event) {
+      if (event) event.stopPropagation();
+      if (isSaved(item.url)) {
+        SAVED_ITEMS = SAVED_ITEMS.filter(i => i.url !== item.url);
+      } else {
+        SAVED_ITEMS.unshift({
+          title: item.title, summary: item.summary || "", bullets: item.bullets || [],
+          category: item.category, tag: item.tag || null, source: item.source,
+          url: item.url, image: item.image || null
+        });
+      }
+      setStore("daily_brief_saved", SAVED_ITEMS);
+      updateSavedUI();
+      if (CURRENT_MODAL_ITEM && CURRENT_MODAL_ITEM.url === item.url) updateModalSaveBtn();
+      if (CURRENT_CAT === "saved") renderSavedView();
+    }
+
+    function updateSavedUI() {
+      const pill = document.getElementById("pill-saved");
+      if (pill) pill.textContent = `🔖 Salvati (${SAVED_ITEMS.length})`;
+      document.querySelectorAll(".bm-btn[data-url]").forEach(btn => {
+        const saved = isSaved(btn.dataset.url);
+        btn.classList.toggle("saved", saved);
+        btn.textContent = saved ? "🔖" : "☆";
+        btn.title = saved ? "Rimuovi dai salvati" : "Salva per dopo";
+      });
+    }
+
+    // --- TEMA CHIARO / SCURO ---
+    function applyTheme(isLight) {
+      document.body.classList.toggle("light-mode", isLight);
+      document.getElementById("btn-theme").textContent = isLight ? "🌙" : "☀️";
+      document.getElementById("meta-theme-color").setAttribute("content", isLight ? "#ffffff" : "#0a0d12");
+    }
+
+    function toggleTheme() {
+      const next = !document.body.classList.contains("light-mode");
+      localStorage.setItem("daily_brief_theme", next ? "light" : "dark");
+      applyTheme(next);
+    }
+
+    applyTheme(localStorage.getItem("daily_brief_theme") === "light");
+
+    // --- SINTESI VOCALE (ASCOLTA) ---
+    let isSpeaking = false;
+    function toggleSpeak() {
+      if (!("speechSynthesis" in window)) {
+        alert("Il tuo browser non supporta la lettura vocale.");
+        return;
+      }
+      const btn = document.getElementById("btn-speak");
+      if (isSpeaking) {
+        window.speechSynthesis.cancel();
+        isSpeaking = false;
+        btn.textContent = "🔊 Ascolta";
+        return;
+      }
+      const text = document.getElementById("daily-brief-text").textContent;
+      if (!text) return;
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = "it-IT";
+      utter.rate = 1.05;
+      utter.onend = () => { isSpeaking = false; btn.textContent = "🔊 Ascolta"; };
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(utter);
+      isSpeaking = true;
+      btn.textContent = "⏹ Stop";
+    }
+
+    // --- RADAR PAROLE CHIAVE ---
+    function matchesRadar(item) {
+      if (!RADAR_WORDS.length) return false;
+      const hay = `${item.title || ""} ${item.summary || ""}`.toLowerCase();
+      return RADAR_WORDS.some(w => hay.includes(w.toLowerCase()));
+    }
+
+    function updateRadarBtn() {
+      const btn = document.getElementById("btn-radar");
+      btn.classList.toggle("radar-active", RADAR_WORDS.length > 0);
+      btn.textContent = RADAR_WORDS.length ? `📡 Radar (${RADAR_WORDS.length})` : "📡 Radar";
+    }
+
+    function openRadarModal() {
+      renderRadarTags();
+      document.getElementById("radar-backdrop").classList.add("open");
+      setTimeout(() => document.getElementById("radar-input").focus(), 50);
+    }
+
+    function closeRadarModal() { document.getElementById("radar-backdrop").classList.remove("open"); }
+
+    function addRadarKeyword() {
+      const input = document.getElementById("radar-input");
+      const val = input.value.trim();
+      if (!val) return;
+      if (!RADAR_WORDS.some(w => w.toLowerCase() === val.toLowerCase())) {
+        RADAR_WORDS.push(val);
+        setStore("daily_brief_radar", RADAR_WORDS);
+      }
+      input.value = "";
+      renderRadarTags();
+      updateRadarBtn();
+      if (RAW_DATA) render(RAW_DATA, true);
+    }
+
+    function removeRadarKeyword(word) {
+      RADAR_WORDS = RADAR_WORDS.filter(w => w !== word);
+      setStore("daily_brief_radar", RADAR_WORDS);
+      renderRadarTags();
+      updateRadarBtn();
+      if (RAW_DATA) render(RAW_DATA, true);
+    }
+
+    function renderRadarTags() {
+      const box = document.getElementById("radar-tags");
+      if (!RADAR_WORDS.length) {
+        box.innerHTML = `<span style="font-size:0.82rem; color:var(--subtle);">Nessuna parola chiave attiva.</span>`;
+        return;
+      }
+      box.innerHTML = "";
+      RADAR_WORDS.forEach(w => {
+        const chip = document.createElement("span");
+        chip.className = "radar-chip";
+        chip.innerHTML = `${w} <button onclick="removeRadarKeyword('${w.replace(/'/g, "\\'")}')">&times;</button>`;
+        box.appendChild(chip);
+      });
+    }
+
+    updateRadarBtn();
+
+    // --- IMMAGINI FALLBACK ---
     function getFallbackImage(cat) {
       const cfg = CATEGORIES[cat] || { label: "News", color: "#38bdf8" };
       const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500">
@@ -649,11 +981,28 @@
       document.getElementById("btn-clean").classList.toggle("active", !show);
     }
 
+    // --- FILTRI & SALVATI ---
     function filterCategory(cat, btn) {
-      clearSearch();
+      CURRENT_CAT = cat;
+      clearSearch(true);
       document.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
       if (btn) btn.classList.add("active");
 
+      const normalView = document.getElementById("normal-view");
+      const savedContainer = document.getElementById("saved-container");
+
+      if (cat === "saved") {
+        normalView.style.display = "none";
+        savedContainer.style.display = "block";
+        renderSavedView();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
+
+      savedContainer.style.display = "none";
+      normalView.style.display = "block";
+
+      const briefBox = document.getElementById("daily-brief-box");
       const topSection = document.getElementById("top-container");
       const breakingSection = document.getElementById("breaking-container");
       const sectionsGrid = document.getElementById("sections-grid");
@@ -663,11 +1012,13 @@
         sectionsGrid.classList.remove("single-view");
         sectionsLabel.style.display = "block";
         topSection.style.display = "block";
+        if (RAW_DATA && RAW_DATA.daily_summary) briefBox.style.display = "block";
         if (breakingSection.innerHTML.trim()) breakingSection.style.display = "block";
         document.querySelectorAll(".section-box").forEach(box => box.style.display = "flex");
       } else {
         sectionsGrid.classList.add("single-view");
         sectionsLabel.style.display = "none";
+        briefBox.style.display = "none";
         topSection.style.display = "none";
         breakingSection.style.display = "none";
         document.querySelectorAll(".section-box").forEach(box => {
@@ -677,6 +1028,33 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+    function renderSavedView() {
+      const grid = document.getElementById("saved-grid");
+      grid.innerHTML = "";
+      if (!SAVED_ITEMS.length) {
+        grid.innerHTML = `<div class="status-box" style="grid-column: 1 / -1;">Non hai ancora salvato nessun articolo. Tocca ☆ su qualsiasi notizia per leggerla più tardi.</div>`;
+        return;
+      }
+      SAVED_ITEMS.forEach(item => {
+        const cfg = CATEGORIES[item.category] || { label: item.category, icon: "📰" };
+        const card = document.createElement("div");
+        card.className = "search-card";
+        card.innerHTML = `
+          <img class="thumb" src="${safeImg(item)}" alt="" loading="lazy" onerror="this.src='${getFallbackImage(item.category)}'" />
+          <div class="item-body">
+            <div class="item-title"><span class="micro-tag">${cfg.icon} ${cfg.label}</span>${item.title}</div>
+            <div class="item-footer">
+              <span class="item-source">${item.source}</span>
+              <button class="bm-btn saved" data-url="${item.url}" title="Rimuovi">🔖</button>
+            </div>
+          </div>`;
+        card.querySelector(".bm-btn").onclick = (e) => toggleSaveItem(item, e);
+        card.onclick = () => openModal(item, card);
+        grid.appendChild(card);
+      });
+    }
+
+    // --- RICERCA ---
     const searchInput = document.getElementById("search-input");
     const searchClear = document.getElementById("search-clear");
 
@@ -686,11 +1064,13 @@
 
       if (!q) {
         document.getElementById("search-results-container").style.display = "none";
-        document.getElementById("normal-view").style.display = "block";
+        if (CURRENT_CAT === "saved") document.getElementById("saved-container").style.display = "block";
+        else document.getElementById("normal-view").style.display = "block";
         return;
       }
 
       document.getElementById("normal-view").style.display = "none";
+      document.getElementById("saved-container").style.display = "none";
       document.getElementById("search-results-container").style.display = "block";
 
       const matches = ALL_ITEMS.filter(item =>
@@ -712,26 +1092,39 @@
       matches.forEach(item => {
         const cfg = CATEGORIES[item.category] || { label: item.category, icon: "📰" };
         const card = document.createElement("div");
-        card.className = "search-card";
+        card.className = "search-card" + (READ_URLS.has(item.url) ? " is-read" : "");
         card.innerHTML = `
           <img class="thumb" src="${safeImg(item)}" alt="" loading="lazy" onerror="this.src='${getFallbackImage(item.category)}'" />
           <div class="item-body">
             <div class="item-title"><span class="micro-tag">${cfg.icon} ${cfg.label}</span>${item.title}</div>
             <div class="item-source">${item.source}</div>
           </div>`;
-        card.onclick = () => openModal(item);
+        card.onclick = () => openModal(item, card);
         grid.appendChild(card);
       });
     });
 
-    function clearSearch() {
+    function clearSearch(skipRestore) {
       searchInput.value = "";
       searchClear.style.display = "none";
       document.getElementById("search-results-container").style.display = "none";
-      document.getElementById("normal-view").style.display = "block";
+      if (!skipRestore) {
+        if (CURRENT_CAT === "saved") document.getElementById("saved-container").style.display = "block";
+        else document.getElementById("normal-view").style.display = "block";
+      }
     }
 
-    function openModal(item) {
+    // --- MODALE BRIEFING + CONDIVIDI + SALVA ---
+    function updateModalSaveBtn() {
+      if (!CURRENT_MODAL_ITEM) return;
+      const saved = isSaved(CURRENT_MODAL_ITEM.url);
+      document.getElementById("modal-save").textContent = saved ? "🔖 Salvato" : "☆ Salva";
+    }
+
+    function openModal(item, sourceEl) {
+      CURRENT_MODAL_ITEM = item;
+      markAsRead(item.url, sourceEl);
+
       const catInfo = CATEGORIES[item.category] || { label: item.category };
       const imgEl = document.getElementById("modal-img");
       imgEl.src = safeImg(item);
@@ -756,11 +1149,31 @@
       }
 
       document.getElementById("modal-link").href = item.url;
+      document.getElementById("modal-share").textContent = "📤 Condividi";
+      updateModalSaveBtn();
       document.getElementById("modal-backdrop").classList.add("open");
     }
 
+    async function shareCurrentItem() {
+      if (!CURRENT_MODAL_ITEM) return;
+      const { title, url } = CURRENT_MODAL_ITEM;
+      if (navigator.share) {
+        try { await navigator.share({ title, url }); return; } catch {}
+      }
+      try {
+        await navigator.clipboard.writeText(`${title}\n${url}`);
+        document.getElementById("modal-share").textContent = "✅ Link copiato!";
+      } catch {
+        window.open(`https://wa.me/?text=${encodeURIComponent(title + " " + url)}`, "_blank");
+      }
+    }
+
+    function toggleSaveCurrentItem() {
+      if (CURRENT_MODAL_ITEM) toggleSaveItem(CURRENT_MODAL_ITEM);
+    }
+
     function closeModal() { document.getElementById("modal-backdrop").classList.remove("open"); }
-    document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") { closeModal(); closeRadarModal(); } });
 
     function formatDate(iso) {
       if (!iso) return "";
@@ -770,7 +1183,9 @@
       });
     }
 
-    function render(data) {
+    // --- RENDER PRINCIPALE ---
+    function render(data, isRerender = false) {
+      RAW_DATA = data;
       document.getElementById("status-box").style.display = "none";
       document.getElementById("updated-at").textContent = formatDate(data.updated_at);
 
@@ -780,20 +1195,34 @@
       Object.values(data.sections || {}).forEach(arr => ALL_ITEMS.push(...arr));
       Object.values(data.flash || {}).forEach(arr => ALL_ITEMS.push(...arr));
 
-      const filterBar = document.getElementById("filter-bar");
-      Object.entries(CATEGORIES).forEach(([key, cfg]) => {
-        const btn = document.createElement("button");
-        btn.className = "pill";
-        btn.textContent = `${cfg.icon} ${cfg.label}`;
-        btn.onclick = () => filterCategory(key, btn);
-        filterBar.appendChild(btn);
-      });
+      if (!isRerender) {
+        const filterBar = document.getElementById("filter-bar");
+        Object.entries(CATEGORIES).forEach(([key, cfg]) => {
+          const btn = document.createElement("button");
+          btn.className = "pill";
+          btn.dataset.cat = key;
+          btn.textContent = `${cfg.icon} ${cfg.label}`;
+          btn.onclick = () => filterCategory(key, btn);
+          filterBar.appendChild(btn);
+        });
+      }
 
+      // Briefing 30 secondi
+      const briefBox = document.getElementById("daily-brief-box");
+      if (data.daily_summary) {
+        document.getElementById("daily-brief-text").textContent = data.daily_summary;
+        if (CURRENT_CAT === "all") briefBox.style.display = "block";
+      } else {
+        briefBox.style.display = "none";
+      }
+
+      // Breaking
+      const breakingContainer = document.getElementById("breaking-container");
+      breakingContainer.innerHTML = "";
       if (data.breaking) {
         const b = data.breaking;
-        const container = document.getElementById("breaking-container");
-        container.style.display = "block";
-        container.innerHTML = `
+        if (CURRENT_CAT === "all") breakingContainer.style.display = "block";
+        breakingContainer.innerHTML = `
           <div class="breaking-card">
             <div class="breaking-img-wrap">
               <img src="${safeImg(b)}" alt="" onerror="this.src='${getFallbackImage(b.category)}'" />
@@ -805,32 +1234,42 @@
               <div class="meta-row"><span>${b.source}</span><span>Apri Briefing &rarr;</span></div>
             </div>
           </div>`;
-        container.querySelector(".breaking-card").onclick = () => openModal(b);
+        const bCard = breakingContainer.querySelector(".breaking-card");
+        bCard.onclick = () => openModal(b, bCard);
       }
 
+      // Top Stories
       const topGrid = document.getElementById("top-grid");
+      topGrid.innerHTML = "";
       if (data.top_stories && data.top_stories.length) {
-        document.getElementById("top-container").style.display = "block";
+        if (CURRENT_CAT === "all") document.getElementById("top-container").style.display = "block";
         data.top_stories.forEach(item => {
           const catInfo = CATEGORIES[item.category] || { label: item.category };
+          const hit = matchesRadar(item);
           const card = document.createElement("article");
-          card.className = "top-card";
+          card.className = "top-card" + (READ_URLS.has(item.url) ? " is-read" : "") + (hit ? " radar-hit" : "");
           card.innerHTML = `
             <div class="top-img-wrap">
               <img src="${safeImg(item)}" alt="" loading="lazy" onerror="this.src='${getFallbackImage(item.category)}'" />
               <span class="cat-badge">${catInfo.label}</span>
             </div>
             <div class="top-content">
-              <h3 class="top-title">${item.title}</h3>
+              <h3 class="top-title">${hit ? '<span class="radar-badge">📡 RADAR</span>' : ''}${item.title}</h3>
               <p class="top-summary">${item.summary || ""}</p>
-              <div class="meta-row"><span>${item.source}</span><span>Briefing &rarr;</span></div>
+              <div class="meta-row">
+                <span>${item.source}</span>
+                <button class="bm-btn" data-url="${item.url}">☆</button>
+              </div>
             </div>`;
-          card.onclick = () => openModal(item);
+          card.querySelector(".bm-btn").onclick = (e) => toggleSaveItem(item, e);
+          card.onclick = () => openModal(item, card);
           topGrid.appendChild(card);
         });
       }
 
+      // Sezioni + Flusso Flash
       const sectionsGrid = document.getElementById("sections-grid");
+      sectionsGrid.innerHTML = "";
       document.getElementById("sections-container").style.display = "block";
 
       Object.entries(CATEGORIES).forEach(([key, cfg]) => {
@@ -841,6 +1280,7 @@
         const box = document.createElement("div");
         box.className = "section-box";
         box.dataset.cat = key;
+        if (CURRENT_CAT !== "all" && CURRENT_CAT !== key) box.style.display = "none";
 
         const totalCount = items.length + flashItems.length;
         const header = document.createElement("div");
@@ -851,17 +1291,23 @@
         const list = document.createElement("div");
         list.className = "news-list";
         items.forEach(item => {
+          const hit = matchesRadar(item);
           const row = document.createElement("div");
-          row.className = "news-item";
+          row.className = "news-item" + (READ_URLS.has(item.url) ? " is-read" : "") + (hit ? " radar-hit" : "");
           const tagHtml = item.tag ? `<span class="micro-tag">${item.tag}</span>` : "";
+          const radarHtml = hit ? `<span class="radar-badge">📡</span>` : "";
           row.innerHTML = `
             <img class="thumb" src="${safeImg(item)}" alt="" loading="lazy" onerror="this.src='${getFallbackImage(key)}'" />
             <div class="item-body">
-              <div class="item-title">${tagHtml}${item.title}</div>
+              <div class="item-title">${radarHtml}${tagHtml}${item.title}</div>
               <div class="item-summary">${item.summary || ""}</div>
-              <div class="item-source">${item.source}</div>
+              <div class="item-footer">
+                <span class="item-source">${item.source}</span>
+                <button class="bm-btn" data-url="${item.url}">☆</button>
+              </div>
             </div>`;
-          row.onclick = () => openModal(item);
+          row.querySelector(".bm-btn").onclick = (e) => toggleSaveItem(item, e);
+          row.onclick = () => openModal(item, row);
           list.appendChild(row);
         });
         box.appendChild(list);
@@ -877,12 +1323,21 @@
 
           const initialVisible = 4;
           flashItems.forEach((fItem, idx) => {
+            const hit = matchesRadar(fItem);
             const a = document.createElement("a");
-            a.className = "flash-item" + (idx >= initialVisible ? " hidden-flash" : "");
+            a.className = "flash-item" + (idx >= initialVisible ? " hidden-flash" : "") +
+                          (READ_URLS.has(fItem.url) ? " is-read" : "") + (hit ? " radar-hit" : "");
             a.href = fItem.url;
             a.target = "_blank";
             a.rel = "noopener noreferrer";
-            a.innerHTML = `<span class="flash-title">${fItem.title}</span><span class="flash-src">${fItem.source}</span>`;
+            a.innerHTML = `
+              <span class="flash-title">${hit ? '<span class="radar-badge">📡</span>' : ''}${fItem.title}</span>
+              <div class="flash-bottom">
+                <span class="flash-src">${fItem.source}</span>
+                <button class="bm-btn" data-url="${fItem.url}">☆</button>
+              </div>`;
+            a.querySelector(".bm-btn").onclick = (e) => { e.preventDefault(); toggleSaveItem(fItem, e); };
+            a.onclick = () => markAsRead(fItem.url, a);
             flashList.appendChild(a);
           });
           box.appendChild(flashList);
@@ -909,6 +1364,8 @@
 
         sectionsGrid.appendChild(box);
       });
+
+      updateSavedUI();
     }
 
     async function init() {
