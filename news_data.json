@@ -1,133 +1,165 @@
 {
-  "updated_at": "2026-12-31T14:42:46.556057+00:00",
-  "daily_summary": "La giornata odierna si apre con forti tensioni geopolitiche in Medio Oriente e crescenti timori per i mercati energetici legati alla situazione nello Stretto di Hormuz. Nel frattempo, il mondo dello sport celebra le grandi classiche di fine anno con i trionfi nell'atletica leggera, mentre si registrano importanti novità nel tech e nel mercato cinematografico internazionale. I mercati finanziari e le borse europee archiviano l'ultima seduta del 2026 tra prudenza e rialzi del settore petrolifero.",
+  "updated_at": "2026-12-31T23:43:09.499310+00:00",
+  "daily_summary": "La giornata odierna vede forti tensioni geopolitiche ed economiche, con Donald Trump che innalza i dazi sulle auto canadesi al 35% e i mercati finanziari scossi dal rialzo del greggio dopo gli incidenti a Hormuz. Nel settore tecnologico e della sicurezza digitale, A2A Energia conferma un grave furto di dati tramite IA, mentre l'attualità sportiva e calcistica si infiamma con le trattative di calciomercato invernale e gli ultimi preparativi per il ritorno in campo in Serie A. Il mondo dello spettacolo e delle serie TV saluta il 2026 con bilanci importanti e grandi attese per le produzioni in arrivo nel nuovo anno.",
   "breaking": null,
   "top_stories": [
     {
-      "id": 22,
-      "title": "L'Iran lancia avvertimenti mentre Trump valuta attacchi a causa delle tensioni petrolifere",
-      "summary": "Il greggio registra un balzo superiore al 6% dopo le notizie secondo cui il presidente degli Stati Uniti avrebbe discusso di nuove operazioni militari.",
+      "id": 12,
+      "title": "Trump alza i dazi sulle auto canadesi al 35%",
+      "summary": "Il presidente degli Stati Uniti Donald Trump ha aumentato al 35% le tariffe doganali su auto e componentistica provenienti dal Canada. Il premier canadese ha definito la misura ingiustificata e dannosa per l'intero settore nordamericano.",
       "bullets": [
-        "L'Iran si dichiara pronto allo scontro dopo le recenti riunioni a Washington.",
-        "I prezzi del petrolio e del gas naturale subiscono forti rincari sui mercati internazionali.",
-        "Crescono le preoccupazioni globali per la stabilità geopolitica nell'area mediorientale."
+        "Decisione che inasprisce la guerra commerciale in Nord America",
+        "Tariffe portate dal 25% al 35% su veicoli e parti staccate",
+        "Preoccupazione di Ottawa per le pesanti ricadute industriali"
       ],
       "category": "mondo",
       "tag": null,
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 12:33:17",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg"
+      "source": "ANSA Mondo",
+      "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_1a832072-c8d2-4ca2-a724-3f67de13de0e.html",
+      "published": "Thu, 31 Dec 2026 23:57:18",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/12/cb977d1d415b8f3144952bdbf79871ca.jpg"
     },
     {
-      "id": 53,
-      "title": "Gli Stati Uniti vietano l'importazione di auto cinesi almeno fino al 2042",
-      "summary": "Il presidente Trump ha firmato un blocco rigoroso per tutelare la sicurezza nazionale e l'occupazione interna.",
+      "id": 51,
+      "title": "A2A Energia conferma il furto di dati tramite intelligenza artificiale",
+      "summary": "Con due comunicazioni ufficiali, A2A Energia ha ammesso che gli hacker sono riusciti a violare e copiare un database aziendale sfruttando l'IA. Sottratti codici fiscali, contatti e persino gli IBAN degli eredi di clienti defunti.",
       "bullets": [
-        "La misura protegge l'industria automobilistica statunitense dalla concorrenza asiatica.",
-        "Il Dipartimento del Commercio potrà prolungare ulteriormente il divieto.",
-        "La decisione segna una stretta protezionistica senza precedenti nel settore."
+        "Conferma ufficiale da parte di A2A Energia sulla violazione",
+        "Utilizzo dell'intelligenza artificiale da parte dei pirati informatici",
+        "Esposti dati sensibili tra cui codici fiscali e coordinate bancarie"
       ],
       "category": "tech",
       "tag": null,
       "source": "DDay.it",
-      "url": "https://images.dday.it/XW01mmscM9WN_x7au0U-trPmkoIpTjpHwnA0qcOsxQY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60079/c9f2e3_trump_thumb.jpg",
-      "published": "2026-12-31T10:51:00+01:00",
-      "image": "https://images.dday.it/XW01mmscM9WN_x7au0U-trPmkoIpTjpHwnA0qcOsxQY/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60079/c9f2e3_trump_thumb.jpg"
+      "url": "https://images.dday.it/kgbkWa7B-hih27B7-Fccfp6ZS989P3ubh4vjm-6e-rM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/60082/ff84e8_a2a.jpg",
+      "published": "2026-12-31T16:55:00+01:00",
+      "image": "https://images.dday.it/kgbkWa7B-hih27B7-Fccfp6ZS989P3ubh4vjm-6e-rM/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/main_image/60082/ff84e8_a2a.jpg"
     },
     {
-      "id": 110,
-      "title": "Atletica: Nadia Battocletti cala il poker trionfando alla BOclassic",
-      "summary": "La fuoriclasse trentina conquista la sua quarta vittoria nella classica corsa di San Silvestro a Bolzano dopo una volata straordinaria.",
+      "id": 81,
+      "title": "Schizzano petrolio e gas dopo gli incidenti nello Stretto di Hormuz",
+      "summary": "I prezzi delle materie prime energetiche registrano un forte rialzo in seguito agli incidenti registrati nello Stretto di Hormuz. Il greggio Brent supera stabilmente la soglia degli 89 dollari al barile.",
       "bullets": [
-        "Battocletti domina la competizione al termine di una gara molto combattuta.",
-        "Yeman Crippa chiude quinto tra gli uomini dopo una sfortunata caduta.",
-        "L'evento chiude ufficialmente la stagione internazionale dell'atletica leggera."
+        "Forte tensione sui mercati energetici internazionali",
+        "Brent oltre i 89 dollari a causa dei timori sulle rotte",
+        "Prezzi del gas metano in forte crescita sopra i 66 euro"
       ],
-      "category": "sport",
-      "tag": "ALTRO",
-      "source": "ANSA Sport",
-      "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/31/atletica-battocletti-cala-il-poker-e-vince-la-sua-quarta-boclassic_2fdf3c3a-80eb-4272-90fe-2efd44da062a.html",
-      "published": "Thu, 31 Dec 2026 14:33:19",
-      "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/b49868163e5746d984a4d104c332357a.jpg"
-    },
-    {
-      "id": 210,
-      "title": "Il botteghino italiano vola nel 2026 superando i 696 milioni di dollari",
-      "summary": "Il mercato cinematografico italiano torna ai livelli pre-pandemia grazie al successo dei titoli locali e dei grandi blockbuster.",
-      "bullets": [
-        "Le presenze nelle sale cinematografiche superano gli 85 milioni di spettatori.",
-        "Il 2026 si conferma il miglior anno per il cinema in Italia dal 2016.",
-        "I film nazionali guidano la ripresa economica del settore."
-      ],
-      "category": "film",
+      "category": "finanza",
       "tag": null,
-      "source": "Variety Film",
-      "url": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
-      "published": "Thu, 31 Dec 2026 10:40:56",
-      "image": "https://variety.com/wp-content/uploads/2026/01/ZaloneBuen-Camino.jpg"
+      "source": "ANSA Economia",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/prosegue-il-balzo-del-greggio-e-del-gas-dopo-gli-incidenti-di-hormuz_3e38defc-a071-4806-acc9-35bac0dfee46.html",
+      "published": "Thu, 31 Dec 2026 14:23:46",
+      "image": "https://www.ansa.it/webimages/img_1280x720/2026/4/14/d38dd533470ddd4436205c644c7c3d3e.jpg"
+    },
+    {
+      "id": 195,
+      "title": "GTA VI domina le vendite natalizie con oltre 65 milioni di copie stimate",
+      "summary": "In attesa dei dati finanziari ufficiali di Take-Two Interactive, le stime di mercato indicano che Grand Theft Auto VI ha superato le 65 milioni di copie vendute durante il periodo delle festività natalizie.",
+      "bullets": [
+        "Risultato commerciale straordinario per l'atteso titolo di Rockstar",
+        "Oltre 65 milioni di copie stimate vendute a Natale",
+        "In attesa della conferma ufficiale nel prossimo report finanziario"
+      ],
+      "category": "videogiochi",
+      "tag": null,
+      "source": "IGN Italia",
+      "url": "https://it.ign.com/grand-theft-auto-vi/230080/gta-vi-domina-il-periodo-natalizio-si-stimano-oltre-65-milioni-di-copie-vendute",
+      "published": "Thu, 31 Dec 2026 10:30:27",
+      "image": "https://sm.ign.com/ign_it/screenshot/default/dg_qzdw.jpg"
     }
   ],
   "sections": {
     "mondo": [
       {
-        "id": 21,
-        "title": "Valanga in Kashmir: almeno 31 morti e decine di dispersi",
-        "summary": "Una massiccia valanga ha travolto un villaggio remoto nella regione, ostacolando le operazioni di soccorso.",
+        "id": 2,
+        "title": "Trasportato ai confini del mondo quantistico il più grande oggetto di mai realizzato",
+        "summary": "Un team di ricerca ha spostato ai confini della meccanica quantistica un cubetto di dimensioni paragonabili allo spessore di un capello umano. La scoperta aprirà nuove strade per studiare gli effetti della gravità.",
         "bullets": [
-          "Le squadre di emergenza continuano a cercare i dispersi nella valle isolata.",
-          "Il bilancio provvisorio parla di oltre trenta vittime confermate.",
-          "Le condizioni meteorologiche avverse complicano ulteriormente i soccorsi."
+          "Raggiunto un nuovo primato nella fisica quantistica",
+          "Utilizzato un oggetto grande quanto lo spessore di un capello",
+          "Aiuterà a comprendere meglio l'interazione con la gravità"
+        ],
+        "category": "mondo",
+        "tag": null,
+        "source": "ANSA",
+        "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/31/trasportato-ai-confini-del-mondo-quantistico-il-piu-grande-oggetto-di-sempre_1badc233-fbcf-474e-aee9-7f4895103d08.html",
+        "published": "Thu, 31 Dec 2026 08:10:17",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/924611c0fb3dbf9ec5313141cf87def6.jpg"
+      },
+      {
+        "id": 3,
+        "title": "Nasce Freenet 1.0, l'alternativa a internet completamente gestita dagli utenti",
+        "summary": "Ideata da Ian Clarke, la piattaforma decentralizzata Freenet 1.0 permette di navigare e utilizzare oltre 180 servizi senza la necessità di server centralizzati.",
+        "bullets": [
+          "Infrastruttura totalmente priva di server centrali",
+          "Creata da Ian Clarke per garantire maggiore autonomia",
+          "Già integrati oltre 180 servizi differenti"
+        ],
+        "category": "mondo",
+        "tag": null,
+        "source": "ANSA",
+        "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
+        "published": "Tue, 29 Dec 2026 18:41:52",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2024/3/15/fd1879ecc52034432b50bf3a524bc2af.jpg"
+      },
+      {
+        "id": 14,
+        "title": "Kiev denuncia tre morti e undici feriti per le violazioni russe della tregua",
+        "summary": "Le forze armate ucraine hanno reso noto che diversi attacchi condotti con droni e artiglieria da parte russa hanno causato tre vittime e undici feriti nonostante gli accordi.",
+        "bullets": [
+          "Nuovi attacchi registrati con l'impiego di droni",
+          "Bilancio pesante con tre morti e undici feriti",
+          "Denunciata la violazione sistematica della tregua"
+        ],
+        "category": "mondo",
+        "tag": null,
+        "source": "ANSA Mondo",
+        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+        "published": "Thu, 31 Dec 2026 21:30:35",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/29/7f0c9d0ec47211424f962098af323d78.jpg"
+      },
+      {
+        "id": 24,
+        "title": "Valanga travolge un villaggio in Kashmir: almeno 31 vittime e molti dispersi",
+        "summary": "Una massiccia valanga si è abbattuta su una remota vallata del Kashmir, seppellendo un intero villaggio. Le operazioni di soccorso e ricerca dei dispersi proseguono senza sosta.",
+        "bullets": [
+          "Tragedia in una zona isolata del Kashmir",
+          "Bilancio provvisorio di almeno 31 persone decedute",
+          "Squadre di soccorso al lavoro tra le difficoltà per i dispersi"
         ],
         "category": "mondo",
         "tag": null,
         "source": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 31 Dec 2026 13:29:33",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg"
-      },
-      {
-        "id": 23,
-        "title": "Russia e Ucraina scambiano centinaia di prigionieri mentre la tregua regge",
-        "summary": "Un nuovo scambio di prigionieri si è svolto con successo nel rispetto della tregua di Capodanno.",
-        "bullets": [
-          "Il cessate il fuoco concordato rimane stabile lungo la linea del fronte.",
-          "Centinaia di militari fanno ritorno nei rispettivi Paesi d'origine.",
-          "L'accordo rappresenta una rara pausa nei combattimenti degli ultimi mesi."
-        ],
-        "category": "mondo",
-        "tag": null,
-        "source": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 31 Dec 2026 11:25:36",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-      },
-      {
-        "id": 11,
-        "title": "Uomo fermato dopo aver urlato 'Allah akbar' nella cattedrale di Strasburgo",
-        "summary": "Momenti di tensione nel centro storico con l'immediata evacuazione dell'edificio religioso.",
-        "bullets": [
-          "Le forze dell'ordine sono intervenute tempestivamente bloccando il sospetto.",
-          "Diverse strade limitrofe sono state transennate per ragioni di sicurezza.",
-          "Non si registrano feriti gravi o danni strutturali alla cattedrale."
-        ],
-        "category": "mondo",
-        "tag": null,
-        "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/uomo-fermato-dopo-aver-gridato-allah-akbar-nella-cattedrale-di-strasburgo_25a2bb38-f218-4385-9273-0e84dea6670a.html",
-        "published": "Thu, 31 Dec 2026 15:40:44",
-        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/294b7adb78153976dafadd6a06cca44b.jpg"
+        "published": "Thu, 31 Dec 2026 17:53:40",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
       }
     ],
     "tech": [
       {
         "id": 52,
-        "title": "Firefox guadagna oltre 8 milioni di utenti in Europa grazie al DMA",
-        "summary": "Mozilla registra una crescita significativa nel mercato dei browser nel territorio europeo.",
+        "title": "Gigafactory europee dell'AI: l'Italia punta su Domyn, il consorzio TIM-Poste-Leonardo si ritira",
+        "summary": "Germania, Italia, Spagna e Portogallo presentano le candidature per le infrastrutture europee dedicate all'intelligenza artificiale. Il consorzio italiano rinuncia per motivi di sostenibilità economica.",
         "bullets": [
-          "Il Digital Markets Act favorisce la concorrenza tra i browser nel continente.",
-          "Firefox raggiunge una quota di mercato del 5% in Europa.",
-          "L'amministratore delegato sottolinea l'importanza di informare gli utenti sulle alternative."
+          "Candidature aperte in diversi paesi europei per l'AI",
+          "L'Italia inserita in lista con il progetto Domyn",
+          "Il consorzio pubblico-privato fa un passo indietro"
+        ],
+        "category": "tech",
+        "tag": null,
+        "source": "DDay.it",
+        "url": "https://images.dday.it/qhtZ7GGEah0fDMOdfERHqOqWLRQ5t7GOIUG2HIzAtLo/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60081/0b5d60_ue_thumb.jpg",
+        "published": "2026-12-31T11:27:00+01:00",
+        "image": "https://images.dday.it/qhtZ7GGEah0fDMOdfERHqOqWLRQ5t7GOIUG2HIzAtLo/w:329/h:256/rt:fill/plain/s3://dday-production/system/uploads/news/square_crop_img/60081/0b5d60_ue_thumb.jpg"
+      },
+      {
+        "id": 53,
+        "title": "Mozilla: 'Firefox ha guadagnato oltre 8 milioni di utenti grazie al DMA europeo'",
+        "summary": "Grazie alle nuove normative europee sui mercati digitali, il browser Firefox ha registrato un incremento significativo, raggiungendo il 5% di quota di mercato in Europa.",
+        "bullets": [
+          "Effetto positivo del Digital Markets Act per Mozilla",
+          "Oltre 8 milioni di nuovi utenti registrati in Europa",
+          "Quota di mercato europea superiore a quella statunitense"
         ],
         "category": "tech",
         "tag": null,
@@ -138,46 +170,62 @@
       },
       {
         "id": 61,
-        "title": "Samsung One UI 9.5 utilizzerà le email per gestire appuntamenti e prenotazioni",
-        "summary": "Il colosso sudcoreano punta su un'esperienza utente sempre più proattiva e intelligente.",
+        "title": "Allarme di uno sviluppatore Microsoft sull'impatto dell'intelligenza artificiale",
+        "summary": "Le riflessioni di un programmatore interno riaprono il dibattito sul ruolo dell'IA nello sviluppo software, tra la democratizzazione della scrittura del codice e la svalutazione delle competenze tecniche.",
         "bullets": [
-          "La nuova interfaccia analizzerà automaticamente la posta elettronica.",
-          "Gli eventi e le prenotazioni saranno salvati senza interventi manuali.",
-          "L'aggiornamento mira a semplificare la pianificazione quotidiana degli utenti."
+          "Riflessioni critiche dal mondo dello sviluppo software",
+          "Il dilemma tra automazione e svalutazione professionale",
+          "Il ruolo sempre più pervasivo dell'intelligenza artificiale"
         ],
         "category": "tech",
         "tag": null,
         "source": "HDblog",
-        "url": "https://www.hdblog.it/smartphone/articoli/n681742/one-ui-9-5-samsung-galaxy-ai-email-integrazione/",
-        "published": "Thu, 31 Dec 2026 15:35:00",
+        "url": "https://www.hdblog.it/microsoft/articoli/n681769/microsoft-sviluppatore-ai-programmazione-pericoli/",
+        "published": "Thu, 31 Dec 2026 20:10:00",
         "image": null
       },
       {
-        "id": 62,
-        "title": "Prezzi delle RAM in aumento nel 2027: rincari per smartphone e PC",
-        "summary": "Le previsioni di mercato per il prossimo anno prospettano costi più elevati per i componenti hardware.",
+        "id": 63,
+        "title": "Prime tracce della PlayStation 6 nei driver grafici di AMD",
+        "summary": "I nuovi pacchetti di driver rilasciati da AMD contengono riferimenti espliciti e indizi sullo sviluppo della prossima generazione di console domestiche di casa Sony.",
         "bullets": [
-          "I produttori di dispositivi mobili e computer dovranno fare i conti con rincari generalizzati.",
-          "La domanda globale e la catena di approvvigionamento influenzano i costi di produzione.",
-          "Il settore tecnologico prevede margini di guadagno più stretti."
+          "Indizi sulla futura console Sony trovati nel codice",
+          "Coinvolgimento diretto di AMD nella progettazione",
+          "Lavori sulla GPU next-gen giudicati a buon punto"
         ],
         "category": "tech",
         "tag": null,
         "source": "HDblog",
-        "url": "https://www.hdblog.it/android/articoli/n681739/crisi-memorie-ram-rincari-smartphone-iphone-2027/",
-        "published": "Thu, 31 Dec 2026 15:01:00",
+        "url": "https://www.hdblog.it/sony/articoli/n681768/playstation-ps6-amd-gpu-leak-portatile-b0-sviluppo/",
+        "published": "Thu, 31 Dec 2026 19:50:00",
         "image": null
       }
     ],
     "finanza": [
       {
-        "id": 74,
-        "title": "Saipem si aggiudica un maxi contratto offshore da 3 miliardi in Africa",
-        "summary": "La società ha ottenuto un importante incarico di ingegneria e costruzione nell'Africa subsahariana.",
+        "id": 71,
+        "title": "Il family office di George Soros passa sotto il controllo della fondazione filantropica",
+        "summary": "Nuova mossa nella finanza americana: George Soros riorganizza la propria struttura patrimoniale e affida il controllo del family office alla rete filantropica di famiglia.",
         "bullets": [
-          "L'accordo prevede attività di tipo EPCI (Engineering, Procurement, Construction and Installation).",
-          "Il valore complessivo dell'operazione si attesta intorno ai 3 miliardi di dollari.",
-          "L'azienda consolida la propria presenza strategica nei mercati internazionali."
+          "Riorganizzazione strategica per la galassia Soros",
+          "Passaggio di consegne al settore filantropico",
+          "Modello innovativo per la gestione dei grandi patrimoni"
+        ],
+        "category": "finanza",
+        "tag": null,
+        "source": "Il Sole 24 Ore",
+        "url": "https://www.ilsole24ore.com/art/soros-family-office-finanziere-passa-sotto-fondazione-filatropica-AJxVhw0C",
+        "published": "Wed, 30 Dec 2026 15:35:00",
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/31/Immagini/Ritagli/2026-12-30T152208Z_1962850145_RC2FIPAPT7QT_RTRMADP_5_SOROS-FUND-MANAGEMENT-RESTRUCTURING-U27750146614HKF-1440x752@IlSole24Ore-Web.JPG"
+      },
+      {
+        "id": 74,
+        "title": "Saipem si aggiudica un maxi contratto offshore da 3 miliardi in Africa subsahariana",
+        "summary": "Importante commessa internazionale per Saipem, che ha firmato un accordo per attività di ingegneria e costruzione in Africa subsahariana dal valore complessivo di circa 3 miliardi di dollari.",
+        "bullets": [
+          "Nuovo contratto EPCI per la società italiana",
+          "Commessa dal valore di circa 3 miliardi di dollari",
+          "Progetto strategico nell'area subsahariana"
         ],
         "category": "finanza",
         "tag": null,
@@ -188,12 +236,12 @@
       },
       {
         "id": 75,
-        "title": "Il principe saudita Alwaleed cede azioni per 2 miliardi di dollari",
-        "summary": "La holding del principe ha ridotto le partecipazioni in colossi come Meta, Uber e Alibaba.",
+        "title": "La holding del principe saudita Alwaleed cede azioni per 2 miliardi di dollari",
+        "summary": "La holding di investimento del principe Alwaleed ha venduto pacchetti azionari di importanti colossi globali come Meta, Uber, Alibaba e Citigroup per riequilibrare il portafoglio.",
         "bullets": [
-          "La mossa rientra nelle normali strategie di riallocazione del portafoglio di investimenti.",
-          "Vendute quote anche in Citigroup e altre importanti società globali.",
-          "L'operazione non intacca la solidità finanziaria complessiva del gruppo."
+          "Operazione finanziaria multimilionaria in Medio Oriente",
+          "Cedute quote di Meta, Uber, Alibaba e Citigroup",
+          "Mossa coerente con le strategie di allocazione del capitale"
         ],
         "category": "finanza",
         "tag": null,
@@ -203,231 +251,327 @@
         "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/30/Immagini/Ritagli/AdobeStock_814637609-U80463534376OSq-1440x752@IlSole24Ore-Web.jpeg"
       },
       {
-        "id": 71,
-        "title": "Il family office di George Soros passa sotto il controllo della fondazione",
-        "summary": "Nuovo importante riassetto per la rete filantropica e finanziaria del noto investitore americano.",
+        "id": 82,
+        "title": "Proteste sindacali per il licenziamento via email di 40 lavoratori Logitech a Melfi",
+        "summary": "Dura presa di posizione di Uilm e Fismic dopo la decisione della Logitech di licenziare quaranta dipendenti dello stabilimento di Melfi attraverso una semplice comunicazione di posta elettronica.",
         "bullets": [
-          "La gestione del capitale viene integrata direttamente nelle strutture filantropiche.",
-          "L'operazione riflette i mutamenti del capitalismo moderno orientato al sociale.",
-          "Viene garantita la continuità delle attività e dei progetti futuri."
+          "Provvedimento aziendale contestato con forza dai sindacati",
+          "Quaranta lavoratori licenziati tramite email",
+          "Definito un atto di inaudita gravità sociale"
         ],
         "category": "finanza",
         "tag": null,
-        "source": "Il Sole 24 Ore",
-        "url": "https://www.ilsole24ore.com/art/soros-family-office-finanziere-passa-sotto-fondazione-filatropica-AJxVhw0C",
-        "published": "Wed, 30 Dec 2026 15:35:00",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2026/12/31/Immagini/Ritagli/2026-12-30T152208Z_1962850145_RC2FIPAPT7QT_RTRMADP_5_SOROS-FUND-MANAGEMENT-RESTRUCTURING-U27750146614HKF-1440x752@IlSole24Ore-Web.JPG"
+        "source": "ANSA Economia",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_a2168cd9-9e90-4d10-813c-098af87eca2f.html",
+        "published": "Thu, 31 Dec 2026 14:02:11",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/1/22/b2aeb69ad244893e9aace1593a9b038e.jpg"
       }
     ],
     "sport": [
       {
-        "id": 115,
-        "title": "Premier League: l'Arsenal allunga in vetta, successo per il Manchester United",
-        "summary": "I Gunners allungano a più sei sul City, mentre il Liverpool supera l'Aston Villa con gol di Chiesa.",
+        "id": 100,
+        "title": "Il tennis italiano cerca nuove certezze in vista della nuova stagione agonistica",
+        "summary": "Il movimento tennistico azzurro apre l'anno con grandi aspettative ma nuove sfide, tra la crescita di Musetti, la ricerca di continuità per Cobolli e i problemi fisici da monitorare per Berrettini.",
         "bullets": [
-          "L'Arsenal consolida il primo posto in classifica dopo gli ultimi risultati.",
-          "Il Manchester United continua la sua marcia positiva in campionato.",
-          "Federico Chiesa protagonista con una rete nella vittoria dei Reds."
+          "Tennis italiano protagonista ma in fase di rinnovamento",
+          "Musetti e Cobolli chiamati a un ruolo da protagonisti",
+          "Condizioni fisiche da valutare per Matteo Berrettini"
+        ],
+        "category": "sport",
+        "tag": "TENNIS",
+        "source": "OA Sport",
+        "url": "https://www.oasport.it/2026/12/litalia-cerca-una-nuova-stabilita-in-attesa-di-sinner-musetti-al-bivio-cobolli-per-la-riconferma-gli-acciacchi-di-berrettini/",
+        "published": "Thu, 31 Dec 2026 18:33:44",
+        "image": "https://www.oasport.it/wp-content/uploads/2026/11/Lorenzo-Musetti-IPA-Sport-3.jpg"
+      },
+      {
+        "id": 110,
+        "title": "Real Madrid, tegola tra i pali: infortunio alla caviglia per Thibaut Courtois",
+        "summary": "Il portiere belga del Real Madrid si è fermato a causa di un problema alla caviglia e dovrà osservare uno stop di circa tre settimane, saltando impegni chiave tra Liga e coppe.",
+        "bullets": [
+          "Problema fisico riscontrato dal portiere del Real Madrid",
+          "Stop stimato in circa tre settimane per distorsione",
+          "Rischio di saltare diversi match decisivi in stagione"
         ],
         "category": "sport",
         "tag": "CALCIO",
         "source": "ANSA Sport",
-        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/30/premier-larsenal-allunga-in-testa-lo-united-vince-ancora_99a58cf2-6786-4a09-8f46-05ea91e03555.html",
-        "published": "Wed, 30 Dec 2026 23:45:25",
-        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/70ba75cf1b108fd8410eee5bd404c6e1.jpg"
+        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-real-perde-coutois-per-tre-settimane-infortunio-alla-caviglia_f91409c5-d783-455f-8940-d54945ef5d5d.html",
+        "published": "Thu, 31 Dec 2026 17:25:26",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/31/8a7a85510d7bde43a381eb13d714a863.jpg"
       },
       {
-        "id": 100,
-        "title": "Lorenzo Brunier e Francesca Calvauna trionfano alla We Run Rome",
-        "summary": "I due atleti hanno dominato la tradizionale corsa podistica di San Silvestro per le vie della Capitale.",
+        "id": 116,
+        "title": "Il Napoli ufficializza l'acquisto del centrocampista brasiliano André",
+        "summary": "Il club partenopeo ha annunciato l'ingaggio a titolo definitivo del giovane talento brasiliano André, pronto a mettersi a disposizione dello staff tecnico e a rinforzare la mediana.",
         "bullets": [
-          "Grande partecipazione di pubblico e atleti lungo il percorso romano.",
-          "La classica di fine anno si conferma un appuntamento imperdibile per gli appassionati.",
-          "Ottimi tempi registrati dai vincitori sul traguardo."
+          "Primo colpo di mercato ufficializzato dal Napoli",
+          "Arriva a titolo definitivo il mediano brasiliano",
+          "Giocatore subito a disposizione per il campionato"
+        ],
+        "category": "sport",
+        "tag": "CALCIO",
+        "source": "ANSA Sport",
+        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-il-napoli-ufficializza-lacquisto-di-andre_79afe1ea-f0bf-43f7-a6b1-5ad77acc9001.html",
+        "published": "Thu, 31 Dec 2026 16:12:27",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/6236e5e6e97eee88c22c4ce88bdc6e10.jpg"
+      },
+      {
+        "id": 102,
+        "title": "Volley femminile, le prime indicazioni di Julio Velasco in vista dei Mondiali",
+        "summary": "Il commissario tecnico della Nazionale femminile di pallavolo comincia a tracciare la strada e a valutare i profili migliori in vista dei prossimi appuntamenti iridati.",
+        "bullets": [
+          "Programmazione mirata per i prossimi impegni mondiali",
+          "Monitoraggio costante del campionato da parte del CT",
+          "Possibili novità e giovani interessanti nel gruppo azzurro"
         ],
         "category": "sport",
         "tag": "ALTRO",
         "source": "OA Sport",
-        "url": "https://www.oasport.it/2026/12/lorenzo-brunier-e-francesca-calvauna-vincono-la-we-run-rome-risultati-e-classifiche-della-classica-nella-capitale/",
-        "published": "Thu, 31 Dec 2026 13:58:01",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/12/we-rune-rome-e1798725404105.jpg"
-      },
-      {
-        "id": 116,
-        "title": "Djokovic elogia Musetti: \"Ha giocato in modo incredibile, meritava di vincere\"",
-        "summary": "Il campione serbo ha speso parole d'elogio per il tennista italiano al termine di una sfida intensa.",
-        "bullets": [
-          "Djokovic riconosce i grandi meriti tecnici e agonistici dell'avversario.",
-          "Il tennista serbo esprime il desiderio di tornare a competere nel prossimo anno.",
-          "Lorenzo Musetti continua la sua crescita nel ranking internazionale."
-        ],
-        "category": "sport",
-        "tag": "TENNIS",
-        "source": "ANSA Sport",
-        "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/djokovic-lorenzo-ha-giocato-in-modo-incredibile-meritava-di-vincere_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
-        "published": "Thu, 31 Dec 2026 12:27:09",
-        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/82e6e4e2c85d8d5b549594435c0168f2.jpg"
+        "url": "https://www.oasport.it/2026/12/volley-femminile-le-possibili-convocate-di-velasco-verso-i-mondiali-2027-alcune-novita-in-arrivo/",
+        "published": "Thu, 31 Dec 2026 18:31:31",
+        "image": "https://www.oasport.it/wp-content/uploads/2026/12/Nicole-Piomboni-27.12.2026-scaled.jpg"
       }
     ],
     "basket": [
       {
         "id": 125,
-        "title": "Sasha Vezenkov eletto MVP del Round 20 in EuroLeague",
-        "summary": "Il fuoriclasse dell'Olympiacos stabilisce un nuovo record storico nella massima competizione europea.",
+        "title": "LBA Serie A, spicca il big match domenicale tra Napoli e Virtus Bologna",
+        "summary": "Il campionato di Serie A di pallacanestro propone una sfida di altissimo livello tra Napoli Basketball e la Virtus Costa Bologna, trasmessa in diretta televisiva.",
         "bullets": [
-          "Vezenkov conquista il ventesimo riconoscimento in carriera.",
-          "Superato il precedente primato detenuto da Larkin.",
-          "Il giocatore si conferma uno dei protagonisti assoluti della stagione."
-        ],
-        "category": "basket",
-        "tag": "EUROLEGA",
-        "source": "Sportando",
-        "url": "https://sportando.basketball/sasha-vezenkov-mvp-del-round-20-superato-larkin-e-record-nella-storia-delleuroleague/",
-        "published": "Thu, 31 Dec 2026 12:00:00",
-        "image": "https://sportando.basketball/wp-content/uploads/sites/5/2026/12/EL_R20_THUMB.webp"
-      },
-      {
-        "id": 120,
-        "title": "PAOK Salonicco, ufficiale l'ingaggio di Omer Yurtseven fino al 2029",
-        "summary": "Il centro turco si unisce al club ellenico e sarà presto a disposizione di coach Andrea Trinchieri.",
-        "bullets": [
-          "L'accordo pluriennale blindare il giocatore fino al 2029.",
-          "Il pivot è atteso a Salonicco per iniziare i nuovi allenamenti.",
-          "Rinforzo di altissimo profilo per il roster allenato dal tecnico italiano."
-        ],
-        "category": "basket",
-        "tag": "EUROLEGA",
-        "source": "Sportando",
-        "url": "https://sportando.basketball/paok-ufficiale-omer-yurtseven-contratto-fino-al-2029/",
-        "published": "Thu, 31 Dec 2026 14:13:57",
-        "image": "https://sportando.basketball/wp-content/uploads/sites/5/2026/12/Ha3TWFnWMAAwKmj.jpg"
-      },
-      {
-        "id": 121,
-        "title": "Tezenis Verona, tesserato ufficialmente l'esterno Tazé Moore",
-        "summary": "Il club scaligero rinforza la squadra in vista della quattordicesima giornata di Serie A.",
-        "bullets": [
-          "Il giocatore è pronto a scendere in campo per dare il suo contributo.",
-          "La società punta su di lui per migliorare la classifica in campionato.",
-          "Il tesseramento è stato completato in tempo utile per il prossimo impegno."
+          "Anticipo e big match della giornata di campionato",
+          "Scontro d'alta quota tra Napoli e Virtus Bologna",
+          "Copertura televisiva estesa su piattaforme multiple"
         ],
         "category": "basket",
         "tag": "SERIE A",
         "source": "Sportando",
-        "url": "https://sportando.basketball/tezenis-verona-ufficiale-il-tesseramento-di-taze-moore/",
-        "published": "Thu, 31 Dec 2026 14:11:55",
-        "image": "https://sportando.basketball/wp-content/uploads/sites/5/2026/12/POST_WELCOME-TAZE-MOORE-scaled-1.jpg"
+        "url": "https://sportando.basketball/napoli-basketball-virtus-bologna-26-27/",
+        "published": "Thu, 31 Dec 2026 17:45:00",
+        "image": "https://sportando.basketball/wp-content/uploads/sites/5/2026/12/Jasmin-Repesa-1-1.jpg"
+      },
+      {
+        "id": 129,
+        "title": "Olimpia Milano e Varese aprono il turno di Serie A nel derby numero 194",
+        "summary": "Tutto pronto al Forum per il classico confronto tra l'Armani Olimpia Milano e la Openjobmetis Varese, match storico che inaugura ufficialmente la quattordicesima giornata di campionato.",
+        "bullets": [
+          "La sfida numero 194 tra le due storiche rivali",
+          "Match inaugurale della quattordicesima giornata",
+          "Grande attesa dei tifosi per il classico lombardo"
+        ],
+        "category": "basket",
+        "tag": "SERIE A",
+        "source": "Sportando",
+        "url": "https://sportando.basketball/olimpia-milano-pallacanestro-varese-lba-26-27/",
+        "published": "Thu, 31 Dec 2026 17:00:00",
+        "image": "https://sportando.basketball/wp-content/uploads/sites/5/2026/12/Luca-Banchi-1-3.jpg"
+      },
+      {
+        "id": 126,
+        "title": "Barcellona in Eurolega: panchina a rischio per Aleksander Sekulic",
+        "summary": "La dirigenza del club catalano valuta con cautela il futuro del tecnico Sekulic, con Galbiati e Sfairopoulos indicati come possibili alternative in vista della delicata sfida di Eurolega.",
+        "bullets": [
+          "Posizione del coach del Barcellona sotto esame",
+          "Riflessioni aperte all'interno della dirigenza",
+          "Prossimi impegni europei decisivi per la conferma"
+        ],
+        "category": "basket",
+        "tag": "EUROLEGA",
+        "source": "Sportando",
+        "url": "https://sportando.basketball/mundo-deportivo-barcellona-aleksander-sekulic-resta-in-bilico-galbiati-e-sfairopoulos-i-principali-candidati/",
+        "published": "Thu, 31 Dec 2026 17:37:34",
+        "image": "https://sportando.basketball/wp-content/uploads/sites/5/2026/12/Aleksander-Sekulic-.jpg"
+      },
+      {
+        "id": 120,
+        "title": "NBA, il programma completo delle sfide per salutare l'anno",
+        "summary": "La notte della pallacanestro americana regala agli appassionati un ricco palinsesto di incontri per festeggiare la fine dell'anno, dai match pomeridiani fino ai duelli della notte.",
+        "bullets": [
+          "Palinsesto ricchissimo di partite nella notte NBA",
+          "Sfide di cartello per gli appassionati di pallacanestro",
+          "Programma spalmato su diversi fusi orari"
+        ],
+        "category": "basket",
+        "tag": "NBA",
+        "source": "Sportando",
+        "url": "https://sportando.basketball/nba-nove-partite-per-salutare-il-2026-si-parte-alle-19-con-hornets-spurs/",
+        "published": "Thu, 31 Dec 2026 19:00:00",
+        "image": "https://sportando.basketball/wp-content/uploads/sites/5/2026/12/Ha4KuDrXsAAHI1C.jpg"
       }
     ],
     "juventus": [
       {
-        "id": 140,
-        "title": "Dorgu alla Juventus, il Manchester United chiude per ora alla cessione",
-        "summary": "Il club inglese non apre al trasferimento dell'esterno, allontanando temporaneamente la pista bianconera.",
+        "id": 130,
+        "title": "Juventus, massima allerta per la trasferta di Bologna e le incursioni di Pobega",
+        "summary": "I bianconeri preparano la difficile sfida del Dall'Ara contro il Bologna, ponendo particolare attenzione alle caratteristiche tattiche della formazione emiliana e agli inserimenti dei centrocampisti.",
         "bullets": [
-          "La dirigenza dei Red Devils ritiene il giocatore incedibile nella sessione attuale.",
-          "La Juventus continua comunque a monitorare la situazione di mercato.",
-          "L'affare si complica notevolmente per la sessione invernale."
-        ],
-        "category": "juventus",
-        "tag": null,
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/dorgu-alla-juventus-manchester-united-posizione-mercato/",
-        "published": "Thu, 31 Dec 2026 14:06:44",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/09/dorgu.jpg"
-      },
-      {
-        "id": 141,
-        "title": "Woltemade nel mirino del Bayern Monaco: la Juventus rischia la concorrenza",
-        "summary": "Il club tedesco insidia la permanenza in bianconero del talentuoso attaccante tedesco.",
-        "bullets": [
-          "Woltemade ha impressionato positivamente con una crescita costante a Torino.",
-          "Il Bayern monitora attentamente le prestazioni del giocatore per l'estate.",
-          "La società bianconera lavora per blindare il proprio gioiello."
-        ],
-        "category": "juventus",
-        "tag": null,
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/woltemade-juve-mercato-ultime-dettagli/",
-        "published": "Thu, 31 Dec 2026 13:25:16",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/Woltemade-Kolo-Muani-Roma-Juve.jpg"
-      },
-      {
-        "id": 136,
-        "title": "Yildiz ritrova la forma migliore: Spalletti valuta il suo impiego contro il Bologna",
-        "summary": "Il giovane talento turco punta a una maglia da titolare in vista della delicata trasferta al Dall'Ara.",
-        "bullets": [
-          "Il tecnico della Juventus sta studiando la migliore formazione possibile.",
-          "Yildiz ha recuperato la condizione fisica ideale dopo gli ultimi impegni.",
-          "La sua presenza dal primo minuto rappresenta un'arma chiave per l'attacco."
+          "Preparazione tattica mirata in casa Juventus",
+          "Attenzione particolare agli inserimenti dei centrocampisti avversari",
+          "Match delicato in trasferta per la squadra di Spalletti"
         ],
         "category": "juventus",
         "tag": null,
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/altre-notizie/yildiz-ritrova-condizione-spalletti-valuta-utilizzo-ara-806343",
-        "published": "Thu, 31 Dec 2026 14:33:26",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/4d/4d4f6772def62b5cfd3f0ee57d1ac679-01874-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/l-avversario/pericolo-bologna-pobega-solo-juventus-attenzione-inserimenti-uomini-arrivano-806164",
+        "published": "Fri, 01 Jan 2027 00:31:28",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/2d/2d24a2d37985c747f84f72f1a525d354-00342-oooz0000.jpeg"
+      },
+      {
+        "id": 142,
+        "title": "Yildiz tra la permanenza alla Juventus e le mire di mercato del Paris Saint-Germain",
+        "summary": "Le voci di un possibile inserimento del PSG per Kenan Yildiz movimentano le strategie della dirigenza bianconera, costretta a valutare scenari alternativi per il reparto offensivo.",
+        "bullets": [
+          "Interesse dei club esteri per il talento bianconero",
+          "Riflessioni societarie sulla valutazione del cartellino",
+          "Impatto potenziale sulla struttura dell'attacco"
+        ],
+        "category": "juventus",
+        "tag": null,
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/yildiz-juve-psg-come-cambia-attacco-formazione-cessione-calciomercato/",
+        "published": "Thu, 31 Dec 2026 19:15:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/yildiz-5.jpg"
+      },
+      {
+        "id": 145,
+        "title": "Folarin Balogun nel mirino della Juventus: mossa a sorpresa di Jorge Mendes",
+        "summary": "Il Monaco apre alla cessione dell'attaccante e l'agente Jorge Mendes avrebbe iniziato a proporre il giocatore a diversi club, tra cui la Juventus in vista della sessione invernale.",
+        "bullets": [
+          "Nuovo nome accostato al mercato della Juventus",
+          "Il Monaco apre alla cessione dell'attaccante",
+          "Intervento degli intermediari per sbloccare la trattativa"
+        ],
+        "category": "juventus",
+        "tag": null,
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/balogun-juventus-mercato-monaco-ultime/",
+        "published": "Thu, 31 Dec 2026 16:04:20",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/07/Balogun-2.jpg"
+      },
+      {
+        "id": 146,
+        "title": "Prestito convincente per Moruzzi all'Avellino: la Juventus valuta il controriscatto",
+        "summary": "Il rendimento positivo dell'esterno difensivo scuola Juve in forza all'Avellino sta convincendo il club campano, ma i bianconeri mantengono il controllo sul futuro del giocatore.",
+        "bullets": [
+          "Crescita importante per il giovane esterno in prestito",
+          "L'Avellino riflette sulla possibilità di riscatto",
+          "La Juventus detiene l'opzione per il controriscatto"
+        ],
+        "category": "juventus",
+        "tag": null,
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/moruzzi-numeri-avellino-mercato-ultime-juve/",
+        "published": "Thu, 31 Dec 2026 15:35:53",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/Moruzzi.jpg"
       }
     ],
     "fantacalcio": [
       {
         "id": 150,
-        "title": "Napoli, colpo ufficiale per il centrocampo: preso André dal Corinthians",
-        "summary": "Il club partenopeo chiude e ufficializza il primo acquisto della sessione invernale di calciomercato.",
+        "title": "Il rendimento deludente di El Bilal Touré: riflessioni e consigli al fantacalcio",
+        "summary": "L'attaccante non sta rispettando le attese iniziali dei fantallenatori. È il momento di valutare la cessione tramite scambio o di procedere allo svincolo definitivo.",
         "bullets": [
-          "Il centrocampista brasiliano arriva a titolo definitivo per rinforzare la rosa.",
-          "La società ha depositato tutti i documenti necessari per l'ingaggio.",
-          "Un innesto importante anche in ottica fantacalcio per i fantallenatori."
+          " Rendimento inferiore alle aspettative in campionato",
+          "Consigli sulla gestione del calciatore in rosa",
+          "Valutazione dello svincolo o di possibili scambi"
+        ],
+        "category": "fantacalcio",
+        "tag": "CONSIGLI",
+        "source": "SOS Fanta",
+        "url": "https://www.sosfanta.com/news/el-bilal-toure-parma-fantacalcio-cosa-fare-asta-scambi-svincolo/",
+        "published": "Thu, 31 Dec 2026 23:35:19",
+        "image": "https://static.sosfanta.com/2026/09/GettyImages-2292605515-f7cd09e8c781-e1788687907151.jpeg"
+      },
+      {
+        "id": 152,
+        "title": "Alejandro Garnacho nel mirino della Roma per il mercato di gennaio",
+        "summary": "La Roma segue con forte interesse il profilo di Garnacho per rinforzare la trequarti. Il club giallorosso avrebbe già avviato i primi contatti esplorativi.",
+        "bullets": [
+          "Trattativa di mercato che scalda i fantallenatori",
+          "La Roma sonda il terreno per rinforzare l'attacco",
+          "Profilo ideale per dare imprevedibilità alla manovra"
         ],
         "category": "fantacalcio",
         "tag": "MERCATO",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/andre-napoli-ufficiale-comunicato-cifre/",
-        "published": "Thu, 31 Dec 2026 15:30:15",
-        "image": "https://static.sosfanta.com/2026/12/GettyImages-2239277315-def58edf46bc-e1798563116602.jpg"
-      },
-      {
-        "id": 160,
-        "title": "Como-Lecce: le probabili formazioni e le scelte dei tecnici per la 17ª giornata",
-        "summary": "Al Sinigaglia si sfidano Como e Lecce con Nico Paz e Douvikas tra i protagonisti annunciati.",
-        "bullets": [
-          "I due allenatori sciolgono gli ultimi dubbi di formazione prima del fischio d'inizio.",
-          "Attenzione ai ballottaggi offensivi per schierare i titolari ideali al fantacalcio.",
-          "La gara mette in palio punti salvezza pesanti per la classifica."
-        ],
-        "category": "fantacalcio",
-        "tag": "PROBABILI",
-        "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/probabili-formazioni-como-lecce-17-giornata-seriea-2026-2027/",
-        "published": "Thu, 31 Dec 2026 14:00:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/como-2026-2027.jpg"
+        "url": "https://www.sosfanta.com/news/roma-garnacho-possibilita-concreta-gennaio-cosa-puo-succedere/",
+        "published": "Thu, 31 Dec 2026 22:00:23",
+        "image": "https://static.sosfanta.com/202607/df696cb7261feca4cad2097dd1e3c4aa.jpg"
       },
       {
         "id": 154,
-        "title": "Lazio, le ultime dall'infermeria: aggiornamenti sulle condizioni di Rovella e compagni",
-        "summary": "Lo staff medico biancoceleste monitora attentamente i giocatori infortunati in vista dei prossimi impegni.",
+        "title": "Belghali ancora indisponibile: le ultime sui tempi di recupero e la gestione al fantacalcio",
+        "summary": "Il difensore resta fermo ai box per infortunio. Ecco gli aggiornamenti sulle tempistiche del rientro in campo e i consigli su come gestirlo nella propria rosa.",
         "bullets": [
-          "Valutazioni in corso per Rovella, Cancellieri e gli altri elementi della rosa.",
-          "I tempi di recupero variano a seconda dei singoli problemi fisici riscontrati.",
-          "Notizie importanti per chi gestisce i calciatori della Lazio al fantacalcio."
+          "Condizioni fisiche e tempi di recupero ancora incerti",
+          "Consigli pratici per la gestione nel fantaroster",
+          "Valutazione sulla possibile sostituzione negli scambi"
         ],
         "category": "fantacalcio",
         "tag": "INFORTUNI",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/lazio-rovella-cancellieri-doekhi-sutalo-taylor-infortunio-tempi-di-recupero/",
-        "published": "Thu, 31 Dec 2026 14:00:38",
-        "image": "https://static.sosfanta.com/2026/09/GettyImages-2290822260-5aa24ea04083.jpg"
+        "url": "https://www.sosfanta.com/news/belghali-ancora-fermo-ai-box-cosa-filtra-tempi-recupero-come-gestirlo-al-fantacalcio/",
+        "published": "Thu, 31 Dec 2026 21:00:30",
+        "image": "https://static.sosfanta.com/2026/12/belghali-74b39b89c8a7.jpg"
+      },
+      {
+        "id": 160,
+        "title": "Bologna-Juventus: le ultime sulle probabili formazioni e i ballottaggi",
+        "summary": "Verso la supersfida del Dall'Ara: le ultime notizie dai campi sui possibili undici titolari, con i ballottaggi per Mbangula, Bernardeschi, Nico Gonzalez e Conceicao.",
+        "bullets": [
+          "Analisi delle probabili scelte dei due tecnici",
+          "Ballottaggi aperti per i reparti offensivi",
+          "Indicazioni preziose per le scelte di formazione"
+        ],
+        "category": "fantacalcio",
+        "tag": "PROBABILI",
+        "source": "FantaMaster",
+        "url": "https://www.fantamaster.it/probabili-formazioni-bologna-juventus-seriea-2026-2027-notizie-fantacalcio/",
+        "published": "Thu, 31 Dec 2026 22:00:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/juventus-2026-2027.jpg"
       }
     ],
     "stampa3d": [
       {
         "id": 180,
-        "title": "Ritrovato il codice sorgente originale di Microsoft Windows 3.1",
-        "summary": "Un utente ha pubblicato su archive.org il codice sorgente della storica versione del sistema operativo.",
+        "title": "Intelligenza artificiale e hardware abbandonato: come recuperare vecchi dispositivi IoT con Claude",
+        "summary": "Un interessante progetto mostra come sfruttare gli assistenti IA per scrivere codice e dare nuova vita a vecchi dispositivi hardware e periferiche IoT altrimenti inutilizzabili.",
         "bullets": [
-          "Il materiale è comparso sotto forma di file torrent durante le festività natalizie.",
-          "Il codice appartiene alla versione originariamente distribuita su floppy disk.",
-          "Un reperto di grande interesse per gli appassionati di archeologia informatica."
+          "Recupero creativo di vecchi dispositivi elettronici",
+          "Utilizzo dell'IA per generare codice di compatibilità",
+          "Riduzione dei rifiuti elettronici tramite il fai da te"
+        ],
+        "category": "stampa3d",
+        "tag": null,
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
+        "published": "Thu, 31 Dec 2026 21:00:40",
+        "image": "https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg"
+      },
+      {
+        "id": 181,
+        "title": "L'albero di Natale robotico: un progetto mobile per sfuggire all'attacco dei gatti",
+        "summary": "Per proteggere le decorazioni festive dai felini domestici di casa, un maker ha trasformato un normale albero di Natale in un robot mobile capace di muoversi autonomamente.",
+        "bullets": [
+          "Progetto di ingegneria casalinga insolito e divertente",
+          "Integrazione di motori e sensori di movimento",
+          "Soluzione pratica per la convivenza con gli animali"
+        ],
+        "category": "stampa3d",
+        "tag": null,
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
+        "published": "Thu, 31 Dec 2026 18:00:07",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg"
+      },
+      {
+        "id": 183,
+        "title": "Online il codice sorgente originale di Microsoft Windows 3.1",
+        "summary": "Un utente ha pubblicato su un noto archivio digitale il codice sorgente storico di Microsoft Windows 3.1, offrendo agli appassionati di retrocomputing un reperto unico.",
+        "bullets": [
+          "Ritrovamento storico per gli amanti del retrocomputing",
+          "Pubblicato il codice sorgente originale della storica versione",
+          "Un tuffo nel passato dei sistemi operativi per PC"
         ],
         "category": "stampa3d",
         "tag": null,
@@ -437,79 +581,63 @@
         "image": "https://hackaday.com/wp-content/uploads/2026/12/win31-leak-featured.jpg"
       },
       {
-        "id": 184,
-        "title": "Realizzato un videogioco di Tetris in FPGA senza l'ausilio di una CPU",
-        "summary": "Un appassionato ha implementato il celebre gioco sfruttando esclusivamente logica digitale hardware.",
+        "id": 185,
+        "title": "Unboxing e primo avvio di un raro personal computer risalente al 1983",
+        "summary": "Un appassionato di tecnologia vintage ha scovato e documentato l'apertura e la prima accensione di un computer portatile DOT di CDI perfettamente conservato dal 1983.",
         "bullets": [
-          "Il progetto ricrea l'approccio dei cabinati classici senza un processore tradizionale.",
-          "La struttura digitale gestisce grafica e comandi direttamente via chip FPGA.",
-          "Un'dimostrazione eccellente di ingegneria elettronica applicata ai videogiochi."
+          "Ritrovamento eccezionale di un computer d'epoca intatto",
+          "Documentazione dettagliata dell'hardware originale",
+          "Perfettamente funzionante dopo oltre quarant'anni"
         ],
         "category": "stampa3d",
         "tag": null,
         "source": "Hackaday",
-        "url": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
-        "published": "Thu, 31 Dec 2026 00:00:21",
-        "image": "https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png"
-      },
-      {
-        "id": 181,
-        "title": "Spunta in rete il codice sorgente del famigerato Morris Worm del 1988",
-        "summary": "Uno dei primi e più celebri malware informatici torna a far parlare di sé dopo decenni.",
-        "bullets": [
-          "Il software fu creato da Robert Morris agli albori di internet.",
-          "All'epoca il programma dimostrò la vulnerabilità delle reti connesse.",
-          "Il codice viene ora analizzato come documento storico della sicurezza informatica."
-        ],
-        "category": "stampa3d",
-        "tag": null,
-        "source": "Hackaday",
-        "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
-        "published": "Thu, 31 Dec 2026 09:00:12",
-        "image": "https://hackaday.com/wp-content/uploads/2026/12/worm.png"
+        "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+        "published": "Thu, 31 Dec 2026 06:00:55",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png"
       }
     ],
     "videogiochi": [
       {
-        "id": 192,
-        "title": "GTA VI domina le festività natalizie con stime superiori a 65 milioni di copie",
-        "summary": "Il titolo di Rockstar Games si conferma un successo commerciale straordinario in tutto il mondo.",
+        "id": 187,
+        "title": "Judas: l'intervista esclusiva a Ken Levine sui retroscena dello sviluppo",
+        "summary": "Il celebre game designer fa il punto sul suo nuovo ambizioso progetto e svela dettagli inediti sul suo coinvolgimento nei progetti passati e futuri del settore.",
         "bullets": [
-          "I dati definitivi saranno comunicati ufficialmente nei prossimi report finanziari di Take-Two.",
-          "Le vendite registrate nel periodo natalizio hanno superato ogni previsione.",
-          "Il gioco stabilisce nuovi record nell'industria dell'intrattenimento."
+          "Dichiarazioni esclusive di Ken Levine sul nuovo titolo",
+          "Approfondimento sul processo creativo dello studio",
+          "Grandi attese per l'uscita della nuova IP"
         ],
         "category": "videogiochi",
         "tag": null,
         "source": "IGN Italia",
-        "url": "https://it.ign.com/grand-theft-auto-vi/230080/gta-vi-domina-il-periodo-natalizio-si-stimano-oltre-65-milioni-di-copie-vendute",
-        "published": "Thu, 31 Dec 2026 10:30:27",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/dg_qzdw.jpg"
-      },
-      {
-        "id": 194,
-        "title": "PS Plus Essential: annunciati i giochi di gennaio con Ghost of Yōtei Legends",
-        "summary": "Sony sorprende gli utenti inserendo quattro titoli di spessore nel catalogo mensile del servizio.",
-        "bullets": [
-          "La line-up include Kena: Bridge of Spirits, Tails of Iron 2 e Party Animals.",
-          "L'offerta di gennaio arricchisce notevolmente i vantaggi per gli abbonati.",
-          "I giochi saranno disponibili al download a partire dai prossimi giorni."
-        ],
-        "category": "videogiochi",
-        "tag": null,
-        "source": "IGN Italia",
-        "url": "https://it.ign.com/playstation-plus/230078/ps-plus-essential-a-gennao-arrivano-quattro-giochi-tra-cui-ghost-of-yotei-legends",
-        "published": "Thu, 31 Dec 2026 08:30:27",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/dhf_zddn.jpg"
+        "url": "https://it.ign.com/bioshock-2007/230060/judas-intervista-esclusiva-con-ken-levine",
+        "published": "Thu, 31 Dec 2026 16:52:51",
+        "image": "https://sm.ign.com/ign_it/interview/k/ken-levine/ken-levine-the-big-interview-to-close-out-2026-and-look-ahea_1ear.jpg"
       },
       {
         "id": 189,
-        "title": "Lords of the Fallen II registra preordini doppi rispetto al capitolo precedente",
-        "summary": "CI Games esprime grande soddisfazione per i dati di vendita preliminari del nuovo soulslike.",
+        "title": "Possibili indizi sul ritorno di Alan Wake nei piani futuri di Remedy",
+        "summary": "Le recenti dichiarazioni del game director di Control Resonant lasciano intendere che il franchise di Alan Wake potrebbe espandersi ulteriormente con nuovi capitoli.",
         "bullets": [
-          "Il gioco è atteso per il prossimo mese di aprile su PC e console di nuova generazione.",
-          "I numeri dei preordini hanno superato di oltre il doppio il predecessore.",
-          "Cresce l'attesa tra i fan del genere per l'uscita ufficiale sul mercato."
+          "Nuovi scenari narrativi per l'universo Remedy",
+          "Dichiarazioni chiave dei dirigenti dello studio",
+          "Entusiasmo tra i fan per i futuri annunci"
+        ],
+        "category": "videogiochi",
+        "tag": null,
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/alan-wake-2/230087/il-ritorno-di-alan-wake-e-possibile-primi-indizi-dal-game-director-di-control-resonant",
+        "published": "Thu, 31 Dec 2026 15:30:33",
+        "image": "https://sm.ign.com/ign_it/news/a/alan-wake-/alan-wake-2-seemingly-getting-new-game-plus-this-month_cw7n.jpg"
+      },
+      {
+        "id": 192,
+        "title": "Lords of the Fallen II registra un ottimo riscontro nei preordini",
+        "summary": "Ottime notizie per CI Games: i dati preliminari sui preordini del nuovo soulslike in uscita in primavera raddoppiano i numeri fatti registrare dal capitolo precedente.",
+        "bullets": [
+          "Risultati commerciali incoraggianti prima del lancio",
+          "Preordini doppi rispetto al primo capitolo della serie",
+          "Uscita ufficiale prevista per il prossimo mese di aprile"
         ],
         "category": "videogiochi",
         "tag": null,
@@ -517,17 +645,33 @@
         "url": "https://it.ign.com/lords-of-the-fallen-2/230084/lords-of-the-fallen-ii-continua-a-macinare-preordini-numeri-piu-che-raddoppiati-rispetto-al-primo-ca",
         "published": "Thu, 31 Dec 2026 13:30:25",
         "image": "https://sm.ign.com/ign_it/screenshot/default/e65bb5af037930750e8e17b41958bc8d616113b9a9562257_7ewt.jpg"
+      },
+      {
+        "id": 193,
+        "title": "AI Limit svela la roadmap per il 2027 tra update gratuiti e un secondo DLC",
+        "summary": "Il producer Jiawei Zhou ha delineato il futuro del soulslike, confermando l'arrivo di nuovi contenuti scaricabili e l'espansione della libreria delle piattaforme di gioco.",
+        "bullets": [
+          "Annunciati aggiornamenti gratuiti per i giocatori",
+          "In arrivo un secondo corposo DLC nel corso dell'anno",
+          "Ampliamento del supporto ad altre piattaforme"
+        ],
+        "category": "videogiochi",
+        "tag": null,
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/ai-limit/230082/ai-limit-ricevera-un-nuovo-update-gratuito-e-un-secondo-dlc-nel-corso-del-2027",
+        "published": "Thu, 31 Dec 2026 12:30:26",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/f3a7bbf296d308a1a2120201fec1dc549a2285758c16ff5f_n7ya.jpg"
       }
     ],
     "film": [
       {
         "id": 197,
-        "title": "Emily Blunt svela il lavoro con Spielberg per la voce degli alieni senza intelligenza artificiale",
-        "summary": "L'attrice racconta i dettagli della collaborazione per Disclosure Day, progetto che le è valiso importanti candidature.",
+        "title": "Emily Blunt racconta la genesi della voce degli alieni creata senza intelligenza artificiale",
+        "summary": "La protagonista di Disclosure Day spiega il meticoloso lavoro di sound design svolto insieme a Steven Spielberg per dare voce alle creature aliene del film senza ricorrere all'IA.",
         "bullets": [
-          "La creazione sonora degli alieni è stata realizzata interamente con metodi artigianali.",
-          "La pellicola ha ottenuto candidature di rilievo per i Critics Choice e i Golden Globe.",
-          "Il film conferma l'attenzione di Spielberg per la cura del dettaglio e del suono."
+          "Lavoro artigianale e creativo dietro gli effetti sonori",
+          "Collaborazione stretta con il regista Steven Spielberg",
+          "Scelta di evitare l'uso di strumenti di intelligenza artificiale"
         ],
         "category": "film",
         "tag": null,
@@ -537,13 +681,29 @@
         "image": "https://www.ansa.it/webimages/img_1280x720/2026/6/4/164bc4443ea13983b8347fde20d0eabe.jpg"
       },
       {
+        "id": 198,
+        "title": "Sorrento celebra il mito di Lucio Dalla tra proiezioni cinematografiche e alta cucina",
+        "summary": "Al via la rassegna cinematografica e culturale dedicata al grande artista bolognese, con una selezione di pellicole d'autore che spaziano da Nolan ai grandi maestri internazionali.",
+        "bullets": [
+          "Festival culturale e cinematografico nel segno di Lucio Dalla",
+          "Proiezioni di film d'autore e incontri con ospiti illustri",
+          "Connubio tra grande schermo e tradizioni enogastronomiche"
+        ],
+        "category": "film",
+        "tag": null,
+        "source": "ANSA Cinema",
+        "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/sorrento-accende-il-2027-nel-mito-di-lucio-dalla-tra-cinema-e-alta_1c6f733b-8675-4930-8376-17bd39b7b60f.html",
+        "published": "Wed, 30 Dec 2026 20:39:22",
+        "image": "https://www.ansa.it/webimages/img_1280x720/2026/12/30/f8fbe251f1665313066911b1ab2faa10.jpg"
+      },
+      {
         "id": 200,
         "title": "Pupi Avati lascia l'incarico di consigliere del Centro Sperimentale di Cinematografia",
-        "summary": "Il celebre regista italiano ha rassegnato le dimissioni per motivi anagrafici e di salute.",
+        "summary": "Il celebre regista ha rassegnato le proprie dimissioni dal ruolo di consigliere, adducendo motivazioni strettamente legate a impegni anagrafici e personali.",
         "bullets": [
-          "La decisione è stata comunicata ufficialmente dallo stesso autore.",
-          "Avati ha scelto di fare un passo indietro per impossibilità di proseguire l'impegno.",
-          "Il mondo del cinema esprime gratitudine per il suo contributo all'istituzione."
+          "Decisione motivata da ragioni personali e di età",
+          "Fine di un mandato di rilievo all'interno dell'istituzione",
+          "Attestati di stima dal mondo del cinema italiano"
         ],
         "category": "film",
         "tag": null,
@@ -554,12 +714,12 @@
       },
       {
         "id": 201,
-        "title": "Anica ringrazia il governo per lo stanziamento di altri 50 milioni dal Fondo cinema",
-        "summary": "Arrivano nuove risorse economiche a sostegno della produzione audiovisiva nazionale per il 2026.",
+        "title": "L'Anica ringrazia il governo per l'assegnazione di ulteriori 50 milioni al Fondo Cinema",
+        "summary": "Accolto con grande favore dal settore lo stanziamento di nuove risorse finanziarie per il comparto cinematografico e audiovisivo previste per il 2026.",
         "bullets": [
-          "L'iniezione di fondi è stata accolta con grande favore dalle associazioni di categoria.",
-          "Il pacchetto economico aiuterà a consolidare la crescita dell'industria cinematografica.",
-          "Le risorse aggiuntive serviranno a finanziare nuovi progetti e produzioni."
+          "Assegnazione di nuove risorse economiche per la filiera",
+          "Soddisfazione espressa dalle associazioni di categoria",
+          "Fondo destinato a sostenere la produzione e la crescita"
         ],
         "category": "film",
         "tag": null,
@@ -572,12 +732,12 @@
     "serietv": [
       {
         "id": 228,
-        "title": "Harry Potter su HBO Max: l'esordio della serie convince e corregge il passato",
-        "summary": "I primi due episodi della nuova serie tv dimostrano di poter rendere giustizia alla celebre saga letteraria.",
+        "title": "Harry Potter su HBO Max: i primi due episodi convincono e convincono il pubblico",
+        "summary": "L'esordio della tanto attesa serie televisiva tratta dai romanzi di J.K. Rowling sembra finalmente in grado di rendere giustizia all'universo magico con una trasposizione fedele.",
         "bullets": [
-          "La produzione HBO Max convince critica e pubblico nei suoi primi passaggi televisivi.",
-          "Il progetto punta a superare i limiti delle precedenti trasposizioni cinematografiche.",
-          "Grandi aspettative per lo sviluppo dei prossimi episodi della prima stagione."
+          "Debuto trionfale per la nuova produzione HBO Max",
+          "Grande cura nella trasposizione del materiale originale",
+          "Ottima accoglienza da parte di critica e appassionati"
         ],
         "category": "serietv",
         "tag": null,
@@ -587,29 +747,13 @@
         "image": "https://www.serialminds.com/wp-content/uploads/2026/12/Harry-Potter-1x01-02-cover.jpg"
       },
       {
-        "id": 236,
-        "title": "Blade Runner 2099 su Prime Video: il trionfo di una scommessa impossibile",
-        "summary": "La nuova serie fantascientifica riesce nell'intento di aggiornare il celebre franchise rispettandone lo spirito.",
-        "bullets": [
-          "La narrazione espande l'universo originale con una regia curata e visivamente d'impatto.",
-          "Prime Video centra un importante obiettivo con una produzione di alto livello.",
-          "La ricezione da parte dei fan storici della saga risulta ampiamente positiva."
-        ],
-        "category": "serietv",
-        "tag": null,
-        "source": "SerialMinds",
-        "url": "https://www.serialminds.com/2026/11/30/blade-runner-2099-recensione-prime-video-serie-tv/",
-        "published": "Mon, 30 Nov 2026 06:16:00",
-        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/Blade-Ruinnder-2099-cover-1600x900.jpg"
-      },
-      {
         "id": 232,
-        "title": "The Body su Netflix: un teen drama venato di horror e misteri inattesi",
-        "summary": "La nuova serie disponibile sulla piattaforma streaming mescola generi diversi offrendo spunti sorprendenti.",
+        "title": "The Body su Netflix: il teen drama venato di orrore che sorprende gli spettatori",
+        "summary": "Una nuova serie sbarcata sulla piattaforma di streaming che mescola i codici del genere adolescenziale con tinte oscure e narrative del tutto inaspettate.",
         "bullets": [
-          "Il racconto va oltre i cliché tipici del genere adolescenziale.",
-          "La trama unisce elementi di tensione e tinte horror molto apprezzate dal pubblico.",
-          "La serie si candida a diventare uno dei titoli più discussi del catalogo."
+          "Mix originale tra dramma adolescenziale e tinte horror",
+          "Capace di superare i cliché tipici del genere",
+          "Ottimo riscontro di pubblico sulla piattaforma Netflix"
         ],
         "category": "serietv",
         "tag": null,
@@ -617,6 +761,38 @@
         "url": "https://www.serialminds.com/2026/12/10/the-body-netflix-recensione-serie-tv/",
         "published": "Thu, 10 Dec 2026 10:07:07",
         "image": "https://www.serialminds.com/wp-content/uploads/2026/12/The-Body-1-1600x900.jpg"
+      },
+      {
+        "id": 235,
+        "title": "WAR: Dominic West e Sienna Miller protagonisti di un legal drama magnetico",
+        "summary": "La nuova serie incentrata sulla complessa separazione di una facoltosa coppia conquista il pubblico grazie a interpretazioni di alto livello, pur mostrando qualche piccola incertezza.",
+        "bullets": [
+          "Cast stellare con Dominic West e Sienna Miller",
+          "Trama incentrata su dinamiche legali e relazionali",
+          "Prodotto di grande impatto visivo e narrativo"
+        ],
+        "category": "serietv",
+        "tag": null,
+        "source": "SerialMinds",
+        "url": "https://www.serialminds.com/2026/12/03/war-serie-tv-sky-recensione/",
+        "published": "Thu, 03 Dec 2026 06:38:00",
+        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/War-cover-1600x900.jpg"
+      },
+      {
+        "id": 236,
+        "title": "Blade Runner 2099 su Prime Video: un'impresa riuscita per la fantascienza seriale",
+        "summary": "La nuova serie targata Prime Video vince la scommessa più difficile, riuscendo ad espandere e aggiornare il celebre immaginario cinematografico senza tradirne lo spirito.",
+        "bullets": [
+          "Trasposizione eccellente di un franchise leggendario",
+          "Atmosfere cyberpunk fedeli al materiale originale",
+          "Grande qualità produttiva per la piattaforma Prime Video"
+        ],
+        "category": "serietv",
+        "tag": null,
+        "source": "SerialMinds",
+        "url": "https://www.serialminds.com/2026/11/30/blade-runner-2099-recensione-prime-video-serie-tv/",
+        "published": "Mon, 30 Nov 2026 06:16:00",
+        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/Blade-Ruinnder-2099-cover-1600x900.jpg"
       }
     ]
   },
@@ -630,26 +806,6 @@
         "source": "ANSA",
         "url": "https://www.ansa.it/sito/notizie/speciali/ansa-newsroom/2026/12/16/ansa-newsroom-tutte-le-puntate-del-nuovo-approfondimento-dellagenzia_1b79164f-6d5d-4264-944a-7999406d88d0.html",
         "published": "Wed, 30 Dec 2026 11:29:19",
-        "image": null
-      },
-      {
-        "id": 2,
-        "title": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
-        "summary": "E’ un cubetto spesso come un capello, può aiutare a capire gli effetti della gravità",
-        "category": "mondo",
-        "source": "ANSA",
-        "url": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/31/trasportato-ai-confini-del-mondo-quantistico-il-piu-grande-oggetto-di-sempre_1badc233-fbcf-474e-aee9-7f4895103d08.html",
-        "published": "Thu, 31 Dec 2026 08:10:17",
-        "image": null
-      },
-      {
-        "id": 3,
-        "title": "Nasce Freenet 1.0, l'alternativa a internet gestita dagli utenti",
-        "summary": "La piattaforma creata da Ian Clarke funziona senza server e raccoglie oltre 180 servizi",
-        "category": "mondo",
-        "source": "ANSA",
-        "url": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
-        "published": "Tue, 29 Dec 2026 18:41:52",
         "image": null
       },
       {
@@ -704,108 +860,138 @@
       },
       {
         "id": 9,
-        "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
-        "summary": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale",
+        "title": "L'allarme di Mattarella: 'Mondo in frantumi e tornano le cannoniere'",
+        "summary": "Chiede \"umanità\". Ai giovani, c'è bisogno dei vostri sogni. 'Scenari allarmanti dall'Ia'",
         "category": "mondo",
         "source": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
-        "published": "Thu, 31 Dec 2026 15:22:53",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html",
+        "published": "Thu, 31 Dec 2026 22:24:52",
         "image": null
       },
       {
         "id": 10,
-        "title": "Disagi sull'Alta Velocità Roma-Napoli, ritardi fino a 70 minuti",
-        "summary": "Rfi: 'Circolazione tornata regolare dopo rallentamenti per la presenza di persone vicino a binari'",
+        "title": "Crans-Montana, rimossi i teli bianchi che coprivano il memoriale. Meloni ai familiari: 'L'Italia si stringe a voi, non siete soli'",
+        "summary": "I familiari delle vittime si raccoglieranno davanti al Constellation. Domani la cerimonia ufficiale. Il capo dei pompieri si dimette in polemica con il Comune",
         "category": "mondo",
         "source": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/disagi-sullalta-velocita-roma-napoli-ritardi-fino-a-70-minuti_43f8803d-c21e-44d4-a45d-292dc923ab37.html",
-        "published": "Thu, 31 Dec 2026 15:24:43",
+        "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/crans-montana-rimossi-i-teli-bianchi-che-coprivano-il-memoriale.-meloni-ai-familiari_d9784403-4224-4af2-a245-d76e7d1d9c11.html",
+        "published": "Thu, 31 Dec 2026 21:42:37",
         "image": null
       },
       {
-        "id": 12,
-        "title": "Liberato a Cuba l'oppositore Manuel Cuesta",
-        "summary": "Era stato arrestato subito dopo il raid Usa sull'Avana",
+        "id": 11,
+        "title": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'",
+        "summary": "Premier di Ottawa: 'Se applicati danneggerebbero l'intero settore nordamericano'",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/liberato-a-cuba-loppositore-manuel-cuesta_e864df6f-4813-4b28-a87f-e1148b4924e6.html",
-        "published": "Thu, 31 Dec 2026 14:41:51",
+        "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
+        "published": "Fri, 1 Jan 2027 00:29:19 ",
         "image": null
       },
       {
         "id": 13,
-        "title": "Putin nel messaggio di Capodanno ai russi, 'insieme vinceremo'",
-        "summary": "Nell'Estremo Oriente del Paese è scoccata la mezzanotte",
+        "title": "Trump, 'Lee Zeldin nuovo ambasciatore Usa ad interim presso l'Onu'",
+        "summary": "Al capo dell'Agenzia per la tutela ambientale anche il prestigioso incarico",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_3688a794-1178-4e50-8bb4-6d66e6337d1e.html",
-        "published": "Thu, 31 Dec 2026 13:57:27",
-        "image": null
-      },
-      {
-        "id": 14,
-        "title": "Alina Castro, 'per la prima volta qualcuno ha osato opporsi al regime'",
-        "summary": "La figlia di Fidel descrive il raid Usa su Cuba come una 'puntura di zanzara'",
-        "category": "mondo",
-        "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/alina-castro-per-la-prima-volta-qualcuno-ha-osato-opporsi-al-regime_6b189199-3fd2-4676-8ff2-15c625ce4398.html",
-        "published": "Thu, 31 Dec 2026 13:30:36",
+        "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/31/trump-lee-zeldin-nuovo-ambasciatore-usa-ad-interim-presso-lonu_ea83c501-82af-4b6c-93b9-2cb1a8f51d2a.html",
+        "published": "Thu, 31 Dec 2026 22:33:01",
         "image": null
       },
       {
         "id": 15,
-        "title": "Nel mondo almeno 37 voli decollano nel 2027 e atterrano nel 2026",
-        "summary": "Alcuni viaggiatori avranno l'opportunità di festeggiare il Capodanno 2 volte",
+        "title": "Trump: 'Lavoriamo all'evacuazione degli americani da Cuba'",
+        "summary": "Gli 007 Usa non hanno riscontrato la presenza dei missili citati da Trump. Avvistati veicoli militari armati e soldati a L'Avana",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/31/nel-mondo-almeno-37-voli-decollano-nel-2027-e-atterrano-nel-2026_402e5ffa-cee6-4e59-8929-a5e578cfb7c7.html",
-        "published": "Thu, 31 Dec 2026 12:59:27",
+        "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba-_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+        "published": "Thu, 31 Dec 2026 20:53:04",
         "image": null
       },
       {
         "id": 16,
-        "title": "Roger Waters a Brasilia per l'insediamento di Lula, polemica sul suo show",
-        "summary": "Ong ebraiche lo accusano di antisemitismo e criticano il governo brasiliano",
+        "title": "Trump, 'lavoriamo all'evacuazione degli americani da Cuba'",
+        "summary": "Il presidente Usa in un'intervista alla Nbc News",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/roger-waters-a-brasilia-per-linsediamento-di-lula-polemica-sul-suo-show_7c7f9e2b-cc5b-41f9-b153-5e3cc8301738.html",
-        "published": "Thu, 31 Dec 2026 12:16:03",
+        "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba_188a0f90-8bd2-4dd2-8ee0-c0c95f10ed79.html",
+        "published": "Thu, 31 Dec 2026 20:37:21",
         "image": null
       },
       {
         "id": 17,
-        "title": "Per la notte di Capodanno 93.000 poliziotti mobilitati in tutta la Francia",
-        "summary": "Nunez: 'il dispositivo delle forze dell'ordine sarà molto reattivo\"",
+        "title": "Media, veicoli militari armati e soldati all'Avana dopo il raid Usa",
+        "summary": "Testimoni: 'Mai visto carri armati per le strade da rivoluzione di Fidel Castro nel 1959'",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/per-la-notte-di-capodanno-93.000-poliziotti-mobilitati-in-tutta-la-francia_735bc6e3-d7ff-4133-a59c-fa249c247aad.html",
-        "published": "Thu, 31 Dec 2026 12:05:42",
+        "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/media-veicoli-militari-armati-e-soldati-allavana-dopo-il-raid-usa_e5f379f5-0e79-4646-8768-8e66a09f1df3.html",
+        "published": "Thu, 31 Dec 2026 19:59:51",
         "image": null
       },
       {
         "id": 18,
-        "title": "Media, Eisenkot convoca gabinetto sicurezza dopo incontro Alon e Vance su Iran",
-        "summary": "'Su tensioni regionali e su temi dei colloqui'",
+        "title": "Lula svela i suoi 41 ministri, fuori la paladina ambientale Marina Silva",
+        "summary": "Il quarto governo del presidente brasiliano risulta più spostato 'a destra'",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/media-eisenkot-convoca-gabinetto-sicurezza-dopo-incontro-alon-e-vance-su-iran_d7bddec8-8505-4d57-b6ba-0e38a5e11b09.html",
-        "published": "Thu, 31 Dec 2026 11:47:05",
+        "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lula-svela-i-suoi-41-ministri-fuori-la-paladina-ambientale-marina-silva_84485fa3-a91c-4c0a-8bef-4c7e5b557a54.html",
+        "published": "Thu, 31 Dec 2026 17:49:06",
         "image": null
       },
       {
         "id": 19,
-        "title": "Araghchi, 'l'Iran è più pronto che mai alla guerra'",
-        "summary": "Il ministro degli Esteri ha messo in guardia gli Usa: 'Non ci arrenderemo'",
+        "title": "L'ambasciata Usa ai connazionali, 'valutate di lasciare Cuba'",
+        "summary": "Piattaforma pubblica segnala attività di velivoli militari a est dell'isola",
         "category": "mondo",
         "source": "ANSA Mondo",
-        "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/31/araghchi-liran-e-piu-pronto-che-mai-alla-guerra_78db977e-a828-4baf-9e96-c48964aae0ad.html",
-        "published": "Thu, 31 Dec 2026 11:47:51",
+        "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/lambasciata-usa-ai-connazionali-valutate-di-lasciare-cuba_481e16c5-6110-4209-9ac7-aeed5df98927.html",
+        "published": "Thu, 31 Dec 2026 16:45:06",
         "image": null
+      },
+      {
+        "id": 20,
+        "title": "Uomo fermato dopo aver gridato 'Allah akbar' nella cattedrale di Strasburgo",
+        "summary": "Evacuato l'edificio religioso e diverse vie del centro storico",
+        "category": "mondo",
+        "source": "ANSA Mondo",
+        "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/31/uomo-fermato-dopo-aver-gridato-allah-akbar-nella-cattedrale-di-strasburgo_25a2bb38-f218-4385-9273-0e84dea6670a.html",
+        "published": "Thu, 31 Dec 2026 15:40:44",
+        "image": null
+      },
+      {
+        "id": 21,
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "category": "mondo",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 31 Dec 2026 23:26:28",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+      },
+      {
+        "id": 22,
+        "title": "'The toughest year for Cubans' - BBC reports from Havana",
+        "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+        "category": "mondo",
+        "source": "BBC World",
+        "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 31 Dec 2026 21:09:02",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg"
       }
     ],
     "tech": [
       {
         "id": 31,
+        "title": "What made California storms bad enough to postpone the Rose Parade",
+        "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal so",
+        "category": "tech",
+        "source": "The Verge",
+        "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+        "published": "2026-12-31T14:24:54-05:00",
+        "image": null
+      },
+      {
+        "id": 32,
         "title": "2026: a year in art on The Verge",
         "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story ab",
         "category": "tech",
@@ -815,7 +1001,7 @@
         "image": null
       },
       {
-        "id": 32,
+        "id": 33,
         "title": "2026’s biggest power play",
         "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands ",
         "category": "tech",
@@ -825,7 +1011,7 @@
         "image": null
       },
       {
-        "id": 33,
+        "id": 34,
         "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
         "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, layi",
         "category": "tech",
@@ -835,7 +1021,7 @@
         "image": null
       },
       {
-        "id": 34,
+        "id": 35,
         "title": "The EPA won’t pull the plug on its online archive just yet",
         "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environ",
         "category": "tech",
@@ -845,7 +1031,7 @@
         "image": null
       },
       {
-        "id": 35,
+        "id": 36,
         "title": "Trump signs ban on prediction market gambling involving war and death",
         "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power",
         "category": "tech",
@@ -855,7 +1041,7 @@
         "image": null
       },
       {
-        "id": 36,
+        "id": 37,
         "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
         "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat s",
         "category": "tech",
@@ -865,7 +1051,7 @@
         "image": null
       },
       {
-        "id": 37,
+        "id": 38,
         "title": "Google’s Gemini AI code breach is being investigated by the FBI",
         "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to",
         "category": "tech",
@@ -875,7 +1061,7 @@
         "image": null
       },
       {
-        "id": 38,
+        "id": 39,
         "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
         "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming aroun",
         "category": "tech",
@@ -885,23 +1071,13 @@
         "image": null
       },
       {
-        "id": 39,
+        "id": 40,
         "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
         "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such a",
         "category": "tech",
         "source": "The Verge",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
         "published": "2026-12-30T08:00:00-05:00",
-        "image": null
-      },
-      {
-        "id": 40,
-        "title": "The year AI hacked it all",
-        "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fa",
-        "category": "tech",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-        "published": "2026-12-30T07:00:00-05:00",
         "image": null
       },
       {
@@ -988,13 +1164,13 @@
     "finanza": [
       {
         "id": 72,
-        "title": "Le Borse europee chiudono l'ultima seduta del 2026 in calo. Petrolio in forte rialzo",
+        "title": "Wall Street chiude l’ultima seduta 2026 in calo",
         "summary": "Le contrattazioni sono ferme anche per Francoforte, mentre a Wall Street le contrattazioni saranno regolari. L'euro resta debole sotto 1,06",
         "category": "finanza",
         "source": "Il Sole 24 Ore",
         "url": "https://www.ilsole24ore.com/art/borse-tokyo-chiusa-capodanno-hong-kong-e-shanghai-rialzo-AJsVHY1C",
         "published": "Thu, 31 Dec 2026 07:00:00",
-        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/PRUDENTIAdobeStock_144656895-U71460852876fDx-1440x752@IlSole24Ore-Web.jpeg"
+        "image": "https://i2.res.24o.it/images2010/S24/Documenti/2027/01/01/Immagini/Ritagli/d0ecfe0445215d7060e42fd55d9b6bfa-5108-U71460852876fDx-1440x752@IlSole24Ore-Web.jpg"
       },
       {
         "id": 73,
@@ -1054,26 +1230,6 @@
         "source": "ANSA Economia",
         "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/borsa-europa-contrastata-a-fine-anno-parigi-032-londra-005_0e24732e-825d-4647-920b-20d548aa42ad.html",
         "published": "Thu, 31 Dec 2026 15:25:09",
-        "image": null
-      },
-      {
-        "id": 81,
-        "title": "Prosegue il balzo del greggio e del gas dopo gli incidenti di Hormuz",
-        "summary": "Il Brent sopra quota 89 dollari mentre il metano supera i 66,5 euro",
-        "category": "finanza",
-        "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/prosegue-il-balzo-del-greggio-e-del-gas-dopo-gli-incidenti-di-hormuz_3e38defc-a071-4806-acc9-35bac0dfee46.html",
-        "published": "Thu, 31 Dec 2026 14:23:46",
-        "image": null
-      },
-      {
-        "id": 82,
-        "title": "Uilm-Fismic, licenziati via email 40 lavoratori della Logitech di Melfi",
-        "summary": "'Un atto di inaudita gravità e di totale irresponsabilità sociale'",
-        "category": "finanza",
-        "source": "ANSA Economia",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_a2168cd9-9e90-4d10-813c-098af87eca2f.html",
-        "published": "Thu, 31 Dec 2026 14:02:11",
         "image": null
       },
       {
@@ -1165,609 +1321,619 @@
         "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
         "published": "Wed, 30 Dec 2026 19:47:49",
         "image": null
+      },
+      {
+        "id": 92,
+        "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+        "category": "finanza",
+        "source": "CNBC Finance",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+        "published": "Wed, 30 Dec 2026 19:43:41",
+        "image": null
+      },
+      {
+        "id": 93,
+        "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+        "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+        "category": "finanza",
+        "source": "CNBC Finance",
+        "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+        "published": "Tue, 29 Dec 2026 14:51:07",
+        "image": null
       }
     ],
     "sport": [
       {
         "id": 101,
-        "title": "Yeman Crippa si lecca le ferite: “Ho preso una bella botta. Sarò costretto a tornare a Bolzano…”",
-        "summary": "Yeman Crippa è caduto nel corso del quinto giro sugli otto in programma alla BOclassic, tradizionale corsa di San Silvestro che si disputa lungo le vie del centro dei Bolzano. Il trentino si era presentato all’appuntamento con la voglia di vincere questa class",
+        "title": "Boxe, gli italiani che potrebbero ambire ad un Mondiale tra i professionisti nel 2027: Morejon e Kogasso le carte più concrete",
+        "summary": "Quali chance per il pugilato italiano nel 2027? Di sicuro la situazione dell’annata ventura è molto legata a una certa quota di possibili titoli mondiali che possono essere in palio per i portacolori della boxe tricolore. Andiamo a vedere com’è attualmente la ",
         "category": "sport",
         "source": "OA Sport",
-        "url": "https://www.oasport.it/2026/12/yeman-crippa-si-lecca-le-ferite-ho-preso-una-bella-botta-saro-costretto-a-tornare-a-bolzano/",
-        "published": "Thu, 31 Dec 2026 13:32:48",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/04/Yeman-Crippa-e1775985612855.jpeg"
-      },
-      {
-        "id": 102,
-        "title": "Nadia Battocletti ammette: “Ho fatto più fatica del solito. Ora il Campaccio, da febbraio penso ai Mondiali”",
-        "summary": "Nadia Battocletti ha dovuto faticare più del solito e del previsto per vincere la BOclassic 2026, soffrendo in un paio di occasioni in una curva molto insidiosa sui sampietrini bagnati e sudando nella seconda parte di gara al cospetto di due avversarie che si ",
-        "category": "sport",
-        "source": "OA Sport",
-        "url": "https://www.oasport.it/2026/12/nadia-battocletti-ammette-ho-fatto-piu-fatica-del-solito-ora-il-campaccio-da-febbraio-penso-ai-mondiali/",
-        "published": "Thu, 31 Dec 2026 13:15:24",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/08/260811_194137sm206664-scaled-e1786476637938.jpg"
+        "url": "https://www.oasport.it/2026/12/boxe-gli-italiani-che-potrebbero-ambire-ad-un-mondiale-tra-i-professionisti-nel-2027-morejon-e-kogasso-le-carte-piu-concrete/",
+        "published": "Thu, 31 Dec 2026 18:32:59",
+        "image": "https://www.oasport.it/wp-content/uploads/2026/12/Morejon-e1798724488296.jpg"
       },
       {
         "id": 103,
-        "title": "Nadia Battocletti timbra il poker alla BOclassic dopo uno sprint inesorabile ed entra nella storia",
-        "summary": "Nadia Battocletti ha vinto la BOclassic 2026, la tradizionale corsa di San Silvestro che va in scena lungo le vie del centro di Bolzano. La fuoriclasse trentina ha rispettato il pronostico della vigilia, alzando le braccia al cielo in piazza Walther per la qua",
+        "title": "Pallanuoto, l’Italia guarda ai Mondiali 2027: le possibili novità tra i convocati e le rivelazioni del Campionato",
+        "summary": "La vittoria ottenuta nella Sardinia Cup, grazie ai tre successi in altrettante uscite, rappresenta il miglior viatico per iniziare il 2027 con il piede giusto. L’obiettivo fondamentale per l’Italia è quello di guardare ai Mondiali che si svolgeranno a Budapest",
         "category": "sport",
         "source": "OA Sport",
-        "url": "https://www.oasport.it/2026/12/nadia-battocletti-timbra-il-poker-alla-boclassic-dopo-uno-sprint-inesorabile-ed-entra-nella-storia/",
-        "published": "Thu, 31 Dec 2026 12:58:26",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/10/24661663_small-e1792218595236.jpg"
+        "url": "https://www.oasport.it/2026/12/pallanuoto-litalia-guarda-ai-mondiali-2027-le-possibili-novita-tra-i-convocati-e-le-rivelazioni-del-campionato/",
+        "published": "Thu, 31 Dec 2026 18:30:51",
+        "image": "https://www.oasport.it/wp-content/uploads/2026/12/Settebello-Andrea-Masini-e1798654363881.jpg"
       },
       {
         "id": 104,
-        "title": "LIVE Atletica, BOclassic 2026 in DIRETTA: Battocletti firma il poker con una volata regale!",
-        "summary": "CLICCA QUI PER AGGIORNARE LA DIRETTA LIVE 13.55 Si chiude qui la stagione di atletica. Vi ringraziamo per aver seguito la gara qui con noi su OA Sport, vi aspettiamo per i prossimi appuntamenti. Un buon San Silvestro a tutti! 13.54 Questa la classifica finale ",
+        "title": "Sport in tv, gli eventi più visti in chiaro nel 2026. La finale di Sinner a Wimbledon cede il passo ad un altro torneo!",
+        "summary": "Uno dei grandi aspetti che di solito incuriosisce particolarmente gli spettatori dello sport in Italia si lega ai dati degli ascolti televisivi. In Italia il tema è caldissimo, forse a volte pure esagerato nelle dimensioni, perché da questo possono dipendere t",
         "category": "sport",
         "source": "OA Sport",
-        "url": "https://www.oasport.it/2026/12/live-atletica-boclassic-2026-in-diretta-nadia-battocletti-per-chiudere-lanno-in-bellezza/",
-        "published": "Thu, 31 Dec 2026 12:54:15",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/12/24661618_small-e1798648617345.jpg"
+        "url": "https://www.oasport.it/2026/12/sport-in-tv-gli-eventi-piu-visti-in-chiaro-nel-2026-la-finale-di-sinner-a-wimbledon-cede-il-passo-ad-un-altro-torneo/",
+        "published": "Thu, 31 Dec 2026 18:28:44",
+        "image": "https://www.oasport.it/wp-content/uploads/2026/12/24427646_small-e1798739937499.jpg"
       },
       {
         "id": 105,
-        "title": "Yeman Crippa cade alla BOclassic e non sfata il tabù. Francesco Guerra sul podio, Degefa fa saltare il banco",
-        "summary": "Yeman Crippa si era presentato con grandissime ambizioni alla BOclassic, la tradizionale Corsa di San Silvestro che si disputa lungo le vie del centro di Bolzano, in una splendida cornice caratterizzata dal mercatino di Natale più antico d’Italia. Il 30enne tr",
+        "title": "Volley, l’Italia verso i Mondiali 2027: tanti possibili volti nuovi tra i convocati. Zlatanov e Frascio intrigano",
+        "summary": "Vincere tre Mondiali consecutivi. Un’impresa che all’Italia della pallavolo è già riuscita fra il 1990 e il 1998 e che la generazione di Simone Giannelli e Alessandro Michieletto proverà a replicare a settembre in Polonia. Ferdinando De Giorgi si appresta ad a",
         "category": "sport",
         "source": "OA Sport",
-        "url": "https://www.oasport.it/2026/12/yeman-crippa-cade-alla-boclassic-e-non-sfata-il-tabu-francesco-guerra-sul-podio-degefa-fa-saltare-il-banco/",
-        "published": "Thu, 31 Dec 2026 12:33:18",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/11/24906888_small-e1793563147114.jpg"
+        "url": "https://www.oasport.it/2026/12/volley-litalia-verso-i-mondiali-2027-tanti-possibili-volti-nuovi-tra-i-convocati-zlatanov-e-frascio-intrigano/",
+        "published": "Thu, 31 Dec 2026 18:00:20",
+        "image": "https://www.oasport.it/wp-content/uploads/2026/12/Diego-Frascio-20.12.2026.jpg"
       },
       {
         "id": 106,
-        "title": "Lorenzo Musetti scala la classifica dei guadagni! Che volo nel Prize Money Ranking: se contassero i milioni delle esibizioni…",
-        "summary": "Lorenzo Musetti ha guadagnato 2,04 milioni di dollari nel corso della stagione appena terminata, considerando esclusivamente gli assegni percepiti in base ai risultati conseguiti nei tornei ufficiali del circuito ATP. Il tennista italiano ha dovuto fare i cont",
+        "title": "L’anno che verrà. Un 2027 di grandi sfide per l’Italia tra incognite, conferme e nuovi obiettivi",
+        "summary": "Si è concluso un altro anno trionfale per l’Italia, l’ennesimo di questa epoca d’oro. Nell’ultimo numero di Azzurra, che potete leggere gratuitamente nell’apposita sezione, abbiamo assegnato un altissimo 9,5 allo sport tricolore. Il tempo non consente tuttavia",
         "category": "sport",
         "source": "OA Sport",
-        "url": "https://www.oasport.it/2026/12/lorenzo-musetti-scala-la-classifica-dei-guadagni-che-volo-nel-prize-money-ranking-se-contassero-i-milioni-delle-esibizioni/",
-        "published": "Thu, 31 Dec 2026 12:15:24",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/12/IPA92857800-1.jpg"
+        "url": "https://www.oasport.it/2026/12/lanno-che-verra-un-2027-di-grandi-sfide-per-litalia-tra-incognite-conferme-e-nuovi-obiettivi/",
+        "published": "Thu, 31 Dec 2026 18:00:00",
+        "image": "https://www.oasport.it/wp-content/uploads/2026/12/Gemini_Generated_Image_482dc0ac8ed410ae.jpeg"
       },
       {
         "id": 107,
-        "title": "ATP Brisbane 2027: chi parteciperà? Inizia la difesa di Zverev al n.1",
-        "summary": "Il 2026 tennistico è andato in archivio con un doppio trionfo italiano: prima la Coppa Davis e poi la vittoria di Lorenzo Musetti al Six Kings Slam. Terminata questa stagione è già tempo di pensare alla prossima, che comincerà ovviamente dall’Australia. Uno de",
+        "title": "Dopo Sinner (due volte), ecco Musetti: albo d’oro interamente italiano al Six Kings Slam!",
+        "summary": "Jannik Sinner, Jannik Sinner, Lorenzo Musetti. Teoricamente è il Six Kings Slam, praticamente lo si dovrebbe chiamare in italiano lo Slam dei Sei Re. A Riad hanno vinto solo i due giocatori che anno infiammato in maniera particolare gli ultimi anni del tennis ",
         "category": "sport",
         "source": "OA Sport",
-        "url": "https://www.oasport.it/2026/12/atp-brisbane-2027-chi-partecipera-inizia-la-difesa-di-zverev-al-n-1/",
-        "published": "Thu, 31 Dec 2026 12:00:02",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/11/Alexander-Zverev-LaPresse-8-e1795622400142.jpg"
+        "url": "https://www.oasport.it/2026/12/dopo-sinner-due-volte-ecco-musetti-albo-doro-interamente-italiano-al-six-kings-slam/",
+        "published": "Thu, 31 Dec 2026 17:55:42",
+        "image": "https://www.oasport.it/wp-content/uploads/2026/12/IPA92860046.jpg"
       },
       {
         "id": 108,
-        "title": "Quanti soldi guadagna chi vince i Mondiali di freccette? Montepremi a sorpresa. Tabellone ai quarti, Littler favorito",
-        "summary": "Il tabellone dei Mondiali 2027 di freccette si è allineato ai quarti di finale, che andranno in scena venerdì 1° gennaio a partire dalle ore 13.30 italiane. Chi si sfiderà al mitico Ally Pally di Londra? Nella parte alta sono previsti due derby inglesi: Luke L",
+        "title": "Tournée 4 Trampolini Garmisch-Partenkirchen 2027: tutti i qualificati e gli accoppiamenti del sistema KO system",
+        "summary": "Tournée dei 4 Trampolini, è tempo di andare a scoprire quali saranno gli accoppiamenti della gara che domani aprirà il 2027 a Garmisch-Partenkirchen, la seconda delle due tappe tedesche del trofeo più ambito del salto con gli sci. Di sicuro sono diverse le sit",
         "category": "sport",
         "source": "OA Sport",
-        "url": "https://www.oasport.it/2026/12/quanti-soldi-guadagna-chi-vince-i-mondiali-di-freccette-montepremi-a-sorpresa-tabellone-ai-quarti-littler-favorito/",
-        "published": "Thu, 31 Dec 2026 11:51:13",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/12/IPA91210954-1.jpg"
+        "url": "https://www.oasport.it/2026/12/tournee-4-trampolini-garmisch-partenkirchen-2027-tutti-i-qualificati-e-gli-accoppiamenti-del-sistema-ko-system/",
+        "published": "Thu, 31 Dec 2026 17:40:33",
+        "image": "https://www.oasport.it/wp-content/uploads/2026/12/25062187_small-e1798737918765.jpg"
       },
       {
         "id": 109,
-        "title": "Vale di più la Racchetta d’Oro di Musetti o quelle di Sinner? Il prezzo al grammo, il bene rifugio, il mercato oscillante",
-        "summary": "Se Lorenzo Musetti si presentasse oggi in una piazza di scambio oro con in mano la Gold Raquet, conquistata ieri sera trionfando al Six Kings Slam, sarebbe sicuramente un cliente ben gradito al banco, visto che porterebbe con sé circa quattro chilogrammi di me",
+        "title": "Tournée 4 Trampolini: Domen Prevc risorge e guida la qualificazione a Garmisch-Partenkirchen",
+        "summary": "Continua la resurrezione di Domen Prevc, che realmente può essere definita tale a seguito sia del secondo posto di Oberstdorf che, soprattutto, dell’essere leader al termine della qualificazione in quel di Garmisch-Partenkirchen. Lo sloveno ha trovato la forma",
         "category": "sport",
         "source": "OA Sport",
-        "url": "https://www.oasport.it/2026/12/vale-di-piu-la-racchetta-doro-di-musetti-o-quelle-di-sinner-il-prezzo-al-grammo-il-bene-rifugio-il-mercato-oscillante/",
-        "published": "Thu, 31 Dec 2026 11:22:35",
-        "image": "https://www.oasport.it/wp-content/uploads/2026/12/IPA92859908-1.jpg"
+        "url": "https://www.oasport.it/2026/12/tournee-4-trampolini-domen-prevc-risorge-e-guida-la-qualificazione-a-garmisch-partenkirchen/",
+        "published": "Thu, 31 Dec 2026 17:20:43",
+        "image": "https://www.oasport.it/wp-content/uploads/2026/12/IPA92867717-scaled.jpg"
       },
       {
         "id": 111,
-        "title": "Calcio: Venezia a Torino senza Juan Jesus, torna Yeboah in attacco",
-        "summary": "Recuperato anche Kike Perez, ballottaggi a centrocampo",
+        "title": "Calcio: Lecce, Berisha e Pierotti migliorano per la partita a Como",
+        "summary": "Ancora fuori Ilic e Gandelman. Calabrò conferma il 4-3-3",
         "category": "sport",
         "source": "ANSA Sport",
-        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-venezia-a-torino-senza-juan-jesus-torna-yeboah-in-attacco_cc7d13ce-94da-40a9-bdb4-c4ca285ec5b2.html",
-        "published": "Thu, 31 Dec 2026 11:57:40",
+        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-lecce-berisha-e-pierotti-migliorano-per-la-partita-a-como_367aeed7-b135-4d16-a07d-c5ba6e8ac404.html",
+        "published": "Thu, 31 Dec 2026 17:20:09",
         "image": null
       },
       {
         "id": 112,
-        "title": "Nba: 13ma vittoria consecutiva per i Celtics, male i 76ers",
-        "summary": "Continua la serie positiva per Boston grazie a Tatum, George e Pritchard",
+        "title": "Djokovic dopo la sconfitta al Six Kings: 'Musetti ha giocato in modo incredibile'",
+        "summary": "Il serbo: \"Ho dato tutto, si sarà visto. Voglio tornare l'anno prossimo\"",
         "category": "sport",
         "source": "ANSA Sport",
-        "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/31/nba-13ma-vittoria-consecutiva-per-i-celtics-male-i-76ers_3a2d7f29-53d8-42e2-93ea-3d32ca710eeb.html",
-        "published": "Thu, 31 Dec 2026 11:07:21",
+        "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/31/djokovic-dopo-la-sconfitta-al-six-kings-musetti-ha-giocato-in-modo-incredibile_f3a6b3f4-ee5d-40d4-b052-2daf079af6f3.html",
+        "published": "Thu, 31 Dec 2026 17:17:26",
         "image": null
       },
       {
         "id": 113,
-        "title": "Udinese: infermeria svuotata, unico dubbio il partner di Zaniolo in attacco",
-        "summary": "Si giocano una maglia Gueye e Bayo, Ekkelenkamp arretra a centrocampo",
+        "title": "Calcio: Frosinone, Oyono si ferma per infortunio",
+        "summary": "Il terzino ha un problema alla caviglia destra. Tempi di recupero incerti",
         "category": "sport",
         "source": "ANSA Sport",
-        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/udinese-infermeria-svuotata-unico-dubbio-il-partner-di-zaniolo-in-attacco_3a931bca-1baa-44e2-ab9b-9a637d0f9d82.html",
-        "published": "Thu, 31 Dec 2026 10:29:31",
+        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-frosinone-oyono-si-ferma-per-infortunio_f0678e8f-4115-4964-a268-b9a47e11031c.html",
+        "published": "Thu, 31 Dec 2026 17:18:04",
         "image": null
       },
       {
         "id": 114,
-        "title": "Sinner saluta il 2026, \"La seconda metà non come volevo ma grato per tutto\"",
-        "summary": "Gli auguri del campione sui social, \"Buon anno nuovo a tutti\"",
+        "title": "Genoa: primo allenamento per Lucca, già a disposizione a Cagliari",
+        "summary": "Out Colombo, Messias e Nuredini. Vitinha verso cessione proprio al club sardo",
         "category": "sport",
         "source": "ANSA Sport",
-        "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/31/sinner-saluta-il-2026-la-seconda-meta-non-come-volevo-ma-grato-per_c5a6bd13-9ee5-4bcd-94d2-cbc6de5dd576.html",
-        "published": "Thu, 31 Dec 2026 11:55:26",
+        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/genoa-primo-allenamento-per-lucca-gia-a-disposizione-a-cagliari_cea250da-07ef-4f17-a07c-aa8ff02d0f5b.html",
+        "published": "Thu, 31 Dec 2026 17:09:47",
+        "image": null
+      },
+      {
+        "id": 115,
+        "title": "Manchester United: Mainoo, \"i metodi di Pochettino cominciano a dare frutti\"",
+        "summary": "Con nuovo allenatore due vittorie nelle ultime due partite",
+        "category": "sport",
+        "source": "ANSA Sport",
+        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/manchester-united-mainoo-i-metodi-di-pochettino-cominciano-a-dare-frutti_bcc6ad51-d37a-4232-9bb5-d289cac53471.html",
+        "published": "Thu, 31 Dec 2026 16:43:29",
         "image": null
       },
       {
         "id": 117,
-        "title": "Eurolega: Virtus Bologna-Olimpia Milano 84-100",
-        "summary": "Nono successo di fila dei lombardi, avanti per tutto l'incontro",
+        "title": "Calcio: Cagliari in emergenza con il Genoa tra infortuni e mercato",
+        "summary": "In uscita Mina, Kevin Carlos e Nzola. Pisacane recupera Mendy",
         "category": "sport",
         "source": "ANSA Sport",
-        "url": "https://www.ansa.it/sito/notizie/sport/basket/2026/12/30/eurolega-virtus-bologna-olimpia-milano-84-100_40708859-6b56-4c4c-9bbd-fb02be36ff22.html",
-        "published": "Wed, 30 Dec 2026 23:14:00",
+        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-cagliari-in-emergenza-con-il-genoa-tra-infortuni-e-mercato_91ace35e-dea0-408f-95d5-35080002d0ac.html",
+        "published": "Thu, 31 Dec 2026 15:52:45",
         "image": null
       },
       {
         "id": 118,
-        "title": "Tennis: Musetti piega Djokovic e vince il Six Kings Slam",
-        "summary": "Maratona di 3 set a Riad, l'azzurro succede a Sinner. \"Gran finale di anno per me\"",
+        "title": "Calcio: Udinese-Napoli vietata ai residenti nella provincia partenopea",
+        "summary": "Il prefetto ha anche disposto vendita settore ospiti solo con tessera tifoso",
         "category": "sport",
         "source": "ANSA Sport",
-        "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/tennis-musetti-batte-djokovic-e-vince-il-six-kings-slam_194202da-b0e2-4e17-8725-35c00b149a09.html",
-        "published": "Thu, 31 Dec 2026 13:58:03",
+        "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/31/calcio-udinese-napoli-vietata-ai-residenti-nella-provincia-partenopea_74af49a1-4816-4b11-80c0-caec5dbb9fa7.html",
+        "published": "Thu, 31 Dec 2026 15:42:19",
         "image": null
       },
       {
         "id": 119,
-        "title": "Musetti batte Djokovic e vince il Six Kings Slam",
-        "summary": "L'italiano si impone in tre set per 6-2, 5-7, 7-6.",
+        "title": "Atletica: Battocletti cala il poker e vince la sua quarta BOclassic",
+        "summary": "Guerra eccezionale secondo, Crippa quinto dopo una caduta",
         "category": "sport",
         "source": "ANSA Sport",
-        "url": "https://www.ansa.it/sito/notizie/sport/tennis/2026/12/30/musetti-batte-djokovic-e-vince-il-six-kings-slam_1946f4bc-52d1-423c-9888-d07e302bf458.html",
-        "published": "Wed, 30 Dec 2026 22:19:12",
+        "url": "https://www.ansa.it/sito/notizie/sport/altrisport/2026/12/31/atletica-battocletti-cala-il-poker-e-vince-la-sua-quarta-boclassic_2fdf3c3a-80eb-4272-90fe-2efd44da062a.html",
+        "published": "Thu, 31 Dec 2026 17:23:34",
         "image": null
       }
     ],
     "basket": [
       {
-        "id": 122,
-        "title": "Barcellona, Paolo Galbiati favorito per il dopo Sekulic secondo RAC1",
-        "summary": "Il tecnico italiano sarebbe la prima scelta dei catalani. È senza squadra dall’addio al Baskonia di ottobre L'articolo Barcellona, Paolo Galbiati favorito per il dopo Sekulic secondo RAC1 proviene da Sportando .",
+        "id": 121,
+        "title": "Reyer Venezia-APU Udine | La situazione e dove vederla in tv",
+        "summary": "Umana Reyer Venezia - APU Old Wild West Udine domenica alle 18.00 (live su LBATV), Tessitori a -3 punti dai 2000 segnati in Serie A L'articolo Reyer Venezia-APU Udine | La situazione e dove vederla in tv proviene da Sportando .",
         "category": "basket",
         "source": "Sportando",
-        "url": "https://sportando.basketball/barcellona-paolo-galbiati-favorito-per-il-dopo-sekulic-secondo-rac1/",
-        "published": "Thu, 31 Dec 2026 13:31:35",
+        "url": "https://sportando.basketball/reyer-venezia-apu-udine-26-27/",
+        "published": "Thu, 31 Dec 2026 18:45:00",
+        "image": null
+      },
+      {
+        "id": 122,
+        "title": "Pallacanestro Cantù-Treviso Basket | La situazione e dove vederla in tv",
+        "summary": "Acqua S.Bernardo Cantù - Nutribullet Treviso Basket domenica alle 17.30 (live su LBATV), l'ex Green alla presenza numero 100 in Serie A L'articolo Pallacanestro Cantù-Treviso Basket | La situazione e dove vederla in tv proviene da Sportando .",
+        "category": "basket",
+        "source": "Sportando",
+        "url": "https://sportando.basketball/pallacanestro-cantu-treviso-basket-26-27/",
+        "published": "Thu, 31 Dec 2026 18:30:00",
         "image": null
       },
       {
         "id": 123,
-        "title": "Boulazac, ufficiale l’addio a Beverley: «Nessuno è al di sopra dell’istituzione»",
-        "summary": "Il club francese annuncia la separazione dalla guardia americana con un comunicato che richiama il valore del collettivo L'articolo Boulazac, ufficiale l’addio a Beverley: «Nessuno è al di sopra dell’istituzione» proviene da Sportando .",
+        "title": "Derthona Basket-Pallacanestro Trieste | La situazione e dove vederla in tv",
+        "summary": "Bertram Derthona Tortona - Pallacanestro Trieste domenica ore 17.00 (LBATV), Colbey Ross è l'ex di questa sfida L'articolo Derthona Basket-Pallacanestro Trieste | La situazione e dove vederla in tv proviene da Sportando .",
         "category": "basket",
         "source": "Sportando",
-        "url": "https://sportando.basketball/boulazac-ufficiale-laddio-a-beverley-nessuno-e-al-di-sopra-dellistituzione/",
-        "published": "Thu, 31 Dec 2026 13:28:59",
+        "url": "https://sportando.basketball/derthona-basket-pallacanestro-trieste-26-27/",
+        "published": "Thu, 31 Dec 2026 18:15:00",
         "image": null
       },
       {
         "id": 124,
-        "title": "Fortitudo, un dicembre tra luci e ombre: il bilancio di fine 2026 evidenzia i problemi delle rotazioni",
-        "summary": "Tre vittorie e tre sconfitte nel mese più complicato del calendario della Flats Service hanno evidenziato le difficoltà di rendimento di una parte del roster. L'articolo Fortitudo, un dicembre tra luci e ombre: il bilancio di fine 2026 evidenzia i problemi del",
+        "title": "Pallacanestro Reggiana-BC Roma | La situazione e dove vederla in tv",
+        "summary": "UNA Hotels Reggio Emilia - BC Roma sabato alle 20.00 (live su LBATV e Sky Sport Basket), Strautins è l'ex della partita L'articolo Pallacanestro Reggiana-BC Roma | La situazione e dove vederla in tv proviene da Sportando .",
         "category": "basket",
         "source": "Sportando",
-        "url": "https://sportando.basketball/fortitudo-un-dicembre-tra-luci-e-ombre-il-bilancio-di-fine-2026-evidenzia-i-problemi-delle-rotazioni/",
-        "published": "Thu, 31 Dec 2026 12:18:21",
-        "image": null
-      },
-      {
-        "id": 126,
-        "title": "Tezenis Verona, un solo risultato possibile a Trento per qualificarsi in questo weekend alla Frecciarossa Final Eight 2027",
-        "summary": "Road to Torino L'articolo Tezenis Verona, un solo risultato possibile a Trento per qualificarsi in questo weekend alla Frecciarossa Final Eight 2027 proviene da Sportando .",
-        "category": "basket",
-        "source": "Sportando",
-        "url": "https://sportando.basketball/tezenis-verona-un-solo-risultato-possibile-a-trento-per-qualificarsi-in-questo-weekend-alla-frecciarossa-final-eight-2027/",
-        "published": "Thu, 31 Dec 2026 11:45:00",
+        "url": "https://sportando.basketball/pallacanestro-reggiana-bc-roma-26-27/",
+        "published": "Thu, 31 Dec 2026 18:00:00",
         "image": null
       },
       {
         "id": 127,
-        "title": "Umana Reyer Venezia, un solo risultato possibile contro Udine per qualificarsi in questo weekend alla Frecciarossa Final Eight 2027",
-        "summary": "Road to Torino L'articolo Umana Reyer Venezia, un solo risultato possibile contro Udine per qualificarsi in questo weekend alla Frecciarossa Final Eight 2027 proviene da Sportando .",
+        "title": "Maxima Roma-Scafati Basket | La situazione e dove vederla in tv",
+        "summary": "Maxima Roma - Longobardi Scafati Basket sabato ore 20.30 (LBATV), chiude la giornata di anticipi del 14° turno di LBA Serie A SisalClub 2026/27 L'articolo Maxima Roma-Scafati Basket | La situazione e dove vederla in tv proviene da Sportando .",
         "category": "basket",
         "source": "Sportando",
-        "url": "https://sportando.basketball/umana-reyer-venezia-un-solo-risultato-possibile-contro-udine-per-qualificarsi-in-questo-weekend-alla-frecciarossa-final-eight-2027/",
-        "published": "Thu, 31 Dec 2026 11:30:00",
+        "url": "https://sportando.basketball/maxima-roma-scafati-basket-lba-26-27/",
+        "published": "Thu, 31 Dec 2026 17:30:00",
         "image": null
       },
       {
         "id": 128,
-        "title": "Barcellona, Aleksander Sekulic a rischio esonero: oggi la riunione sul futuro",
-        "summary": "Il ko per 101-75 contro l’Efes aggrava la crisi. Secondo Mundo Deportivo, il tecnico è «più fuori che dentro» L'articolo Barcellona, Aleksander Sekulic a rischio esonero: oggi la riunione sul futuro proviene da Sportando .",
+        "title": "Aquila Trento-Scaligera Verona | La situazione e dove vederla in tv",
+        "summary": "Dolomiti Energia Trentino - Tezenis Verona Verona sabato ore 20.00 (live su LBATV), terza sfida tra le due squadre L'articolo Aquila Trento-Scaligera Verona | La situazione e dove vederla in tv proviene da Sportando .",
         "category": "basket",
         "source": "Sportando",
-        "url": "https://sportando.basketball/barcellona-aleksander-sekulic-a-rischio-esonero-oggi-la-riunione-sul-futuro/",
-        "published": "Thu, 31 Dec 2026 10:50:37",
-        "image": null
-      },
-      {
-        "id": 129,
-        "title": "Maxima Roma, tutte le possibilità per qualificarsi alla Frecciarossa Final Eight 2027 in questo weekend",
-        "summary": "Road to Torino L'articolo Maxima Roma, tutte le possibilità per qualificarsi alla Frecciarossa Final Eight 2027 in questo weekend proviene da Sportando .",
-        "category": "basket",
-        "source": "Sportando",
-        "url": "https://sportando.basketball/maxima-roma-tutte-le-possibilita-per-qualificarsi-alla-frecciarossa-final-eight-2027-in-questo-weekend/",
-        "published": "Thu, 31 Dec 2026 10:45:00",
+        "url": "https://sportando.basketball/aquila-trento-scaligera-verona-26-27/",
+        "published": "Thu, 31 Dec 2026 17:15:00",
         "image": null
       }
     ],
     "juventus": [
       {
-        "id": 130,
-        "title": "Bene Vicario, disastro Di Gregorio. Le pagelle 2026 dei portieri",
-        "summary": "I portieri <h2>Di Gregorio - 4,5</h2> Non riesce a trasmettere sicurezza al reparto, alternando qualche intervento discreto a errori pesanti e incertezze che finiscono per condizionare la squadra.",
-        "category": "juventus",
-        "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/approfondimenti/vicario-disastro-gregorio-pagelle-2026-portieri-806239",
-        "published": "Thu, 31 Dec 2026 15:30:22",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/5a/5abd0c2c75d81d48c66a13e71159cbcf-37467-oooz0000.jpeg"
-      },
-      {
         "id": 131,
-        "title": "Garnacho apre alla Roma, contatti con il Chelsea",
-        "summary": "La Roma potrebbe rappresentare la prossima tappa della carriera di Alejandro Garnacho.",
+        "title": "Greenwood costa troppo: 65 milioni per un profilo particolare, operazione che non convince",
+        "summary": "Mason Greenwood è uno dei nomi accostati alla Juventus nelle ultime ore come possibile sostituto di Kenan Yildiz, qualora il talento turco dovesse trasferirsi al Paris Saint-Germain, l'indiscrezione proveniente dalla Turchia, rilanciata an ...",
         "category": "juventus",
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/altre-notizie/garnacho-apre-roma-contatti-chelsea-806348",
-        "published": "Thu, 31 Dec 2026 15:22:03",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/f4/f4a282bc127f32e59aab1798a7ed7070-75235-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/calciomercato/greenwood-costa-troppo-65-profilo-particolare-operazione-convince-806283",
+        "published": "Fri, 01 Jan 2027 00:14:12",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/69/69a4ded24fe2fc217b890899e7ce35c1-62899-oooz0000.jpeg"
       },
       {
         "id": 132,
-        "title": "Inter, rinnovo Thuram in salita, c'è distanza tra le parti sull'ingaggio",
-        "summary": "Il futuro di Marcus Thuram all'Inter passa anche attraverso le trattative per il prolungamento dell'attuale accordo, valido fino al 2028.",
+        "title": "Sorloth apre al Fenerbahce: l'Atletico chiede 20-25 milioni, decisiva una clausola",
+        "summary": "Si complica la pista Alexander Sorloth per la Juventus, l'attaccante norvegese dell'Atletico Madrid sarebbe finito nel mirino del Fenerbahce, che avrebbe già avviato i contatti con la dirigenza spagnola per conoscere le condizioni di u ...",
         "category": "juventus",
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/altre-notizie/inter-rinnovo-thuram-salita-distanza-parti-ingaggio-806347",
-        "published": "Thu, 31 Dec 2026 15:11:35",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/a2/a2e51e503ea0c1baa3807fe41ab6e020-31460-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/calciomercato/sorloth-apre-fenerbahce-atletico-chiede-20-25-milioni-decisiva-clausola-806235",
+        "published": "Fri, 01 Jan 2027 00:00:53",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/bd/bd73796f950739bd0a4c5fdd2ff8f699-12940-oooz0000.jpeg"
       },
       {
         "id": 133,
-        "title": "L'ex Juve Ramsey chiamato a rilanciare il Bristol City, debutto a Capodanno contro il West Ham",
-        "summary": "Nuova avventura in panchina per Aaron Ramsey. L'ex centrocampista di Arsenal e Juventus è stato scelto dal Bristol City per tentare di risollevare le sorti di una stagione particolarmente complicata.",
-        "category": "juventus",
-        "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/altre-notizie/juve-ramsey-chiamato-rilanciare-bristol-city-debutto-capodanno-west-ham-806346",
-        "published": "Thu, 31 Dec 2026 15:00:24",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/8c/8cdea5a598d95a8481281f65fcc4080d-49162-oooz0000.jpeg"
-      },
-      {
-        "id": 134,
-        "title": "Bakola nel mirino della Juventus, concorrenza del Napoli e ostacolo Sassuolo",
-        "summary": "Darryl Bakola è uno dei profili seguiti con maggiore attenzione dalla Juventus per rinforzare il centrocampo.",
-        "category": "juventus",
-        "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/calciomercato/bakola-mirino-juventus-concorrenza-napoli-ostacolo-sassuolo-806345",
-        "published": "Thu, 31 Dec 2026 14:51:26",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/0f/0f262eaa21d3ca17267f78413b5b51a4-15148-oooz0000.jpeg"
-      },
-      {
-        "id": 135,
-        "title": "Caporale: \"Fagioli fu scartato dalla Juve, non so se sia un buon sostituto di Lobotka\"",
-        "summary": "Carlo Caporale è intervenuto a Radio Tutto Napoli per commentare le ultime indiscrezioni di mercato sul Napoli.",
-        "category": "juventus",
-        "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/altre-notizie/caporale-fagioli-scartato-juve-so-buon-sostituto-lobotka-806344",
-        "published": "Thu, 31 Dec 2026 14:42:38",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/63/63deed84148da02baf44d0d3f3645099-40931-oooz0000.jpeg"
-      },
-      {
-        "id": 137,
         "title": "Calciomercato Juventus h24 - Tre colpi se parte Yildiz. Il PSG azzera il debito per Kolo Muani? Non solo Varela in attacco. Douglas Luiz via? Woltemade, spunta il Bayern per giugno. Nuovi contatti per Raum",
-        "summary": "13:51 - Da Bernasconi a Varela, il piano di mercato in caso di addio di Yildiz - (Leggi qui) 12:02 - Balogun esce dai radar della Juve: l'attaccante vicino al Fenerbahce - (Leggi qui) 11:53 - Yildiz, Sportmediaset: il PSG \"azzera\" ...",
+        "summary": "23:51 - Juventus, pressing sull'Avellino per la cessione di Pietrelli - (Leggi qui) 23:00 - Juventus, l'Atalanta respinge l'offerta per Bernasconi: le alternative per la fascia - (Leggi qui) 22:51 - Juventus, il retroscena ...",
         "category": "juventus",
         "source": "TuttoJuve",
         "url": "https://www.tuttojuve.com/calciomercato/calciomercato-806279",
-        "published": "Thu, 31 Dec 2026 14:24:00",
+        "published": "Thu, 31 Dec 2026 23:55:00",
         "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/ab/ab8e5ca20fee08995ec7a5529acdf3be-37418-oooz0000.jpeg"
       },
       {
-        "id": 138,
-        "title": "Under 20, Juventus-Bologna: tutte le informazioni sulla diretta",
-        "summary": "Primo impegno del nuovo anno tra le mura amiche per la Juventus Under 20, attesa dal confronto con il Bologna nella diciassettesima giornata del campionato Primavera 1.",
+        "id": 134,
+        "title": "Juventus, pressing sull'Avellino per la cessione di Pietrelli",
+        "summary": "Il mercato invernale dell'Avellino entra nel vivo.",
         "category": "juventus",
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/settore-giovanile/under-20-juventus-bologna-informazioni-diretta-806342",
-        "published": "Thu, 31 Dec 2026 14:22:06",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/77/7780a2accec520f613db7389d3bb5cf9-79901-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/altre-notizie/juventus-pressing-avellino-cessione-pietrelli-806413",
+        "published": "Thu, 31 Dec 2026 23:51:52",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/d0/d0a4085ffb9eeff00a631a3f4d9ce107-90442-oooz0000.jpeg"
+      },
+      {
+        "id": 135,
+        "title": "Bologna, mercato in fermento prima della Juventus: due big rossoblù nel mirino dei club turchi",
+        "summary": "Il calciomercato movimenta la settimana di avvicinamento del Bologna alla sfida casalinga contro la Juventus. Due protagonisti della formazione emiliana sono finiti nel mirino di altrettante società turche.",
+        "category": "juventus",
+        "source": "TuttoJuve",
+        "url": "https://www.tuttojuve.com/calciomercato/bologna-mercato-fermento-juventus-big-rossoblu-mirino-club-turchi-806412",
+        "published": "Thu, 31 Dec 2026 23:42:45",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/15/1529ffde5eab5b4892737d8a118c22f2-71672-oooz0000.jpeg"
+      },
+      {
+        "id": 136,
+        "title": "\"Figli del 4 Maggio\", donati oltre 12mila euro alla Fondazione Allegra Agnelli",
+        "summary": "La memoria del Grande Torino continua a tradursi in iniziative concrete di solidarietà.",
+        "category": "juventus",
+        "source": "TuttoJuve",
+        "url": "https://www.tuttojuve.com/altre-notizie/figli-4-maggio-donati-12mila-euro-fondazione-allegra-agnelli-806411",
+        "published": "Thu, 31 Dec 2026 23:30:00",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/9b/9b9239d64ac0e46e75a4f9e38119fc99-54495-oooz0000.jpeg"
+      },
+      {
+        "id": 137,
+        "title": "Galassia Exor - Ferrari, il caso Horner agita Maranello: Vigna avrebbe minacciato le dimissioni. Elkann chiamato alla scelta",
+        "summary": "La Ferrari chiude il 2026 in un clima di forte incertezza sulla futura organizzazione della Scuderia.",
+        "category": "juventus",
+        "source": "TuttoJuve",
+        "url": "https://www.tuttojuve.com/altre-notizie/galassia-exor-ferrari-horner-agita-maranello-vigna-minacciato-dimissioni-elkann-chiamato-scelta-806410",
+        "published": "Thu, 31 Dec 2026 23:22:40",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/5b/5bcc20fbae87c432204e240c3215d09f-04940-oooz0000.jpeg"
+      },
+      {
+        "id": 138,
+        "title": "Basha avverte la Juventus: \"Il Toro ha le capacità per mettere in difficoltà i bianconeri\"",
+        "summary": "Evitare gli errori individuali e sfruttare la discontinuità della Juventus. È questa la ricetta indicata da Migjen Basha per il Torino in vista del derby della Mole, in programma tra una settimana.",
+        "category": "juventus",
+        "source": "TuttoJuve",
+        "url": "https://www.tuttojuve.com/altre-notizie/basha-avverte-juventus-il-toro-capacita-mettere-difficolta-bianconeri-806409",
+        "published": "Thu, 31 Dec 2026 23:11:09",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/40/40ed941c06f6d8903dbe8a482e79fb7f-82230-oooz0000.jpeg"
       },
       {
         "id": 139,
-        "title": "Ceravolo: \"Alle cifre di cui si parla, giusto cedere Yildiz\"",
-        "summary": "Franco Ceravolo, ex dirigente della Juventus, ha commentato le voci di un possibile trasferimento di Kenan Yildiz al Paris Saint-Germain e le prospettive del club bianconero che nell'ultima partita del 2026 sembra aver ritrovato qualche certezza.",
+        "title": "Juventus, l'Atalanta respinge l'offerta per Bernasconi: le alternative per la fascia",
+        "summary": "Le operazioni in uscita continuano a condizionare le strategie di mercato della Juventus, indipendentemente dagli sviluppi della vicenda Yildiz.",
         "category": "juventus",
         "source": "TuttoJuve",
-        "url": "https://www.tuttojuve.com/altre-notizie/ceravolo-alle-cifre-parla-giusto-cedere-yildiz-806341",
-        "published": "Thu, 31 Dec 2026 14:11:49",
-        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/a7/a7ce9858a4dec01b813a953283af3052-61957-oooz0000.jpeg"
+        "url": "https://www.tuttojuve.com/calciomercato/juventus-atalanta-respinge-offerta-bernasconi-alternative-fascia-806408",
+        "published": "Thu, 31 Dec 2026 23:00:00",
+        "image": "https://net-storage-auto.tcccdn.com/storage/tuttojuve.com/img_notizie/thumb3/e8/e8de124c88dfd26a7b615e31a5a8b249-55380-oooz0000.jpeg"
       },
       {
-        "id": 142,
-        "title": "Gil all’Atletico Madrid, dalle due espulsioni agli 0 dribbling subiti: i numeri stagionali dell’ex Juve confermano il suo potenziale",
-        "summary": "Gil all’Atletico Madrid, due cartellini rossi rimediati e zero dribbling subiti in 13 presenze da titolare: come sta andando la sua stagione in Spagna La prima metà di stagione di Javier Gil Puche all’Atlético Madrid offre indicazioni rilevanti anche in chiave",
+        "id": 140,
+        "title": "Adin Licina alla Cremonese, la Juventus prende appunti: numeri, crescita e il piano per l’estate",
+        "summary": "Dai 2 gol e 2 assist in Serie B alla rete in Coppa Italia: numeri, giocate e dati del classe 2007 in prestito alla Cremonese che la Juve valuterà in estate Il percorso di crescita di Adin Licina prosegue sotto i riflettori della Juventus, che continua a monito",
         "category": "juventus",
         "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/gil-atletico-madrid-ex-juve-numeri-stagione-news/",
-        "published": "Thu, 31 Dec 2026 12:10:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/05/Gil.jpg"
+        "url": "https://www.juventusnews24.com/adin-licina-cremonese-juventus-piano-estate-calciomercato-numeri-statistiche-stagione/",
+        "published": "Thu, 31 Dec 2026 21:15:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/licina.jpg"
+      },
+      {
+        "id": 141,
+        "title": "Vlahovic si è preso il Besiktas: 15 gol in 14 gare dopo l’addio a zero, è un rimpianto per la Juve?",
+        "summary": "Dalla freddezza ritrovata in area di rigore alle difficoltà in campo internazionale: ecco come sta andando davvero la stagione del serbo in Turchia L’addio a parametro zero dalla Juventus in estate, arrivato dopo il mancato rinnovo del contratto, aveva lasciat",
+        "category": "juventus",
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/vlahovic-besiktas-numeri-statistiche-rimpianto-juventus-calciomercato/",
+        "published": "Thu, 31 Dec 2026 20:15:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/vlahovic.jpg"
       },
       {
         "id": 143,
-        "title": "Mbangula ritrova il suo passato in Bologna Juve, sempre decisivo, ma poco minutaggio: come sta andando la sua stagione",
-        "summary": "Samuel Mbangula ritroverà la Juventus da ex con la maglia del Bologna, il belga ha fornito sempre buone prestazioni: ecco come sta andando la sua stagione Domenica 3 gennaio alle 20:45 ripartirà il campionato della Juventus che affronterà in trasferta il Bolog",
+        "title": "Spalletti, luci e ombre di un 2026 in bianconero: dalle 600 panchine al nodo continuità",
+        "summary": "Tra il traguardo storico in Serie A e la fiducia della società: luci, ombre e numeri di una stagione in cui la Juventus cerca ancora la continuità perduta Il 2026 di Luciano Spalletti sulla panchina della Juventus è stato un anno intenso, ricco di contrasti, t",
         "category": "juventus",
         "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/mbangula-bologna-juve-passato-numeri-stagione-news/",
-        "published": "Thu, 31 Dec 2026 11:10:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2025/02/Mbangula-e1739310434726.jpg"
+        "url": "https://www.juventusnews24.com/spalletti-2026-juventus-analisi-risultati-futuro/",
+        "published": "Thu, 31 Dec 2026 18:15:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/spalletti-6.jpg"
       },
       {
         "id": 144,
-        "title": "Pjanic convinto: «Alajbegovic avrà un percorso importante e si imporrà alla Juve. Al club mancano i senatori e Andrea Agnelli»",
-        "summary": "Intervista a Miralem Pjanic: «Alajbegovic avrà un percorso importante e si imporrà alla Juve. Al club mancano i senatori e Andrea Agnelli» Miralem Pjanic, ex centrocampista della Juventus e mediatore nella trattativa che ha portato Alajbegovic a Torino, è stat",
+        "title": "Juventus con e senza Yildiz: i numeri svelano una grande verità! Quando manca il numero 10…Il confronto non lascia dubbi",
+        "summary": "C’è una Juventus con e una senza Kenan Yildiz: i numeri e il rendimento con la presenza o meno in campo del numero 10 Le insistenti voci di calciomercato che accostano Kenan Yildiz al PSG accendono il dibattito sul peso specifico del talento turco all’interno ",
         "category": "juventus",
         "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/pjanic-alajbegovic-juve-senatori-andrea-agnelii-intervista/",
-        "published": "Thu, 31 Dec 2026 10:20:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/08/pjanic.jpeg"
+        "url": "https://www.juventusnews24.com/juventus-con-senza-yildiz-numeri-statistiche-psg-analisi-risultati/",
+        "published": "Thu, 31 Dec 2026 17:15:00",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/spalletti-yildiz.jpg"
       },
       {
-        "id": 145,
+        "id": 147,
+        "title": "Il recap di fine 2026, il bilancio sul settore giovanile della Juventus: analisi, statistiche e giovani più in evidenza",
+        "summary": "2026 in archivio, è tempo di conti. Il primissimo bilancio stagionale sull’andamento delle Under della Juventus. Dall’U18 di Panzanaro all’U15 di Marchio, ecco il resoconto Ci avviciniamo sempre di più alla chiusura del 2026, con questo è tempo di bilanci in c",
+        "category": "juventus",
+        "source": "JuventusNews24",
+        "url": "https://www.juventusnews24.com/il-recap-2026-settore-giovanile-juventus-under-18-17-16-15-analisi/",
+        "published": "Thu, 31 Dec 2026 15:32:37",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-18-at-15.19.43-2-e1792742988710.jpeg"
+      },
+      {
+        "id": 148,
         "title": "Ultimissime Juve LIVE: Spalletti protegge Yildiz, parla Pjanic",
         "summary": "Ultimissime Juve LIVE, tutte le notizie del giorno in tempo reale. Le ultime ore della giornata in casa bianconera Ultimissime Juve live: rimanete aggiornati con tutte le notizie più rilevanti che riguardano la Juventus. Le informazioni vengono costantemente a",
         "category": "juventus",
         "source": "JuventusNews24",
         "url": "https://www.juventusnews24.com/ultimissime-juve-live-notizie-tempo-reale/",
-        "published": "Thu, 31 Dec 2026 10:00:00",
+        "published": "Thu, 31 Dec 2026 15:00:00",
         "image": "https://www.juventusnews24.com/wp-content/uploads/2026/05/Yildiz-1.jpg"
       },
       {
-        "id": 146,
-        "title": "Calciomercato Juve LIVE: anche l’Arsenal su Yildiz, intreccio con Kolo Muani",
-        "summary": "Segui con noi tutte le trattative di calciomercato Juve in tempo reale: indiscrezioni, incontri e affari conclusi Il calciomercato Juve non si ferma mai. La dirigenza bianconera è già al lavoro da settimane per individuare i profili giusti nel mercato invernal",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/ultimissime-calciomercato-juve/",
-        "published": "Thu, 31 Dec 2026 10:00:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/yildiz-4.jpg"
-      },
-      {
-        "id": 147,
-        "title": "Yildiz venduto al PSG? Kenan vorrebbe andarsene solo in un modo. Ed ecco come Spalletti sta gestendo la situazione",
-        "summary": "Yildiz venduto al PSG? Kenan vorrebbe andarsene solo in un modo. Ed ecco come Spalletti sta gestendo la situazione Davanti ai cancelli della Continassa, in questi giorni i tifosi non perdono occasione per lanciare il loro appello: «Kenan, resta con noi». Kenan",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/yildiz-venduto-psg-kenan-addio-senza-strappi-spalletti/",
-        "published": "Thu, 31 Dec 2026 09:20:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/03/yildiz-spalletti.jpg"
-      },
-      {
-        "id": 148,
-        "title": "Kolo Muani Juve, debito saldato grazie all’affare Yildiz col PSG? Lo scenario",
-        "summary": "Kolo Muani Juve, debito saldato grazie all’affare Yildiz col PSG? L’intreccio di mercato tra i due club Il nuovo intreccio di mercato tra Juventus e Paris Saint-Germain riporta alla luce un credito definito la scorsa estate e non ancora saldato del tutto. Se d",
-        "category": "juventus",
-        "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/kolo-muani-juve-debito-saldato-affare-yildiz-psg-situazione/",
-        "published": "Thu, 31 Dec 2026 08:20:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/11/Kolo-Muani-6.jpg"
-      },
-      {
         "id": 149,
-        "title": "Yildiz-PSG, è stallo in attesa dell’offerta: si inserisce anche l’Arsenal. La richiesta della Juve ai due club",
-        "summary": "Yildiz al PSG, è stallo in attesa dell’offerta: si inserisce anche l’Arsenal. La richiesta della Juve ai due club per la cessione Non c’è soltanto il Paris Saint-Germain sulle tracce di Kenan Yildiz: il gioiello della Juventus, valutato oltre cento milioni, è ",
+        "title": "Dorgu alla Juventus, il futuro dell’esterno è già deciso: la verità sulla posizione del Manchester United",
+        "summary": "Dorgu alla Juventus, il Manchester United al momento non apre alla cessione dell’esterno. Si allontana, dunque, la possibilità di vederlo in bianconero Il mercato invernale si chiude in anticipo sul fronte Dorgu, almeno secondo gli ultimi aggiornamenti emersi ",
         "category": "juventus",
         "source": "JuventusNews24",
-        "url": "https://www.juventusnews24.com/yildiz-psg-stallo-offerta-inserimento-arsenal-richiesta-juve/",
-        "published": "Thu, 31 Dec 2026 07:23:00",
-        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/12/Yildiz-1.jpg"
+        "url": "https://www.juventusnews24.com/dorgu-alla-juventus-manchester-united-posizione-mercato/",
+        "published": "Thu, 31 Dec 2026 14:06:44",
+        "image": "https://www.juventusnews24.com/wp-content/uploads/2026/09/dorgu.jpg"
       }
     ],
     "fantacalcio": [
       {
         "id": 151,
-        "title": "Roma, cosa filtra sulla presenza di Hermoso contro il Frosinone! Su Wesley, Molina e Mancini...",
-        "summary": "AS Roma Training Session",
+        "title": "Romano - Napoli, accelerata del Besiktas per Rrahmani! I nuovi contatti e cosa filtra sulla trattativa",
+        "summary": "SSC Napoli v AC Milan - Serie A 2026/27",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/roma-hermoso-frosinone-wesley-molina-mancini-infortunio-tempi-di-recupero-fantacalcio/",
-        "published": "Thu, 31 Dec 2026 15:00:42",
-        "image": "https://static.sosfanta.com/2026/09/GettyImages-2293203572-2a0a6baa9071-e1789578087886.jpg"
-      },
-      {
-        "id": 152,
-        "title": "Rifiutate! Sette scambi da non fare al fantacalcio: da Varela, Ramos, Muani e Rabiot a McTominay e Orsolini",
-        "summary": "Parma Calcio v Bologna FC - Serie A 2026/27",
-        "category": "fantacalcio",
-        "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/rifiutate-scambi-fantacalcio-varela-ramos-muani-rabiot-mctominay-orsolini/",
-        "published": "Thu, 31 Dec 2026 14:30:26",
-        "image": "https://static.sosfanta.com/2026/12/GettyImages-2304007506-fa6f42ad0ea6-e1798058077431.jpg"
+        "url": "https://www.sosfanta.com/squadra/napoli/romano-napoli-accelerata-del-besiktas-per-rrahmani-nuovi-contatti-cosa-filtra-sulla-trattativa-fantacalcio/",
+        "published": "Thu, 31 Dec 2026 23:00:22",
+        "image": "https://static.sosfanta.com/2026/12/GettyImages-2309721550-bfb84252af32-e1798399720168.jpeg"
       },
       {
         "id": 153,
-        "title": "FLASH - Roma, accordo verbale per il rinnovo di contratto di Malen! I dettagli e quando sarà formalizzato",
-        "summary": "AS Roma Training Session",
+        "title": "Rumors insistenti su Thuram nel mirino del Tottenham di Ausilio per gennaio: cosa risulta a Fabrizio Romano",
+        "summary": "FC Internazionale v Genoa CFC - Serie A 2026/27",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/squadra/roma/flash-roma-accordo-verbale-rinnovo-malen/",
-        "published": "Thu, 31 Dec 2026 14:15:08",
-        "image": "https://static.sosfanta.com/2026/12/GettyImages-2312261870-3a6ed367b6f4-e1798719534152.jpg"
+        "url": "https://www.sosfanta.com/news/inter-fabrizio-romano-thuram-tottenham-fantacalcio-mercato/",
+        "published": "Thu, 31 Dec 2026 21:30:49",
+        "image": "https://static.sosfanta.com/2026/12/Thuram-e7b61d93baa0-e1797927612875.jpg"
       },
       {
         "id": 155,
-        "title": "HERE WE GO - Dovbyk lascia la Serie A e il fantacalcio: tutto fatto con il Valencia, le cifre",
-        "summary": "Dovbyk",
+        "title": "DAI CAMPI - Rabiot, Zapata, Ferguson, Adorante, Carnesecchi, Rovella, Hien, Britschgi e l'esito degli esami per Oyono",
+        "summary": "GettyImages-2310591779",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/dovbyk-roma-bologna-valencia-cifre-milioni-fantacalcio/",
-        "published": "Thu, 31 Dec 2026 13:45:46",
-        "image": "https://static.sosfanta.com/2026/09/Dovbyk-7b6e055d8fe9-e1788717668531.jpg"
+        "url": "https://www.sosfanta.com/news-formazioni/dai-campi-rabiot-zapata-ferguson-adorante-carnesecchi-rovella-hien-britschgi-esito-degli-esami-per-oyono-infortunati-fantacalcio/",
+        "published": "Thu, 31 Dec 2026 20:46:16",
+        "image": "https://static.sosfanta.com/2026/12/GettyImages-2310591779-84bb64637d03-e1798740279435.jpg"
       },
       {
         "id": 156,
-        "title": "NEWS - Carlos, Buongiorno, Di Lorenzo, Hermoso, Wesley, Rovella, Taylor, Yildiz, Orsolini, Njie e cosa filtra su Rabiot",
-        "summary": "AC Milan v FC Internazionale - Serie A 2026/27",
+        "title": "UFFICIALE - Milan, sfuma Endrick per gennaio: il motivo! Le novità su Camarda, Diallo, Palma e le strategie",
+        "summary": "GettyImages-2309810934",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/probabili-formazioni/infortunati/news-carlos-buongiorno-di-lorenzo-hermoso-wesley-rovella-taylor-yildiz-orsolini-njie-rabiot/",
-        "published": "Thu, 31 Dec 2026 13:15:34",
-        "image": "https://static.sosfanta.com/2026/12/GettyImages-2302903697-83b5c3dfe545-e1798703580464.jpg"
+        "url": "https://www.sosfanta.com/squadra/milan/romano-milan-sfuma-endrick-per-gennaio-motivo-le-novita-camarda-diallo-palma-strategie-mercato-fantacalcio/",
+        "published": "Thu, 31 Dec 2026 20:15:23",
+        "image": "https://static.sosfanta.com/2026/12/GettyImages-2309810934-28c3afa203c8-e1798737094574.jpg"
       },
       {
         "id": 157,
-        "title": "Il Bologna ritrova Orsolini: ecco come sarà gestito per la prossima sfida contro la Juve",
-        "summary": "Bologna FC v SS Lazio - Serie A 2026/27",
+        "title": "Zero gol e un solo assist da Beto: il consiglio sulla sua gestione al fanta in vista dell'asta di riparazione",
+        "summary": "Beto",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/orsolini-bologna-juve-infortunio-fantacalcio-tempi-di-recupero/",
-        "published": "Thu, 31 Dec 2026 13:00:26",
-        "image": "https://static.sosfanta.com/2026/12/GettyImages-2291851834-792872242e4d-e1798617315260.jpeg"
+        "url": "https://www.sosfanta.com/news/beto-fiorentina-fantacalcio-cosa-fare-gestione-asta-scambi-svincolo/",
+        "published": "Thu, 31 Dec 2026 20:00:51",
+        "image": "https://static.sosfanta.com/2026/11/Beto-c8bf0e1098a3-e1794576463237.jpeg"
       },
       {
         "id": 158,
-        "title": "Milan, come sta Rabiot: le condizioni del centrocampista e cosa filtra verso il Monza",
-        "summary": "AC Milan v Frosinone Calcio - Serie A 2026/27",
+        "title": "Chi schierare in difesa alla diciassettesima giornata al fantacalcio: la divisione fascia per fascia",
+        "summary": "Bastoni",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/rabiot-condizioni-come-sta-cosa-filtra-verso-monza/",
-        "published": "Thu, 31 Dec 2026 12:30:47",
-        "image": "https://static.sosfanta.com/2026/12/rabiot-15f192bf5e48.jpg"
+        "url": "https://www.sosfanta.com/chi-schierare-fantacalcio/chi-schierare-difesa-fantacalcio-17a-giornata-seriea-consigli-difensori/",
+        "published": "Thu, 31 Dec 2026 19:15:21",
+        "image": "https://static.sosfanta.com/2026/12/Bastoni-7835be2dfab7-e1798705564455.jpeg"
       },
       {
         "id": 159,
-        "title": "Napoli, le ultime su Di Lorenzo! Arriva il momento di Buongiorno: ecco quando può tornare a lavorare in gruppo",
-        "summary": "SSC Napoli v AS Roma - Serie A 2026/27",
+        "title": "Romano - Koné, il Chelsea ha raffreddato molto la pista: ecco cosa fa sapere il club inglese! E la Roma...",
+        "summary": "AS Roma Training Session",
         "category": "fantacalcio",
         "source": "SOS Fanta",
-        "url": "https://www.sosfanta.com/news/napoli-di-lorenzo-buongiorno-infortunio-tempi-di-recupero-fantacalcio/",
-        "published": "Thu, 31 Dec 2026 12:00:16",
-        "image": "https://static.sosfanta.com/2026/12/di-lorenzo-30f66af01d76.jpg"
+        "url": "https://www.sosfanta.com/news/romano-kone-chelsea-raffreddato-pista-roma/",
+        "published": "Thu, 31 Dec 2026 19:00:39",
+        "image": "https://static.sosfanta.com/202605/3ab6eaa3a12fc41d893053f2300bac85-e1778257458709.jpeg"
       },
       {
         "id": 161,
-        "title": "Probabili formazioni Inter-Sassuolo: cosa filtra su Provedel, Calha, Thuram e il sostituto di Berardi",
-        "summary": "Probabili formazioni Inter Sassuolo – Archiviate le partite del sabato, la 17^ giornata di Serie A proseguirà il giorno successivo ripartendo dal lunch match delle 12:30. Ad affrontarsi saranno l’Inter di Chivu e il Sassuolo di D’Aversa. Scopriamo allora le po",
+        "title": "Probabili formazioni Parma-Napoli: cosa filtra su Elphege, Lontani, Alisson e Lobotka",
+        "summary": "Probabili formazioni Parma Napoli – Nella giornata di domenica 3 gennaio, allo stadio Ennio Tardini di Parma andrà in scena il match valido per il 17º turno del campionato di Serie A. La sfida tra Parma e Napoli mette in palio punti importanti per gli obiettiv",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/probabili-formazioni-inter-sassuolo-17-giornata-seriea-2026-2027/",
-        "published": "Thu, 31 Dec 2026 13:00:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/12/inter-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/probabili-formazioni-parma-napoli-seriea-2026-2027-notizie-fantacalcio/",
+        "published": "Thu, 31 Dec 2026 21:00:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/10/napoli-2026-2027-1.jpg"
       },
       {
         "id": 162,
-        "title": "Mercato Bologna, colpo a sorpresa dal Torino e piace anche Nzola",
-        "summary": "Il calciomercato del Bologna è ufficialmente entrato nel vivo. L’imminente cessione di Dovbyk (fine del prestito con la Roma e cessione al Valencia) libererà spazio in attacco per l’affondo su un nuovo centravanti. Nelle ultime ore starebbe avanzando il nome d",
+        "title": "André al Napoli, scheda fantacalcio: i consigli per l’asta 2026/2027",
+        "summary": "André al Napoli – André Luiz è ufficialmente un nuovo giocatore del Napoli. Il centrocampista brasiliano classe 2006 arriva a titolo definitivo dal Corinthians per 11 milioni di euro, pagabili in tre esercizi. Il 20enne ha sottoscritto un accordo valido fino a",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/mercato-bologna-gineitis-torino-nzola/",
-        "published": "Thu, 31 Dec 2026 12:15:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/nzola-cagliari-2026-2027-1.jpg"
+        "url": "https://www.fantamaster.it/andre-napoli-scheda-fantacalcio-consigli-asta-2026-2027/",
+        "published": "Thu, 31 Dec 2026 20:00:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/12/andre-luiz-napoli.jpg"
       },
       {
         "id": 163,
-        "title": "Probabili formazioni Monza-Milan: Varela contro Ramos, la scelta su Cisse e Rabiot",
-        "summary": "Probabili formazioni Monza Milan – A chiudere il sabato della 17^ giornata di Serie A sarà il derby lombardo Monza-Milan. In attesa che il match si avvicini, scopriamo le possibili scelte di formazione di Juric e Amorim per la prima partita del 2027. MONZA: an",
+        "title": "Lucca al Genoa, scheda fantacalcio: i consigli per l’asta 2026/2027",
+        "summary": "Lucca al Genoa – Lorenzo Lucca è ufficialmente un nuovo giocatore del Genoa. L’attaccante italiano classe 2000 arriva dal Napoli con la formula del prestito con diritto di riscatto (30 milioni) e controriscatto in favore dei partenopei (31,5 milioni). Ruolo fa",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/probabili-formazioni-monza-milan-17-giornata-seriea-2026-2027/",
-        "published": "Thu, 31 Dec 2026 12:00:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/monza-2026-2027-2.jpg"
+        "url": "https://www.fantamaster.it/lucca-genoa-scheda-fantacalcio-consigli-asta-2026-2027/",
+        "published": "Thu, 31 Dec 2026 19:00:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/12/lorenzo-lucca-genoa.jpg"
       },
       {
         "id": 164,
-        "title": "Inter, rinnovo Calhanoglu: l’agente spaventa i tifosi",
-        "summary": "Tiene banco il rinnovo di Calhanoglu in casa Inter, ma occhio alle parole di Gordon Stipic (procuratore de giocatore), il quale ha fatto chiarezza sul potenziale accordo, smentendo le recenti indiscrezioni sulla fumata bianca ormai a un passo. Le parole dell’a",
+        "title": "Probabili formazioni Serie A 17^ giornata + KIT fantacalcio + ULTIME dai CAMPI",
+        "summary": "Probabili formazioni 17^ giornata Serie A – Dopo la sosta natalizia, il campionato di Serie A sarà pronto a tornare protagonista con il primo turno del 2027, in programma sabato 2 e domenica 3 gennaio. Occhio ai possibili recuperi dagli infortuni, ai ballottag",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/inter-rinnovo-calhanoglu-lagente-spaventa-i-tifosi/",
-        "published": "Thu, 31 Dec 2026 11:00:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/08/calhanoglu-inter-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/probabili-formazioni-17-giornata-seriea-titolari-ballottaggi-ultime-dai-campi/",
+        "published": "Thu, 31 Dec 2026 18:00:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/08/fantamaster-probabili-formazioni-2026-2027.jpg"
       },
       {
         "id": 165,
-        "title": "FLASH | Garnacho alla Roma, accelerata totale: i dettagli",
-        "summary": "La Roma accelera per Alejandro Garnacho. L’esterno offensivo argentino potrebbe rappresentare il primo colpo di mercato dei giallorossi nella sessione invernale. Dopo il corteggiamento della scorsa estate, la società capitolina è tornata concretamente sulle tr",
+        "title": "Consigli fantacalcio, chi schierare 17^ giornata: TUTTI i CONSIGLIATI",
+        "summary": "Consigli fantacalcio 17 giornata chi schierare – Si riparte con il campionato: ecco la 17^ giornata della Serie A 2026/2027, primo appuntamento del 2027. Focus rivolto ai profili su cui puntare in questo weekend di fantacalcio. Lazio ed Inter impegnate contro ",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/flash-garnacho-alla-roma-accelerata-totale-i-dettagli/",
-        "published": "Thu, 31 Dec 2026 10:44:14",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/07/garnacho-chelsea-2025-2026.jpg"
+        "url": "https://www.fantamaster.it/consigli-fantacalcio-chi-schierare-17-giornata-tutti-i-consigliati/",
+        "published": "Thu, 31 Dec 2026 17:00:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/08/tutti-i-consigliati-al-fantacalcio_fantamaster-2026-207.jpg"
       },
       {
         "id": 166,
-        "title": "Lazio, caso Pinamonti: cosa fare all’asta di riparazione e occhio al girone di ritorno",
-        "summary": "La prima parte di stagione di Andrea Pinamonti ha deluso totalmente le aspettative dei fantallenatori. Arrivato alla Lazio in estate con la prospettiva di diventare il riferimento offensivo della formazione biancoceleste, l’ex attaccante del Sassuolo ha dovuto",
+        "title": "Squalificati e diffidati 17^ giornata Serie A 2026/2027: l’elenco completo",
+        "summary": "Squalificati e diffidati 17^ giornata Serie A 2026/2027 – Dopo la sosta natalizia, la Serie A tornerà a prendersi la scena con la 17^ giornata. Attenzione alle sorprese nel nuovo anno e attenzione anche all’elenco degli squalificati e dei diffidati: studiate a",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/lazio-caso-pinamonti-cosa-fare-asta-riparazione-girone-ritorno/",
-        "published": "Thu, 31 Dec 2026 10:00:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/10/pinamonti-lazio-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/squalificati-diffidati-17-giornata-seriea-2026-2027-elenco-completo/",
+        "published": "Thu, 31 Dec 2026 16:08:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/berardi-sassuolo-2026-2027.jpg"
       },
       {
         "id": 167,
-        "title": "Venezia, allarme Adams: ansia per i fantallenatori",
-        "summary": "Suona l’allarme Adams in casa Venezia in vista dell’attuale sessione del calciomercato invernale. Come confermato da Filippo Antonelli, direttore sportivo del club lagunare, intervistato dai colleghi de “Il Gazzettino di Venezia Mestre“, ha rilasciato alcune d",
+        "title": "Infortunati 17^ giornata Serie A: stop Oyono, l’esito degli esami. Le novità su Rabiot, Messias, Davis e Carnesecchi",
+        "summary": "Infortunati 17 giornata Serie A 2026 2027 – Dopo i colpi di scena e novità della 16^ giornata, spazio al prossimo 17° turno di Serie A dopo la pausa di Natale. Con questo articolo vi aggiorneremo in tempo reale sulla situazione infortuni di tutte le 20 squadre",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/venezia-allarme-adams-ansia-per-i-fantallenatori/",
-        "published": "Thu, 31 Dec 2026 09:00:00",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/10/adams-venezia-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/infortunati-17-giornata-serie-a-le-novita-su-mina-wesley-davis-thuram-akinsanmiro-beukema-raspadori-e-carnesecchi/",
+        "published": "Thu, 31 Dec 2026 15:40:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/12/oyono-frosinone-2026-2027.jpg"
       },
       {
         "id": 168,
-        "title": "FantaMaster si rinnova: arrivano il vice capitano, supplementari e rigori e la modalità TV per l’asta",
-        "summary": "Nuove possibilità per la tua formazione, sfide a eliminazione diretta ancora più coinvolgenti e un’asta da vivere insieme su grande schermo. Gli ultimi aggiornamenti di FantaMaster portano tante novità sulle app Android e iOS e sul tool web per la gestione del",
+        "title": "Probabili formazioni Udinese-Atalanta: Zaniolo da ex. Le scelte su Kessié, Rowe e Krstovic",
+        "summary": "Probabili formazioni Udinese Atalanta – Nella 17^ giornata di Serie A andrà in scena il confronto tra Udinese e Atalanta. Ecco le possibili scelte di formazione da parte dei due allenatori. UDINESE: Zanetti verso il 3-4-2-1 con Okoye difeso da Palma, Kabasele ",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/fantamaster-novita-dicembre-2026/",
-        "published": "Thu, 31 Dec 2026 08:10:48",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/12/novita-fantamaster-dicembre-2026.jpg"
+        "url": "https://www.fantamaster.it/probabili-formazioni-udinese-atalanta-17-giornata-seriea-2026-2027/",
+        "published": "Thu, 31 Dec 2026 15:00:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/08/udinese-2026-2027.jpg"
       },
       {
         "id": 169,
-        "title": "Vitinha al Cagliari: gerarchia rigoristi, titolarità e consigli fantacalcio",
-        "summary": "Ora è fatta: Vitinha ha detto sì al Cagliari e si trasferirà in maglia rossoblù già nel corso dei prossimi giorni. Vitinha lascia il Genoa e si prepara ad abbracciare l’inizio di una nuova avventura. Come cambieranno le gerarchie offensive del Cagliari con l’a",
+        "title": "Probabili formazioni Como-Lecce: ok Nico Paz e Douvikas, chi gioca con Geubbels",
+        "summary": "Probabili formazioni Como Lecce – Al Sinigaglia nella 17^ giornata di Serie A scenderanno in campo Como e Lecce. Ecco le possibili scelte dei due allenatori per il primo match del nuovo anno. COMO: Fabregas con il consueto 4-2-3-1, in cui Butez, Kempf, Valle, ",
         "category": "fantacalcio",
         "source": "FantaMaster",
-        "url": "https://www.fantamaster.it/vitinha-al-cagliari-gerarchia-rigoristi-titolarita-e-consigli-fantacalcio/",
-        "published": "Thu, 31 Dec 2026 08:05:21",
-        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/12/vitinha-genoa-2026-2027.jpg"
+        "url": "https://www.fantamaster.it/probabili-formazioni-como-lecce-17-giornata-seriea-2026-2027/",
+        "published": "Thu, 31 Dec 2026 14:00:00",
+        "image": "https://fantamaster.b-cdn.net/wp-content/uploads/2026/11/como-2026-2027.jpg"
       },
       {
         "id": 170,
-        "title": "Pineto, cambio di casacca per Guadagni: il calciatore passa all'Altamura",
-        "summary": "È attraverso una nota ufficiale, che di seguito riportiamo integralmente, che l'Altamura \"comunica di aver acquisito a titolo temporaneo dal Pineto Calcio le prestazioni sportive del calciatore Giuseppe Guadagni, con obbligo di riscatto al verificarsi...",
+        "title": "Svolta epocale: due big italiane programmano già l'estate coi colpi (e le uscite) di gennaio. Una sta andando clamorosamente all-in, una vorrebbe (ma non puo!), e un'altra è in balia del momento",
+        "summary": "È uno degli anni più difficili e convulsi per il calciomercato mondiale e figuriamoci per quello italiani.",
         "category": "fantacalcio",
         "source": "TuttoMercatoWeb",
-        "url": "https://www.tuttomercatoweb.com/serie-c/pineto-cambio-casacca-guadagni-calciatore-passa-altamura-2308693",
-        "published": "Thu, 31 Dec 2026 15:33:44",
-        "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/e5/e591efe03cb0b8a40663b7fdd5891e3e-62767-oooz0000.jpeg"
+        "url": "https://www.tuttomercatoweb.com/editoriale/svolta-epocale-big-italiane-programmano-estate-colpi-e-uscite-gennaio-andando-clamorosamente-all-in-2308219",
+        "published": "Fri, 01 Jan 2027 00:01:00",
+        "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/5b/5bc71f4e662a5d703b82e849126e4052-31690-oooz0000.jpeg"
+      },
+      {
+        "id": 171,
+        "title": "1 gennaio 2025, il Barcellona non può registrare Dani Olmo. Il comunicato de LaLiga",
+        "summary": "L'1 di gennaio del 2025, il Barcellona rischia di perdere Dani Olmo e Pau Victor.",
+        "category": "fantacalcio",
+        "source": "TuttoMercatoWeb",
+        "url": "https://www.tuttomercatoweb.com/accadde-oggi/1-gennaio-2025-barcellona-registrare-dani-olmo-comunicato-de-laliga-2308438",
+        "published": "Fri, 01 Jan 2027 00:00:50",
+        "image": "https://tmw-storage-auto.tcccdn.com/storage/tuttomercatoweb.com/img_notizie/thumb3/9b/9b09a60fc7fee8099af711ab8afea11c-95993-oooz0000.jpeg"
       }
     ],
     "stampa3d": [
       {
         "id": 182,
-        "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
-        "summary": "[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one from 1983, …read more",
+        "title": "Paper Cup Holds a Tune",
+        "summary": "Many of us may remember suspending a taut string between two paper cups or tin cans to make a string telephone. The back-and-forth motion of the transmitting cup’s base is …read more",
         "category": "stampa3d",
         "source": "Hackaday",
-        "url": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
-        "published": "Thu, 31 Dec 2026 06:00:55",
-        "image": "https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png"
+        "url": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
+        "published": "Thu, 31 Dec 2026 15:00:58",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/stringraphy_3_pane.png"
       },
       {
-        "id": 183,
+        "id": 184,
+        "title": "The Morris Worm Source Code Surfaces",
+        "summary": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes. It was to measure …read more",
+        "category": "stampa3d",
+        "source": "Hackaday",
+        "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
+        "published": "Thu, 31 Dec 2026 09:00:12",
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/worm.png"
+      },
+      {
+        "id": 186,
         "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
         "summary": "This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing …read more",
         "category": "stampa3d",
@@ -1775,31 +1941,21 @@
         "url": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
         "published": "Thu, 31 Dec 2026 03:00:45",
         "image": "https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg"
-      },
-      {
-        "id": 185,
-        "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
-        "summary": "Despite decades-long grumbling about the “win-tel monopoly”, Windows isn’t wedded entirely to the x86 architecture — or if it is, they’re in something of an open marriage. Long before Windows-on-ARM …read more",
-        "category": "stampa3d",
-        "source": "Hackaday",
-        "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
-        "published": "Wed, 30 Dec 2026 21:00:37",
-        "image": "https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg"
-      },
-      {
-        "id": 186,
-        "title": "Three Years of Looking Up, Visualized",
-        "summary": "Telescopes bring the night sky it closer, and cameras capture it. But to get a really good look takes time. We usually think of that in terms of longer exposures, …read more",
-        "category": "stampa3d",
-        "source": "Hackaday",
-        "url": "https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/",
-        "published": "Wed, 30 Dec 2026 16:30:08",
-        "image": "https://hackaday.com/wp-content/uploads/2026/12/allsky2-featured.jpg"
       }
     ],
     "videogiochi": [
       {
-        "id": 187,
+        "id": 188,
+        "title": "Black Mirror, Logan e persino Green Book: il game director di Pragmata svela le ispirazioni dietro la storia",
+        "summary": "Parla Cho Yonghee. Cho Yonghee, game director di Capcom, spiega come la pellicola del 2018 e il cinecomic Marvel abbiano plasmato il legame tra Hugh e la piccola androide Diana.",
+        "category": "videogiochi",
+        "source": "IGN Italia",
+        "url": "https://it.ign.com/pragmata/230088/black-mirror-logan-e-persino-green-book-il-game-director-di-pragmata-svela-le-ispirazioni-dietro-la",
+        "published": "Thu, 31 Dec 2026 16:30:25",
+        "image": "https://sm.ign.com/ign_it/screenshot/default/sdg_gzhc.jpg"
+      },
+      {
+        "id": 190,
         "title": "Queen's Domain potrebbe non ricevere un sequel, il team parla del prossimo progetto",
         "summary": "L'unica certezza è che tutti i titoli dello studio saranno ambientati nello stesso universo. Eric Berger di Freshly Baked Games spiega perché lo studio potrebbe non realizzare un sequel diretto di Queen's Domain, nonostante il successo commerciale del gioco.",
         "category": "videogiochi",
@@ -1809,7 +1965,7 @@
         "image": "https://sm.ign.com/ign_it/screenshot/default/qd-6_7xgx.jpg"
       },
       {
-        "id": 188,
+        "id": 191,
         "title": "Suikoden I&II HD Remaster è disponibile su Instant Gaming al prezzo più basso dal lancio",
         "summary": "Sconto del 54% per la versione PC. Su Instant Gaming è possibile acquistare la versione PC di Suikoden I&II HD Remaster con uno sconto del 54%.",
         "category": "videogiochi",
@@ -1819,17 +1975,7 @@
         "image": "https://sm.ign.com/ign_it/screenshot/default/blob_qyfy.jpg"
       },
       {
-        "id": 190,
-        "title": "AI Limit riceverà un nuovo update gratuito e un secondo DLC nel corso del 2027",
-        "summary": "Il gioco arriverà anche su un'altra piattaforma. Il producer Jiawei Zhou traccia la roadmap del suo soulslike attualmente disponibile su PS5 e PC, anticipando un nuovo update, il secondo DLC e l'espansione su almeno un'altra piattaforma.",
-        "category": "videogiochi",
-        "source": "IGN Italia",
-        "url": "https://it.ign.com/ai-limit/230082/ai-limit-ricevera-un-nuovo-update-gratuito-e-un-secondo-dlc-nel-corso-del-2027",
-        "published": "Thu, 31 Dec 2026 12:30:26",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/f3a7bbf296d308a1a2120201fec1dc549a2285758c16ff5f_n7ya.jpg"
-      },
-      {
-        "id": 191,
+        "id": 194,
         "title": "Final Fantasy XVI per PC offerto a meno di 20 euro, con sconti anche per la Complete Edition",
         "summary": "La versione con i DLC costa appena cinque euro in più. Final Fantasy XVI scende ancora di prezzo su Instant Gaming: date un'occhiata alle offerte di fine anno!",
         "category": "videogiochi",
@@ -1839,7 +1985,7 @@
         "image": "https://sm.ign.com/ign_it/screenshot/default/z_5are.jpg"
       },
       {
-        "id": 193,
+        "id": 196,
         "title": "Pirati dei Caraibi 6 sarà un reboot con Margot Robbie, si tratta per il ritorno di Jack Sparrow",
         "summary": "Johnny Depp potrebbe tornare, ma con un ruolo ridotto. Secondo Deadline, Johnny Depp avrà un ruolo ridotto ma essenziale nel reboot di Pirati dei Caraibi, affiancando la nuova coppia formata da Margot Robbie e da un co-protagonista maschile.",
         "category": "videogiochi",
@@ -1847,39 +1993,9 @@
         "url": "https://it.ign.com/pirati-dei-caraibi/230079/pirati-dei-caraibi-6-sara-un-reboot-con-margot-robbie-si-tratta-per-il-ritorno-di-jack-sparrow",
         "published": "Thu, 31 Dec 2026 09:30:24",
         "image": "https://sm.ign.com/ign_it/screenshot/default/dsg_py66.jpg"
-      },
-      {
-        "id": 195,
-        "title": "Path of Exile 2 - La recensione",
-        "summary": "Ce n’è voluto di tempo, ma finalmente la versione 1.0 di Path of Exile 2 è tra noi… e che versione! Path of Exile 2 approda finalmente alla versione 1.0 con sei atti completi, dieci classi giocabili e un combattimento radicalmente rinnovato. Ecco come Grinding",
-        "category": "videogiochi",
-        "source": "IGN Italia",
-        "url": "https://it.ign.com/path-of-exile-2/230051/path-of-exile-2-la-recensione",
-        "published": "Thu, 31 Dec 2026 08:00:51",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/lumerius-keyvisual_jvjk.jpg"
-      },
-      {
-        "id": 196,
-        "title": "I lavori su Pokémon Vento e Onda procedono a gonfie vele, assicura Game Freak",
-        "summary": "Intanto, spuntano in rete nuovi leak. Il responsabile dello sviluppo di Game Freak, Shigeru Ohmori, conferma che i lavori sui nuovi giochi di Pokémon stanno procedendo molto bene. Quando ne sapremo di più?",
-        "category": "videogiochi",
-        "source": "IGN Italia",
-        "url": "https://it.ign.com/pokemon-vento-e-onda/230058/i-lavori-su-pokemon-vento-e-onda-procedono-a-gonfie-vele-assicura-game-freak",
-        "published": "Wed, 30 Dec 2026 16:30:26",
-        "image": "https://sm.ign.com/ign_it/screenshot/default/titolo_sr73.png"
       }
     ],
     "film": [
-      {
-        "id": 198,
-        "title": "Sorrento accende il 2027 nel mito di Lucio Dalla tra cinema e alta cucina",
-        "summary": "Dal 1 al 6 gennaio al Teatro Tasso il V Film Festival con film da Nolan a Iñárritu",
-        "category": "film",
-        "source": "ANSA Cinema",
-        "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/sorrento-accende-il-2027-nel-mito-di-lucio-dalla-tra-cinema-e-alta_1c6f733b-8675-4930-8376-17bd39b7b60f.html",
-        "published": "Wed, 30 Dec 2026 20:39:22",
-        "image": null
-      },
       {
         "id": 199,
         "title": "Le stelle del cinema al Capodanno di 'Capri, Hollywood'",
@@ -1942,113 +2058,123 @@
       },
       {
         "id": 207,
-        "title": "‘Pegasus 3’ Leads 2026 China Box Office as Market Falls by a Third Without a ‘Ne Zha 2’-Sized Hit",
-        "summary": "China’s box office fell by about a third in 2026, as local films dominated the chart but none came close to matching the 2025 haul of “Ne Zha 2.” Ticket sales in mainland China reached $5.05 billion through Dec. 27, down 34.2% from the same period in 2025, acc",
+        "title": "Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing",
+        "summary": "A man was arrested for attempted second-degree murder after an argument over talking loudly during a. Christmas Eve movie at the Alamo Drafthouse in Westminster, Colorado. According to the Westminster Police Department, Tobi Pleasant, 44, got into an argument ",
         "category": "film",
         "source": "Variety Film",
-        "url": "https://variety.com/2026/film/box-office/china-box-office-2026-pegasus-3-tops-chart-market-falls-34-percent-1236986860/",
-        "published": "Thu, 31 Dec 2026 13:54:56",
-        "image": "https://variety.com/wp-content/uploads/2026/12/Pegasus3.jpg"
+        "url": "https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214/",
+        "published": "Thu, 31 Dec 2026 22:25:51",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-2.08.49-PM.jpg"
       },
       {
         "id": 208,
-        "title": "‘The King’s Warden,’ ‘The Odyssey’ Lead 2026 Korea Box Office Rebound",
-        "summary": "South Korea’s theatrical market staged a sharp recovery in 2026, propelled by the return of 10-million-admission blockbusters and a run of local genre hits, even as the year closed on a softer December. According to data from KOBIS, the tracking service operat",
+        "title": "What to Watch on Disney+ in January 2027",
+        "summary": "New year, new titles. What better way to ring in 2027 than to hunker down with a new television show, podcast or movie? Disney+ has a slew of new choices to celebrate. One anticipated series includes Season 2 of the animated sports-fantasy “Dragon Striker.” Ke",
         "category": "film",
         "source": "Variety Film",
-        "url": "https://variety.com/2026/film/box-office/the-kings-warden-the-odyssey-2026-korea-box-office-rebound-1236986853/",
-        "published": "Thu, 31 Dec 2026 12:44:25",
-        "image": "https://variety.com/wp-content/uploads/2026/02/The-Kings-Warden.jpg"
+        "url": "https://variety.com/feature/whats-on-disney-plus-new-shows-movies-1203517920/",
+        "published": "Thu, 31 Dec 2026 20:20:00",
+        "image": "https://variety.com/wp-content/uploads/2025/06/Dragon-Striker.jpg"
       },
       {
         "id": 209,
-        "title": "‘La Bola Negra’ Leads Spain’s 2026 Box Office to 35% Surge as Local Films Hit All-Time High",
-        "summary": "Box office in Spain soared a remarkable 35% to €613 million ($662.0 million) compared to 2025, Rentrak Spain announced Thursday. Total admissions also skyrocketed to 85.5 million, 31% up on 2025. Spanish cinema scored in 2026 its biggest box office in history ",
+        "title": "Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE)",
+        "summary": "Jon Bernthal, Lupita Nyong’o, Elliot Page and Himesh Patel will attend the Palm Springs International Film Awards on Jan. 7 to receive the Ensemble Performance Award for Christopher Nolan’s “The Odyssey.” They will join previously announced cast members Matt D",
         "category": "film",
         "source": "Variety Film",
-        "url": "https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832/",
-        "published": "Thu, 31 Dec 2026 11:14:07",
-        "image": "https://variety.com/wp-content/uploads/2026/12/09-La-Bola-Negra-2.jpg"
+        "url": "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060/",
+        "published": "Thu, 31 Dec 2026 20:00:00",
+        "image": "https://variety.com/wp-content/uploads/2026/12/CT-K020-18_CROP.jpg"
+      },
+      {
+        "id": 210,
+        "title": "Peter Walker, Marlboro Man and ‘Somerset’ Actor, Dies at 99",
+        "summary": "Peter Walker, the actor and face of the 1950s “Marlboro Man” advertisement, died Dec. 12 at the West Haven VA Medical Center in Connecticut. He was 99. Walker’s niece, Susan Thomas Walker, confirmed his death to Variety. On the day of his death, she shared an ",
+        "category": "film",
+        "source": "Variety Film",
+        "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/",
+        "published": "Thu, 31 Dec 2026 19:40:45",
+        "image": "https://variety.com/wp-content/uploads/2026/12/Uncle-Peter.jpg"
       },
       {
         "id": 211,
-        "title": "Susan Boyle Says She Wants to Sing James Bond Theme",
-        "summary": "Dua Lipa, Raye and Olivia Dean may be the current favorites, but Susan Boyle has now thrown her hat in the ring in the race to sing the next James Bond theme. The Scottish singer, who became a YouTube sensation in 2009 for her rendition of “I Dreamed a Dream” ",
+        "title": "Media Stocks 2026 Winners & Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate and Starz Soar, and More",
+        "summary": "This year was a mixed bag for Hollywood stocks, as the streaming revolution continued in full swing, AI prompted new fears of disruption, and major M&A deals shifted the calculus for media investors and strategists. The biggest losers through the close of trad",
         "category": "film",
         "source": "Variety Film",
-        "url": "https://variety.com/2026/film/global/susan-boyle-wants-to-sing-james-bond-theme-1236986798/",
-        "published": "Thu, 31 Dec 2026 09:53:14",
-        "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309884217.jpg"
+        "url": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/",
+        "published": "Thu, 31 Dec 2026 19:03:32",
+        "image": "https://variety.com/wp-content/uploads/2024/12/Media-stocks-NYSE.jpg"
       },
       {
         "id": 212,
-        "title": "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief",
-        "summary": "The producers of Shah Rukh Khan’s “King” have issued a public apology for a fight sequence set during the Hindu festival of Durga Puja, which was cut from the Bollywood star’s action thriller after a religious backlash. “We received several heartfelt messages ",
+        "title": "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
+        "summary": "Screenwriter Caroline Thompson, who penned Tim Burton’s “Edward Scissorhands” and “The Nightmare Before Christmas,” died of ALS on Dec. 29 at her ranch in Santa Ynez, California. She was 70. Thompson also collaborated with Burton on “Corpse Bride.” Her additio",
         "category": "film",
         "source": "Variety Film",
-        "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-makers-apologize-durga-puja-fight-scene-1236986792/",
-        "published": "Thu, 31 Dec 2026 09:16:24",
-        "image": "https://variety.com/wp-content/uploads/2026/12/King-Durga-Puja.jpg"
+        "url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/",
+        "published": "Thu, 31 Dec 2026 19:03:17",
+        "image": "https://variety.com/wp-content/uploads/2026/12/IMG_5806-rotated.jpeg"
       },
       {
         "id": 213,
-        "title": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
-        "summary": "Robert Eggers’ medieval horror film “Werwulf” has been refused a certificate by India’s Central Board of Film Certification (CBFC), blocking its planned Jan. 1 theatrical release in the country. “An examination committee found the film unfit for certification ",
+        "title": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences",
+        "summary": "Millions of viewers who’ve watched “The Mis-Adventures of Cliff Booth” on Netflix or in theaters have come away asking a crucial question: Is the title character alive or dead at the end of the movie? (Or, if the answer might be barely alive, what are his pros",
         "category": "film",
         "source": "Variety Film",
-        "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
-        "published": "Thu, 31 Dec 2026 08:37:07",
-        "image": "https://variety.com/wp-content/uploads/2026/12/09-Werwulf-1.jpg"
+        "url": "https://variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100/",
+        "published": "Thu, 31 Dec 2026 18:58:30",
+        "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-31-Dec-2026-10-48-AM-6053.jpg"
       },
       {
         "id": 214,
-        "title": "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
-        "summary": "Comedian Margaret Cho says she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” said Cho during Season 2 of Netflix’s “The Late",
+        "title": "A24 Buys Los Feliz Theatre in Los Angeles, Will Close for Renovations in 2027",
+        "summary": "A24 continues its push into exhibition with the purchase of the historic Los Feliz Theatre in Los Angeles. The independent entertainment company bought the Cherry Lane Theater in New York in 2023. The theater has been owned by Vintage Cinemas, founded by the l",
         "category": "film",
         "source": "Variety Film",
-        "url": "https://variety.com/2026/film/news/margaret-cho-turned-down-1-million-from-producer-for-sex-1236986738/",
-        "published": "Thu, 31 Dec 2026 04:06:03",
-        "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2288080265.jpg"
+        "url": "https://variety.com/2026/film/news/a24-buys-los-feliz-theatre-los-angeles-1236987044/",
+        "published": "Thu, 31 Dec 2026 17:25:41",
+        "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1345427916.jpg"
       },
       {
         "id": 215,
-        "title": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
-        "summary": "Scarlett Johansson’s Black Widow may be dead in the MCU, but as was evidenced in “Avengers: Doomsday,” her memory is still alive and well. In the recently released “Avengers: Doomsday,” Chris Evans’ Steve Rogers references Natasha Romanoff’s death when he asks",
+        "title": "‘Dune: Part Three’ Opens Third in China After Dalai Lama Row, Leads Early New Year’s Day Sales",
+        "summary": "“Dune: Part Three” earned more than RMB30.9 million ($4.6 million) on its opening day in mainland China on Dec. 31, according to data from ticketing platform Maoyan, after a release that had looked in doubt for nearly two weeks following a dispute over costume",
         "category": "film",
         "source": "Variety Film",
-        "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
-        "published": "Thu, 31 Dec 2026 01:35:00",
-        "image": "https://variety.com/wp-content/uploads/2026/12/MCDCAAM_EC232.jpg"
+        "url": "https://variety.com/2026/film/box-office/dune-part-three-opens-third-china-leads-new-years-day-presales-1236987020/",
+        "published": "Thu, 31 Dec 2026 17:00:52",
+        "image": "https://variety.com/wp-content/uploads/2026/12/01-Dune-Part-Three.jpg"
       },
       {
         "id": 216,
-        "title": "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
-        "summary": "Oscar-winning animator Nick Park — best known as the creator of beloved stop-motion duo Wallace & Gromit — has been knighted in King Charles’ 2027 New Year Honors list. Park, who was awarded a CBE in 1997, was one of 1,171 people recognized in the list — and a",
+        "title": "‘Pendulum’ Examines the Darkness Inside a Hippie Cult. Director Mark Heyman Grew Up Watching His Parents Live It",
+        "summary": "In the new movie “Pendulum,” in theaters now via Vertical, Joseph Gordon-Levitt and Phoebe Dynevor play a couple looking for spiritual answers following a miscarriage, so they spend a weekend at a hippie commune where they are presented with some sinister idea",
         "category": "film",
         "source": "Variety Film",
-        "url": "https://variety.com/2026/film/global/nick-park-knighted-in-uk-new-year-honors-list-1236986581/",
-        "published": "Wed, 30 Dec 2026 23:42:12",
-        "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-156420453.jpg"
+        "url": "https://variety.com/2026/film/features/pendulum-director-grew-up-hippie-cult-1236986570/",
+        "published": "Thu, 31 Dec 2026 16:48:43",
+        "image": "https://variety.com/wp-content/uploads/2026/12/MCDPEND_EC007.jpg"
       },
       {
         "id": 217,
-        "title": "Eva Green’s (Very) R-Rated Thriller Officially Refuses to Leave the Streaming Charts",
-        "summary": "Eva Green and Samuel L. Jackson’s new R-rated thriller, Just Play Dead, remains a streaming hit.",
+        "title": "‘Ted Lasso’ and ‘Silo’ Can’t Match Apple TV’s Near-Perfect 2026 Hit",
+        "summary": "Apple TV’s Widow’s Bay ranked No. 2 among JustWatch’s most popular U.S. series of 2026, ahead of Ted Lasso and Silo.",
         "category": "film",
         "source": "Collider",
-        "url": "https://collider.com/just-play-dead-streaming-success-hulu-2026/",
-        "published": "Thu, 31 Dec 2026 14:30:18",
-        "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/05/the-dreamers-eva-green.jpg"
+        "url": "https://collider.com/widows-bay-apple-tv-2026-streaming-chart-ted-lasso-silo/",
+        "published": "Thu, 31 Dec 2026 23:00:18",
+        "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/ted-lasso-season-4-finale.jpg"
       },
       {
         "id": 218,
-        "title": "HBO's Disturbing 3-Part Crime Series Is the Perfect Weekend Binge",
-        "summary": "Fans of true crime will love HBO Max's Pet Cemetery Murders as a cold case shrouded by supernatural superstition is uncovered to solve the crime.",
+        "title": "5 Apple TV Thriller Shows With No Bad Seasons, Ranked",
+        "summary": "From the crime drama Nocturne to the dystopian sci-fi series Severance, these Apple TV thriller shows don't feature a single bad season.",
         "category": "film",
         "source": "Collider",
-        "url": "https://collider.com/hbo-disturbing-true-crime-series-pet-cemetery-murders/",
-        "published": "Thu, 31 Dec 2026 14:12:19",
-        "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/hbo-max-logo-featured.jpg"
+        "url": "https://collider.com/apple-tv-thriller-shows-no-bad-seasons-ranked/",
+        "published": "Thu, 31 Dec 2026 22:52:18",
+        "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/slow-horses-season-6-jack-lowden-1.jpeg"
       }
     ],
     "serietv": [
@@ -2111,16 +2237,6 @@
         "url": "https://www.serialminds.com/2026/12/05/classifica-serie-tv-2026/",
         "published": "Sat, 05 Dec 2026 09:52:00",
         "image": "https://www.serialminds.com/wp-content/uploads/2026/06/Classifica-utenti-2026-1-1650x900.png"
-      },
-      {
-        "id": 235,
-        "title": "WAR – Un legal magnetico col fiato un po’ corto",
-        "summary": "Dominic West e Sienna Miller nei panni di una coppia facoltosa in fase di divorzio. Tutto bello, ma con qualche difetto. The post WAR – Un legal magnetico col fiato un po’ corto appeared first on Serial Minds - Serie tv, telefilm, episodi .",
-        "category": "serietv",
-        "source": "SerialMinds",
-        "url": "https://www.serialminds.com/2026/12/03/war-serie-tv-sky-recensione/",
-        "published": "Thu, 03 Dec 2026 06:38:00",
-        "image": "https://www.serialminds.com/wp-content/uploads/2026/11/War-cover-1600x900.jpg"
       }
     ]
   }
